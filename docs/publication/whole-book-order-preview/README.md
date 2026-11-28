@@ -1,4 +1,6 @@
-# Current complete book preview
+# Retired complete book preview
+
+**Retired 25 November 2026.** Use the [official current edition](../current-edition/README.md). This 178-page reference and its sources are preserved in the [verified archive](../edition-transition-2026-11-25/README.md). Descriptions below apply to the retired edition.
 
 Documentation updated **23 November 2026**; this screen-book assembly remains the checked **22 November** version. The contents, index and Troubles follow-up is installed. [Browse the book](REVIEW.html) · [browsing PDF](../../../output/pdf/whole-book-order-preview/Vegetable-Guru-Updated-Book-Review.pdf) · [full-resolution native PDF](../../../output/pdf/whole-book-order-preview/the-vegetable-guru-order-preview.pdf).
 
@@ -8,7 +10,7 @@ The Traditional measurements edition remains **174 interior pages plus four cove
 
 All six blank leaves are warm cream. Parts 1/2/3 remain above the section titles; contents use the original plain section names without Pt labels. All 44 practical titles contain only the crop name, and all 44 vegetable opening dots are clear of the final letter. All 47 Troubles page titles end in “troubles”, banners read “Vegetable troubles” at 4° clockwise, and existing advice labels are IDENTIFICATION / FIX / PREVENTION. FIX has no background. The 44 main vegetable-guide ranges in the index are bold; other references are regular.
 
-## Current page order
+## Historical page order
 
 | Printed pages | Content |
 | --- | --- |
@@ -46,6 +48,6 @@ The [second-proof production pair](../bookvault-second-proof-2026-11-22/README.m
 
 ## Rebuild deliberately
 
-`npm run book:preview` uses the frozen navigation-polish baseline and plans **offline**. It builds and checks both PDFs, then installs only hashes matching the recorded visual inspection. It does not export the catalogue or regenerate old openers. Changed input hashes or an unrecognised current book stop the process. [Rebuild details and preserved inputs](navigation-polish-2026-11-22/README.md#preserved-inputs-and-rebuild).
+The archived prior preview script uses the frozen navigation-polish baseline and plans **offline**. The current `npm run book:preview` publishes the adopted edition instead. It builds and checks both PDFs, then installs only hashes matching the recorded visual inspection. It does not export the catalogue or regenerate old openers. Changed input hashes or an unrecognised current book stop the process. [Rebuild details and preserved inputs](navigation-polish-2026-11-22/README.md#preserved-inputs-and-rebuild).
 
 The [title/copyright integration](title-copyright-integration-2026-11-22/INTEGRATION-CHECKS.json) records the earlier two-page removal. The [approved-artwork integration](integration-2026-11-22/INTEGRATION-CHECKS.json) owns exact component sources. Their preparation and installer scripts are historical: do not run them over the current book. Original approved PDFs, A4 originals and prior book checkpoints remain intact.

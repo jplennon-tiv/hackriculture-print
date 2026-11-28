@@ -35,6 +35,8 @@ use the admin-correction workflow with honest AI attribution. New copy cannot be
 self-approved. Print dependency signatures detect source/manual changes; refresh
 affected companions only after reviewing their meaning, not just their checksums.
 
+On 28 November John explicitly supplied Asparagus heading/care copy and requested its source update. The [one-record guarded save](docs/publication/asparagus-copy-revision-2026-11-28/SAVE-RECEIPT.json) changes annual-care full/short text in both units and the two corresponding display extracts, preserving full-source qualifications, exact prior bytes and unrelated metadata. Edited extracts are source-linked drafts; the separate current-book proof awaits review. This is a bounded author-requested exception, not broader source-rewrite authority.
+
 The current book-preparation task does not rewrite canonical gardening advice.
 The completed 31 October exception saves exactly John’s 24 selected Troubles star
 flags (two earlier Brassica flags plus 22 additions); potato slugs remain unstarred.

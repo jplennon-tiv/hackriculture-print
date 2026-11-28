@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-28",
+  "actor": "admin-correction: John supplied exact Celeriac blanching/earthing-up correction and requested matching source updates; also approved the preceding Brussels Sprouts revision on 28 November 2026. Recorded by AI:Codex",
+  "beforeRevision": "2de9e3adcd403c0ed345b706196cc9817f62afeb200ab0dbf4406deeda216e1a",
+  "result": {
+    "changed": 2,
+    "revision": "d847417cc89912d26087243133feb435edf6fe79adf264ae1ae3d1a8749632e0"
+  },
+  "backup": "/Users/johnlennon/Documents/web_site/hackriculture-data/backups/admin/2026-11-28T18-41-48.123Z-d32ec775-1414-4375-b1d4-17bba15efe52",
+  "exactPriorBytesVerified": true,
+  "records": [
+    {
+      "file": "vegetables/celeriac/celeriac.json",
+      "backup": "0.json"
+    },
+    {
+      "file": "vegetables/brussels_sprouts/brussels_sprouts.json",
+      "backup": "1.json"
+    }
+  ],
+  "changes": [
+    {
+      "record": "celeriac",
+      "beforeSha256": "79108ba17be6e752ab533bcde5abb1e9d7278c053bef7fc35316a0eccbee47b3",
+      "afterSha256": "f01e0f648de06a082a4c5e2f944740d3d9d04d61afd2c9ae5cfda85d3bc022d2"
+    },
+    {
+      "record": "brussels_sprouts",
+      "beforeSha256": "ab7df5348193c6b3a86690db32932542a93c78151e14b99825077f91dfd0ced9",
+      "afterSha256": "c5031e194663bc9193a2fef8ef620b071bf3227c3975bc22866b018e320a8d5f"
+    }
+  ],
+  "sourceChange": {
+    "field": "celeriac.introduction",
+    "before": "Celeriac, or turnip-rooted celery, is grown for its swollen stem-base rather than for crisp stalks. It brings a strong earthy celery flavour to soups, stews, salads and winter dishes, and stores well into spring if lifted and kept cool. Although it avoids much of the blanching and earthing-up work of celery, it is still a long-season crop that needs rich, moisture-retentive soil, steady watering in dry weather and a good start under cover. The roots are fibrous and shallow, so growth is checked badly on dry ground; heavy, well-composted soil suits it especially well. Most varieties are quite similar, but all need the whole season to make a good-sized root.",
+    "after": "Celeriac, or turnip-rooted celery, is grown for its swollen stem-base rather than for crisp stalks. It brings a strong earthy celery flavour to soups, stews, salads and winter dishes, and stores well into spring if lifted and kept cool. Unlike celery, it doesn't require blanching and earthing-up, but Celeriac still needs a full season, a good start under cover and rich, moisture-retentive soil. Water steadily in dry weather. The roots are fibrous and shallow, so growth is checked badly on dry ground; heavy, well-composted soil suits it especially well. Most varieties are quite similar, but all need the whole season to make a good-sized root.",
+    "preservation": "Full source retains its steady-watering instruction as a separate sentence, together with all other original material."
+  },
+  "workingCopy": {
+    "path": "src/print/book/workingCopy.ts",
+    "beforeSha256": "d444420a669c29c10d5471430eb2a4e9fe16a37199702f17b2637925126994c4",
+    "afterSha256": "f14547152ad44a00ac5de8b050d342b4258e3836cef633ddf553f5b895ffda85",
+    "change": "Only the Celeriac .intro expected canonical source and proposed compact text are updated."
+  },
+  "brusselsApproval": "Only harvesting extract status/timestamp/attribution updated after explicit “Good - approved.” No Sprouts copy changes.",
+  "validation": "Both complete records pass Zod before and after save; all other fields, ranks, artwork, locks and historical dependency signatures preserved.",
+  "dependencies": [],
+  "proof": "output/pdf/celeriac-copy-revision-2026-11-28/Vegetable-Guru-Celeriac-Review.pdf",
+  "proofSha256": "31c791810cd8d7d364368a45539e638c134f4f502fbd52257e75fff2677bfa94",
+  "fullInteriorChanged": false
+}

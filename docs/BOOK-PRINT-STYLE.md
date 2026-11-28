@@ -128,9 +128,17 @@ Use two open columns, fine separating rules, compact crop labels, condition
 headings and **IDENTIFICATION / FIX / PREVENTION** advice labels, as requested
 on 22 November. Preserve every existing paragraph; do not add a missing advice
 type just to make a triplet. Every page title, including continuations, ends in
-lowercase **troubles** and the upper-right banner reads **Vegetable troubles**
-on two lines, tilted 4° clockwise. FIX has no background highlight; retain its
-existing spacing and the full-entry feature panels. Natural entry heights and text
+lowercase **troubles**. The [26 November approved header](publication/troubles-header-navigation-trial-2026-11-26/APPROVAL.json)
+adds the category in the same position, 10 pt Nunito Sans 900 uppercase and
+category colour as the vegetable guides. The existing upper-right sticker stays
+tilted 4° clockwise and reads only **Page x of y**, centred in 12 pt Lilita;
+omit the second-line folio range. Counts refer to the current Troubles group.
+The six approved samples retain title typography and move the titles down
+6.5 pt; all body positions remain unchanged. Full-section installation is pending;
+the current official PDF still has the older two-line “Vegetable troubles” sticker.
+FIX has no background highlight or inherited label padding. Its left edge aligns
+with IDENTIFICATION, PREVENTION and the paragraph margin (27 November correction).
+Retain the full-entry feature panels. Natural entry heights and text
 wrapping beside illustrations provide density; no padded equal-height cards.
 Use the condition-heading and guide-advice roles in the shared type hierarchy;
 the Troubles reference retains 11.25 pt advice leading.

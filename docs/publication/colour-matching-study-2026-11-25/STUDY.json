@@ -1,0 +1,160 @@
+{
+  "date": "2026-11-25",
+  "status": "deferred until physical proof review; revisit alongside DPI uplift before next print version",
+  "official_pdf_unchanged_sha256": "99f0f0e9e2416d24fc1208089f6f044314e7929e0fadf640be0a248e9bc1f7d8",
+  "source_pdf": "output/pdf/bookvault-second-proof-2026-11-22/interior/Vegetable-Guru-Interior-Production-Preparation.pdf",
+  "source_pdf_sha256": "e1d870ce328a0fdc76f447c69f7512f7c34d805caaccd3f4c196b625ec90b3c1",
+  "target_profile": "docs/publication/bookvault-print-ready/assets/ISOcoated_v2_300_eci.icc",
+  "target_profile_sha256": "c6b4b62f0726243742eced8b9669476a6be89e581f50a7600ed8b6fcbb9cdab8",
+  "common_conversion": "sRGB to ISO Coated v2 300% FOGRA39, relative colourimetric + black-point compensation; then target CMYK to sRGB display, relative colourimetric; no paper-white simulation",
+  "notes": [
+    "Both A and B start from original RGB source, not a CMYK round-trip",
+    "A is common-profile control, not the current assembled PDF",
+    "Same pixel dimensions, crops and scene geometry; no image regeneration or sharpening",
+    "B uses modest highlight-protected luminance curves; divider uses only a green-dominance chroma reduction",
+    "Original source, active masters, archived files and ordered pair are not written"
+  ],
+  "samples": [
+    {
+      "id": 1,
+      "name": "Digging: soil and spade",
+      "folio": 156,
+      "box": [
+        67.904,
+        445.819,
+        249.496,
+        548.019
+      ],
+      "gamma": 0.86,
+      "note": "Lift soil midtones and shadows; retain a convincing dark base.",
+      "source_pdf": "output/pdf/bookvault-second-proof-2026-11-22/interior/Vegetable-Guru-Interior-Production-Preparation.pdf",
+      "render_crop_pixels": [
+        340,
+        747,
+        1247,
+        1257
+      ],
+      "pixels": [
+        907,
+        510
+      ],
+      "source_sha256": "6592030e20effbd14b7803a4495786181bae42bef7eeaba3df0afb75156dda67",
+      "screen_change_mean_abs": 10.609782303218973
+    },
+    {
+      "id": 2,
+      "name": "No-dig: beds and compost",
+      "folio": 156,
+      "box": [
+        266.496,
+        445.819,
+        447.96,
+        548.019
+      ],
+      "gamma": 0.9,
+      "note": "Open the compost and lawn shadows without whitening the paving.",
+      "source_pdf": "output/pdf/bookvault-second-proof-2026-11-22/interior/Vegetable-Guru-Interior-Production-Preparation.pdf",
+      "render_crop_pixels": [
+        1333,
+        747,
+        2239,
+        1257
+      ],
+      "pixels": [
+        906,
+        510
+      ],
+      "source_sha256": "8b715483545ce9e5872a974ff3d623f6048bd36055cd375b10e4f3eda52950f5",
+      "screen_change_mean_abs": 6.648122177494987
+    },
+    {
+      "id": 3,
+      "name": "Growing Techniques divider",
+      "folio": 145,
+      "file": "docs/publication/artwork-proposals/2026-11-24-growing-techniques-jeans-12/assets/Background-Old-Jeans.png",
+      "gamma": 1.0,
+      "green_chroma_reduction": 0.12,
+      "note": "Restrain the brightest yellow-greens; preserve skin, denim and overall light.",
+      "source_file_sha256": "5e995fed1321d4f22647eab847881a94e71b7d428a3c5e2781aace1c76a2d075",
+      "pixels": [
+        1099,
+        1431
+      ],
+      "source_sha256": "66a1ea1749b43084352af6845eff18cb1625815e88d1a515c8347f41c42b8a10",
+      "screen_change_mean_abs": 1.0675431384480778
+    },
+    {
+      "id": 4,
+      "name": "Compost: timber and dark detail",
+      "folio": 154,
+      "box": [
+        60.5039349212,
+        399.2317314576,
+        455.5039176629,
+        564.3188836989
+      ],
+      "gamma": 0.95,
+      "note": "A smaller lift: shadow-preserving print conversion already does useful work.",
+      "source_pdf": "output/pdf/bookvault-second-proof-2026-11-22/interior/Vegetable-Guru-Interior-Production-Preparation.pdf",
+      "render_crop_pixels": [
+        303,
+        666,
+        2277,
+        1490
+      ],
+      "pixels": [
+        1974,
+        824
+      ],
+      "source_sha256": "eeb56728d6bceb4380878cd4b6aa6e4078c593dd95732b1af8bf6710493c9955",
+      "screen_change_mean_abs": 3.36212838092615
+    },
+    {
+      "id": 5,
+      "name": "Greenhouse: pots and shaded foliage",
+      "folio": 168,
+      "box": [
+        31.0039360704,
+        209.1739369767,
+        249.2539269766,
+        354.6739309142
+      ],
+      "gamma": 0.92,
+      "note": "Improve separation in the shaded pots and soil; protect the bright structure.",
+      "source_pdf": "output/pdf/bookvault-second-proof-2026-11-22/interior/Vegetable-Guru-Interior-Production-Preparation.pdf",
+      "render_crop_pixels": [
+        156,
+        1714,
+        1246,
+        2440
+      ],
+      "pixels": [
+        1090,
+        726
+      ],
+      "source_sha256": "cb243d89d6c2ed1c1fadea65b62ceb4f3118489fb76ee36c8eaada50f079f2c0",
+      "screen_change_mean_abs": 4.897325633313957
+    },
+    {
+      "id": 6,
+      "name": "Winter kale: cool seasonal colour",
+      "folio": 149,
+      "resource": "/FormXob.99af7a2fca75854faaf477b67014ff0c",
+      "gamma": 0.97,
+      "note": "A very small tonal lift, retaining the cool winter atmosphere.",
+      "source_pdf": "output/pdf/bookvault-second-proof-2026-11-22/interior/Vegetable-Guru-Interior-Production-Preparation.pdf",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "source_sha256": "4cddb92702c5d0cae67c3031ed50e1050c17fb8d59cd4500d1f1ffd426ae2587",
+      "screen_change_mean_abs": 1.9907095804854555
+    }
+  ],
+  "pdf": "output/pdf/colour-matching-study-2026-11-25/Vegetable-Guru-Colour-Matching-Comparison.pdf",
+  "pdf_sha256": "c41cf1630a7aa5dc23ef9f773e66456af89e1b01a69620abe3d171464cd3b3a9",
+  "pdf_bytes": 39724607,
+  "pdf_pages": 7,
+  "lcms_version": "2.19",
+  "decision": "DECISION.json"
+}

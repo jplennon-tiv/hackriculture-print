@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-28",
+  "actor": "admin-correction: John supplied exact Parsnip previous-year compost/manure clarification and requested matching source updates; also approved the preceding Mushroom revision on 28 November 2026. Recorded by AI:Codex",
+  "beforeRevision": "0aee3c931967054e92b94afc39e789d0f3bfd5f068a068eb2ed090f7138bac76",
+  "result": {
+    "changed": 2,
+    "revision": "2a492353b5083a7ea25f02dc4884cdbfd69a9ab45dfb9417e5af2caa2dad85ba"
+  },
+  "backup": "/Users/johnlennon/Documents/web_site/hackriculture-data/backups/admin/2026-11-28T18-53-12.524Z-1254d1fb-62cf-4e72-b255-ea34e4a087c0",
+  "exactPriorBytesVerified": true,
+  "records": [
+    {
+      "file": "vegetables/parsnip/parsnip.json",
+      "backup": "0.json"
+    },
+    {
+      "file": "vegetables/mushroom/mushroom.json",
+      "backup": "1.json"
+    }
+  ],
+  "changes": [
+    {
+      "record": "parsnip",
+      "beforeSha256": "1977503ee1825cb07bac8be806c656e3aa7bc024ed7bbf45ffdbff7f175529e4",
+      "afterSha256": "c1b0b93f83bb2a2f0a59546f79844433d381b77ab7fba48515c8e261340c332e"
+    },
+    {
+      "record": "mushroom",
+      "beforeSha256": "7d630ea090153290107ad5ae1c411085e65bc6e8b89e790ead68722e59c63f55",
+      "afterSha256": "b48c4c9bec52a080f61dc82290d0ae5449910c184e2b4e94be5d94a49afe66c1"
+    }
+  ],
+  "sourceChange": {
+    "field": "parsnip.introduction",
+    "before": "Parsnips are slow, deep-rooting biennials grown for their long white tap roots, which are at their sweetest after cold weather has turned starches into sugars. They take up the ground for a long season and the seedlings are small and slow to appear, but once established they need little more than clean soil, moisture while young and occasional weeding. Fresh seed improves germination; cold or dry soil and excessive sowing depth can also cause a blank row. The best roots come from deep, humus-rich, stone-free soil, preferably undug or improved for a previous crop rather than freshly manured. Roots can be lifted from autumn onwards and many can be left safely in the ground through winter, although the last roots should be dug before spring growth turns them woody and sends them up to flower.",
+    "after": "Parsnips are slow, deep-rooting biennials grown for their long white tap roots, which are at their sweetest after cold weather has turned starches into sugars. They take up the ground for a long season and the seedlings are small and slow to appear, but once established they need little more than clean soil, moisture while young and occasional weeding. Fresh seed improves germination; cold or dry soil and excessive sowing depth can also cause a blank row. Deep, humus-rich, stone-free ground gives the best roots, — ideally improved with compost or well-rotted manure the previous year rather than right before sowing. Roots can be lifted from autumn onwards and many can be left safely in the ground through winter, although the last roots should be dug before spring growth turns them woody and sends them up to flower.",
+    "preservation": "Full source retains its harvesting and winter-storage sentence, together with all other original material."
+  },
+  "workingCopy": {
+    "path": "src/print/book/workingCopy.ts",
+    "beforeSha256": "0f4a5d1b3bdfe89e1cfbe1e55e648eb38d25c7a6c920e1b8bc6d043bbf89cff5",
+    "afterSha256": "40088e7bc1b8dbe3698f196f4d3901f5caec68a597b98b526bf8051ffc9b9f50",
+    "change": "Only the Parsnip .intro expected display source and proposed compact text are updated."
+  },
+  "mushroomApproval": "Only introduction extract status/timestamp/attribution updated after explicit “Good - approved.” No Mushroom copy changes.",
+  "validation": "Both complete records pass Zod before and after save; all other fields, ranks, artwork, locks and historical dependency signatures preserved.",
+  "dependencies": [],
+  "proof": "output/pdf/parsnip-copy-revision-2026-11-28/Vegetable-Guru-Parsnip-Review.pdf",
+  "proofSha256": "bf4653c14541659b96b3eb0ffdc44d2560008fe995a1de7b7443a9354efd299f",
+  "fullInteriorChanged": false
+}

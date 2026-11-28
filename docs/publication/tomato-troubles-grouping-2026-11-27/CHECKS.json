@@ -1,0 +1,680 @@
+{
+  "status": "Draft for John\u2019s review; not installed",
+  "sources": {
+    "output/pdf/current/Vegetable-Guru-Interior.pdf": "99f0f0e9e2416d24fc1208089f6f044314e7929e0fadf640be0a248e9bc1f7d8",
+    "output/pdf/troubles-fix-audit-2026-11-27/Vegetable-Guru-Troubles-FIX-Alignment.pdf": "23ce6ac45d3874f77aa39c1279fe75c61c65e830e1d45731576081295e1528f6",
+    "output/pdf/troubles-fix-extract-2026-11-27/Vegetable-Guru-First-Ten-FIX-Rewrites.pdf": "d681862ec0a3cd30ee45bd61325054b91e197a31a6e854e6f5dca2ea7a9d974d"
+  },
+  "output": "output/pdf/tomato-troubles-grouping-2026-11-27/Vegetable-Guru-Tomato-Troubles-Grouped.pdf",
+  "outputSha256": "87e7f376f2a7ee00131aef356d9494f500680cee19d266a706494188f8b0bdf8",
+  "pages": 5,
+  "folios": [
+    137,
+    138,
+    139,
+    140,
+    141
+  ],
+  "originalOrder": [
+    "potato_blight",
+    "aphids",
+    "split_fruit",
+    "grey_mould_botrytis",
+    "tomato_leaf_mould",
+    "greenhouse_whitefly",
+    "blossom_drop",
+    "potato_blight_2",
+    "virus",
+    "blossom_end_rot",
+    "magnesium_deficiency",
+    "blotchy_ripening",
+    "greenback",
+    "slugs",
+    "leaf_roll",
+    "root_rot",
+    "foot_rot",
+    "stem_rot_didymella",
+    "verticillium_wilt",
+    "cutworm",
+    "dry_set",
+    "sun_scald",
+    "eelworm",
+    "tomato_moth",
+    "hollow_fruit",
+    "ghost_spot",
+    "hormone_damage",
+    "buckeye_rot"
+  ],
+  "groups": [
+    {
+      "title": "Leaves & shoots",
+      "keys": [
+        "potato_blight",
+        "aphids",
+        "tomato_leaf_mould",
+        "greenhouse_whitefly",
+        "virus",
+        "magnesium_deficiency",
+        "leaf_roll",
+        "verticillium_wilt",
+        "hormone_damage"
+      ]
+    },
+    {
+      "title": "Fruit & flowers",
+      "keys": [
+        "split_fruit",
+        "blossom_drop",
+        "potato_blight_2",
+        "blossom_end_rot",
+        "blotchy_ripening",
+        "greenback",
+        "slugs",
+        "dry_set",
+        "sun_scald",
+        "tomato_moth",
+        "hollow_fruit",
+        "ghost_spot",
+        "buckeye_rot"
+      ]
+    },
+    {
+      "title": "Stems & roots",
+      "keys": [
+        "grey_mould_botrytis",
+        "root_rot",
+        "foot_rot",
+        "stem_rot_didymella",
+        "cutworm",
+        "eelworm"
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "key": "potato_blight",
+      "group": "Leaves & shoots",
+      "sourceFolio": 137,
+      "sourceRect": [
+        48.1875,
+        97.5234375,
+        267.45703125,
+        338.43359965625
+      ],
+      "folio": 137,
+      "column": 0,
+      "x": 48.1875,
+      "y": 97.5234375,
+      "height": 240.91016215625,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.90000000152213e-05,
+      "nativeGlyphsPreserved": 420,
+      "footerClearancePt": 310.73827534375
+    },
+    {
+      "key": "aphids",
+      "group": "Leaves & shoots",
+      "sourceFolio": 137,
+      "sourceRect": [
+        48.1875,
+        344.43359965625,
+        267.45703125,
+        519.34376084375
+      ],
+      "folio": 137,
+      "column": 0,
+      "x": 48.1875,
+      "y": 344.43359965625,
+      "height": 174.91016118750002,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.90000000152213e-05,
+      "nativeGlyphsPreserved": 340,
+      "footerClearancePt": 129.82811415624997
+    },
+    {
+      "key": "tomato_leaf_mould",
+      "group": "Leaves & shoots",
+      "sourceFolio": 137,
+      "sourceRect": [
+        282.45703125,
+        447.242634140625,
+        501.7265625,
+        632.652795828125
+      ],
+      "folio": 137,
+      "column": 1,
+      "x": 282.45703125,
+      "y": 97.5234375,
+      "height": 185.41016168750002,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.864062512093369e-05,
+      "nativeGlyphsPreserved": 378,
+      "footerClearancePt": 366.2382758125
+    },
+    {
+      "key": "greenhouse_whitefly",
+      "group": "Leaves & shoots",
+      "sourceFolio": 138,
+      "sourceRect": [
+        22.67578125,
+        60.0,
+        241.9453125,
+        289.66016215625007
+      ],
+      "folio": 137,
+      "column": 1,
+      "x": 282.45703125,
+      "y": 288.9335991875,
+      "height": 229.66016215625007,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.881250006543269e-05,
+      "nativeGlyphsPreserved": 436,
+      "footerClearancePt": 130.5781136562499
+    },
+    {
+      "key": "virus",
+      "group": "Leaves & shoots",
+      "sourceFolio": 138,
+      "sourceRect": [
+        256.9453125,
+        226.66016121874998,
+        476.21484375,
+        416.820322875
+      ],
+      "folio": 138,
+      "column": 0,
+      "x": 22.67578125,
+      "y": 60,
+      "height": 190.16016165625,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.9218750089276e-05,
+      "nativeGlyphsPreserved": 407,
+      "footerClearancePt": 399.01171334375
+    },
+    {
+      "key": "magnesium_deficiency",
+      "group": "Leaves & shoots",
+      "sourceFolio": 139,
+      "sourceRect": [
+        48.1875,
+        60.0,
+        267.45703125,
+        234.16016121874986
+      ],
+      "folio": 138,
+      "column": 0,
+      "x": 22.67578125,
+      "y": 256.16016165625,
+      "height": 174.16016121874986,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.934375001790613e-05,
+      "nativeGlyphsPreserved": 375,
+      "footerClearancePt": 218.85155212500013
+    },
+    {
+      "key": "leaf_roll",
+      "group": "Leaves & shoots",
+      "sourceFolio": 139,
+      "sourceRect": [
+        282.45703125,
+        244.68359824999993,
+        501.7265625,
+        403.832471578125
+      ],
+      "folio": 138,
+      "column": 0,
+      "x": 22.67578125,
+      "y": 436.3203228749999,
+      "height": 159.1488733281251,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.937500008532879e-05,
+      "nativeGlyphsPreserved": 237,
+      "footerClearancePt": 53.702678796875034
+    },
+    {
+      "key": "verticillium_wilt",
+      "group": "Leaves & shoots",
+      "sourceFolio": 140,
+      "sourceRect": [
+        22.67578125,
+        423.57032240624994,
+        241.9453125,
+        608.980483625
+      ],
+      "folio": 138,
+      "column": 1,
+      "x": 256.9453125,
+      "y": 60,
+      "height": 185.4101612187501,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.9406250039064616e-05,
+      "nativeGlyphsPreserved": 375,
+      "footerClearancePt": 403.7617137812499
+    },
+    {
+      "key": "hormone_damage",
+      "group": "Leaves & shoots",
+      "sourceFolio": 141,
+      "sourceRect": [
+        282.45703125,
+        226.66016121874964,
+        501.7265625,
+        405.57032240624994
+      ],
+      "folio": 138,
+      "column": 1,
+      "x": 256.9453125,
+      "y": 251.4101612187501,
+      "height": 178.9101611875003,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.899999956047395e-05,
+      "nativeGlyphsPreserved": 369,
+      "footerClearancePt": 218.8515525937496
+    },
+    {
+      "key": "split_fruit",
+      "group": "Fruit & flowers",
+      "sourceFolio": 137,
+      "sourceRect": [
+        282.45703125,
+        97.5234375,
+        501.7265625,
+        256.332472953125
+      ],
+      "folio": 138,
+      "column": 1,
+      "x": 256.9453125,
+      "y": 436.3203224062504,
+      "height": 158.80903545312498,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.90937496490551e-05,
+      "nativeGlyphsPreserved": 280,
+      "footerClearancePt": 54.042517140624625
+    },
+    {
+      "key": "blossom_drop",
+      "group": "Fruit & flowers",
+      "sourceFolio": 138,
+      "sourceRect": [
+        22.67578125,
+        295.66016215625007,
+        241.9453125,
+        468.3203238125001
+      ],
+      "folio": 139,
+      "column": 0,
+      "x": 48.1875,
+      "y": 60,
+      "height": 172.66016165625,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.9156250124960934e-05,
+      "nativeGlyphsPreserved": 347,
+      "footerClearancePt": 416.51171334375
+    },
+    {
+      "key": "potato_blight_2",
+      "group": "Fruit & flowers",
+      "sourceFolio": 138,
+      "sourceRect": [
+        256.9453125,
+        60.0,
+        476.21484375,
+        220.66016121874998
+      ],
+      "folio": 139,
+      "column": 0,
+      "x": 48.1875,
+      "y": 238.66016165625,
+      "height": 160.66016121874998,
+      "inheritedHeaderFragmentRemoved": true,
+      "maxNativeGeometryErrorPt": 3.934375001790613e-05,
+      "nativeGlyphsPreserved": 337,
+      "footerClearancePt": 249.851552125
+    },
+    {
+      "key": "blossom_end_rot",
+      "group": "Fruit & flowers",
+      "sourceFolio": 138,
+      "sourceRect": [
+        256.9453125,
+        422.820322875,
+        476.21484375,
+        638.9804845625
+      ],
+      "folio": 139,
+      "column": 0,
+      "x": 48.1875,
+      "y": 405.320322875,
+      "height": 216.16016168750002,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.900000012890814e-05,
+      "nativeGlyphsPreserved": 351,
+      "footerClearancePt": 27.69139043749999
+    },
+    {
+      "key": "blotchy_ripening",
+      "group": "Fruit & flowers",
+      "sourceFolio": 139,
+      "sourceRect": [
+        48.1875,
+        240.16016121874986,
+        267.45703125,
+        412.82032240624994
+      ],
+      "folio": 139,
+      "column": 1,
+      "x": 282.45703125,
+      "y": 60,
+      "height": 172.66016118750008,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.921874991874574e-05,
+      "nativeGlyphsPreserved": 348,
+      "footerClearancePt": 416.5117138124999
+    },
+    {
+      "key": "greenback",
+      "group": "Fruit & flowers",
+      "sourceFolio": 139,
+      "sourceRect": [
+        48.1875,
+        418.82032240624994,
+        267.45703125,
+        584.0039206562501
+      ],
+      "folio": 139,
+      "column": 1,
+      "x": 282.45703125,
+      "y": 238.66016118750008,
+      "height": 165.18359825000016,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.921874991874574e-05,
+      "nativeGlyphsPreserved": 294,
+      "footerClearancePt": 245.32811556249976
+    },
+    {
+      "key": "slugs",
+      "group": "Fruit & flowers",
+      "sourceFolio": 139,
+      "sourceRect": [
+        282.45703125,
+        60.0,
+        501.7265625,
+        238.68359824999993
+      ],
+      "folio": 139,
+      "column": 1,
+      "x": 282.45703125,
+      "y": 409.84375943750024,
+      "height": 178.68359824999993,
+      "inheritedHeaderFragmentRemoved": true,
+      "maxNativeGeometryErrorPt": 3.856249981026849e-05,
+      "nativeGlyphsPreserved": 357,
+      "footerClearancePt": 60.64451731249983
+    },
+    {
+      "key": "dry_set",
+      "group": "Fruit & flowers",
+      "sourceFolio": 140,
+      "sourceRect": [
+        256.9453125,
+        244.68359825000016,
+        476.21484375,
+        417.3437599062504
+      ],
+      "folio": 140,
+      "column": 0,
+      "x": 22.67578125,
+      "y": 60,
+      "height": 172.66016165625024,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.925000015669866e-05,
+      "nativeGlyphsPreserved": 320,
+      "footerClearancePt": 416.51171334374976
+    },
+    {
+      "key": "sun_scald",
+      "group": "Fruit & flowers",
+      "sourceFolio": 140,
+      "sourceRect": [
+        256.9453125,
+        423.3437599062504,
+        476.21484375,
+        582.0824693906254
+      ],
+      "folio": 140,
+      "column": 0,
+      "x": 22.67578125,
+      "y": 238.66016165625024,
+      "height": 158.73870948437502,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.925000021354208e-05,
+      "nativeGlyphsPreserved": 291,
+      "footerClearancePt": 251.77300385937474
+    },
+    {
+      "key": "tomato_moth",
+      "group": "Fruit & flowers",
+      "sourceFolio": 141,
+      "sourceRect": [
+        48.1875,
+        251.4101612187501,
+        267.45703125,
+        410.5824717656251
+      ],
+      "folio": 140,
+      "column": 0,
+      "x": 22.67578125,
+      "y": 403.39887114062526,
+      "height": 159.172310546875,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.907812487113915e-05,
+      "nativeGlyphsPreserved": 275,
+      "footerClearancePt": 86.60069331249974
+    },
+    {
+      "key": "hollow_fruit",
+      "group": "Fruit & flowers",
+      "sourceFolio": 141,
+      "sourceRect": [
+        48.1875,
+        416.5824717656251,
+        267.45703125,
+        579.7426329843752
+      ],
+      "folio": 140,
+      "column": 1,
+      "x": 256.9453125,
+      "y": 60,
+      "height": 163.1601612187501,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.876562516325066e-05,
+      "nativeGlyphsPreserved": 347,
+      "footerClearancePt": 426.0117137812499
+    },
+    {
+      "key": "ghost_spot",
+      "group": "Fruit & flowers",
+      "sourceFolio": 141,
+      "sourceRect": [
+        282.45703125,
+        60.0,
+        501.7265625,
+        220.66016121874964
+      ],
+      "folio": 140,
+      "column": 1,
+      "x": 256.9453125,
+      "y": 229.1601612187501,
+      "height": 160.66016121874964,
+      "inheritedHeaderFragmentRemoved": true,
+      "maxNativeGeometryErrorPt": 3.878124988432319e-05,
+      "nativeGlyphsPreserved": 304,
+      "footerClearancePt": 259.3515525625003
+    },
+    {
+      "key": "buckeye_rot",
+      "group": "Fruit & flowers",
+      "sourceFolio": 141,
+      "sourceRect": [
+        282.45703125,
+        411.57032240624994,
+        501.7265625,
+        570.332469578125
+      ],
+      "folio": 140,
+      "column": 1,
+      "x": 256.9453125,
+      "y": 395.8203224374997,
+      "height": 158.76214717187509,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.8968750232015736e-05,
+      "nativeGlyphsPreserved": 284,
+      "footerClearancePt": 94.58940539062519
+    },
+    {
+      "key": "grey_mould_botrytis",
+      "group": "Stems & roots",
+      "sourceFolio": 137,
+      "sourceRect": [
+        282.45703125,
+        262.332472953125,
+        501.7265625,
+        441.242634140625
+      ],
+      "folio": 141,
+      "column": 0,
+      "x": 48.1875,
+      "y": 60,
+      "height": 178.91016118750002,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.895312505619586e-05,
+      "nativeGlyphsPreserved": 352,
+      "footerClearancePt": 410.2617138125
+    },
+    {
+      "key": "root_rot",
+      "group": "Stems & roots",
+      "sourceFolio": 139,
+      "sourceRect": [
+        282.45703125,
+        409.832471578125,
+        501.7265625,
+        581.7426327968751
+      ],
+      "folio": 141,
+      "column": 0,
+      "x": 48.1875,
+      "y": 244.91016118750002,
+      "height": 171.9101612187501,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.9390625033774995e-05,
+      "nativeGlyphsPreserved": 344,
+      "footerClearancePt": 232.3515525937499
+    },
+    {
+      "key": "foot_rot",
+      "group": "Stems & roots",
+      "sourceFolio": 140,
+      "sourceRect": [
+        22.67578125,
+        60.0,
+        241.9453125,
+        236.6601612187501
+      ],
+      "folio": 141,
+      "column": 0,
+      "x": 48.1875,
+      "y": 422.8203224062501,
+      "height": 176.6601612187501,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.859374987769115e-05,
+      "nativeGlyphsPreserved": 311,
+      "footerClearancePt": 49.691391374999796
+    },
+    {
+      "key": "stem_rot_didymella",
+      "group": "Stems & roots",
+      "sourceFolio": 140,
+      "sourceRect": [
+        22.67578125,
+        242.6601612187501,
+        241.9453125,
+        417.57032240624994
+      ],
+      "folio": 141,
+      "column": 1,
+      "x": 282.45703125,
+      "y": 60,
+      "height": 174.91016118749985,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.921875020296284e-05,
+      "nativeGlyphsPreserved": 317,
+      "footerClearancePt": 414.26171381250015
+    },
+    {
+      "key": "cutworm",
+      "group": "Stems & roots",
+      "sourceFolio": 140,
+      "sourceRect": [
+        256.9453125,
+        60.0,
+        476.21484375,
+        238.68359825000016
+      ],
+      "folio": 141,
+      "column": 1,
+      "x": 282.45703125,
+      "y": 240.91016118749985,
+      "height": 178.68359825000016,
+      "inheritedHeaderFragmentRemoved": true,
+      "maxNativeGeometryErrorPt": 3.8812500122276106e-05,
+      "nativeGlyphsPreserved": 339,
+      "footerClearancePt": 229.5781155625
+    },
+    {
+      "key": "eelworm",
+      "group": "Stems & roots",
+      "sourceFolio": 141,
+      "sourceRect": [
+        48.1875,
+        60.0,
+        267.45703125,
+        245.4101612187501
+      ],
+      "folio": 141,
+      "column": 1,
+      "x": 282.45703125,
+      "y": 425.5937594375,
+      "height": 185.4101612187501,
+      "inheritedHeaderFragmentRemoved": false,
+      "maxNativeGeometryErrorPt": 3.856250003764217e-05,
+      "nativeGlyphsPreserved": 360,
+      "footerClearancePt": 38.1679543437499
+    }
+  ],
+  "exactStablePartition": true,
+  "all28EntriesRetained": true,
+  "canonicalDataChanged": false,
+  "officialInteriorChanged": false,
+  "units": "Both: all entry copy and typography reused verbatim; no unit-specific changes.",
+  "groupHeadingsDisplayed": false,
+  "groupedOrderUnchangedFromPreviousProof": true,
+  "visualReview": {
+    "actualFacingSpreads": [
+      [
+        136,
+        137
+      ],
+      [
+        138,
+        139
+      ],
+      [
+        140,
+        141
+      ]
+    ],
+    "result": "All three group headings and their reserved spaces removed. All 28 entries, advice, artwork and grouped order preserved. No clipping or collisions found.",
+    "minimumFooterClearancePt": 27.69139043749999
+  }
+}

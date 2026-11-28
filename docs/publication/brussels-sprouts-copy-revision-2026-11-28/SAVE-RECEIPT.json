@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-28",
+  "actor": "admin-correction: John requested the Brussels Sprouts cabbage-substitute wording and source update, and approved the preceding Asparagus revision on 28 November 2026; recorded by AI:Codex",
+  "beforeRevision": "1ab15801dc23dee83ce5c4e4d93bcb776741c1af1858b40c74ad117852f8f1d3",
+  "result": {
+    "changed": 2,
+    "revision": "2de9e3adcd403c0ed345b706196cc9817f62afeb200ab0dbf4406deeda216e1a"
+  },
+  "backup": "/Users/johnlennon/Documents/web_site/hackriculture-data/backups/admin/2026-11-28T18-37-14.533Z-465c8bfb-b8cd-4738-8fec-27b7aecf796e",
+  "exactPriorBytesVerified": true,
+  "records": [
+    {
+      "file": "vegetables/brussels_sprouts/brussels_sprouts.json",
+      "backup": "0.json"
+    },
+    {
+      "file": "vegetables/asparagus/asparagus.json",
+      "backup": "1.json"
+    }
+  ],
+  "changes": [
+    {
+      "path": "brussels_sprouts/harvesting/3/text",
+      "before": "By late winter, remaining sprouts may open out and send up a rapidly elongating flowering stem. This is still edible while small and tender, and the top of the plant can also be eaten as cabbage.",
+      "after": "By late winter, remaining sprouts may open out and send up a rapidly elongating flowering stem. The shoots are still edible while small and tender; use tender shoots and leafy tops as a cabbage substitute."
+    },
+    {
+      "path": "brussels_sprouts/harvesting/3/short_text",
+      "before": "Eat tender flowering shoots and the leafy top before they toughen.",
+      "after": "Eat tender flowering shoots and leafy tops as a cabbage substitute before they toughen."
+    },
+    {
+      "path": "brussels_sprouts/ai_print_extracts/sections/harvesting/value/2/text",
+      "before": "After button cropping, use tender shoots and leafy tops. Chop finished stems for compost by late spring.",
+      "after": "After button cropping, use tender shoots and leafy tops as a cabbage substitute. Chop finished stems for compost by late spring."
+    },
+    {
+      "path": "brussels_sprouts/ai_print_extracts/sections/harvesting/dependencies/harvesting",
+      "before": "fnv1a64:9dde0d0ffcfd7b74",
+      "after": "fnv1a64:c77fdd8b1a643195"
+    },
+    {
+      "path": "brussels_sprouts/ai_print_extracts/sections/harvesting/output_checksum",
+      "before": "fnv1a64:ec473124e4ee18a0",
+      "after": "fnv1a64:1b6e9c65ee1a5cc8"
+    },
+    {
+      "path": "brussels_sprouts/ai_print_extracts/sections/harvesting/updated_at",
+      "before": "2026-09-30T13:42:41.216Z",
+      "after": "2026-11-28T18:37:14.354Z"
+    },
+    {
+      "path": "brussels_sprouts/ai_print_extracts/sections/harvesting/updated_by",
+      "before": "John approval recorded by AI:Codex",
+      "after": "AI:Codex, implementing John’s exact requested wording"
+    },
+    {
+      "path": "brussels_sprouts/ai_print_extracts/sections/harvesting/status",
+      "before": "approved",
+      "after": "draft"
+    },
+    {
+      "path": "brussels_sprouts/ai_print_extracts/sections/harvesting/editorial_note",
+      "before": "RHS harvest readiness replaces the misleading yellow-leaf trigger. Main button season distinguished from extended varieties and edible tops; five source entries combined into three. Full master advice retained. Coordinated with neighbouring widgets; selection is complete, not a prefix for automatic top-up. See WIDGET-COORDINATION.md. Richer A content review, 30 September: restored source-supported detail while retaining the previous selected text. Added source paths: harvesting.2. Draft for John’s review.",
+      "after": "RHS harvest readiness replaces the misleading yellow-leaf trigger. Main button season distinguished from extended varieties and edible tops; five source entries combined into three. Full master advice retained. Coordinated with neighbouring widgets; selection is complete, not a prefix for automatic top-up. See WIDGET-COORDINATION.md. Richer A content review, 30 September: restored source-supported detail while retaining the previous selected text. Added source paths: harvesting.2. Draft for John’s review. 28 November 2026: John adds “as a cabbage substitute” to the late-shoots/leafy-tops paragraph. Exact wording and native page 29 proof in brussels-sprouts-copy-revision-2026-11-28; other selected harvesting text retained."
+    },
+    {
+      "path": "asparagus/ai_print_extracts/sections/key_notes/updated_at",
+      "before": "2026-11-28T18:18:56.118Z",
+      "after": "2026-11-28T18:37:14.354Z"
+    },
+    {
+      "path": "asparagus/ai_print_extracts/sections/key_notes/updated_by",
+      "before": "AI:Codex, implementing John’s exact requested wording",
+      "after": "John approval (“Goo - approved.”), recorded by AI:Codex on 28 November 2026"
+    },
+    {
+      "path": "asparagus/ai_print_extracts/sections/key_notes/status",
+      "before": "draft",
+      "after": "approved"
+    },
+    {
+      "path": "asparagus/ai_print_extracts/sections/looking_after_the_crop/updated_at",
+      "before": "2026-11-28T18:18:56.119Z",
+      "after": "2026-11-28T18:37:14.354Z"
+    },
+    {
+      "path": "asparagus/ai_print_extracts/sections/looking_after_the_crop/updated_by",
+      "before": "AI:Codex, implementing John’s exact requested wording",
+      "after": "John approval (“Goo - approved.”), recorded by AI:Codex on 28 November 2026"
+    },
+    {
+      "path": "asparagus/ai_print_extracts/sections/looking_after_the_crop/status",
+      "before": "draft",
+      "after": "approved"
+    }
+  ],
+  "validation": "Both complete records and all harvesting entries pass schema checks before and after save. Only Brussels harvesting full/short and the selected extract change; Asparagus is approval metadata only. All ranks, artwork, unknown fields, locks, other copy and historical layout metadata are retained.",
+  "dependencies": [
+    "key_notes: source changed; existing source rendering used.",
+    "final_tips: source changed; existing source rendering used."
+  ],
+  "sourceNote": "Canonical harvesting[3] already described eating the top as cabbage. Its full and short advice now explicitly includes tender shoots and leafy tops. Stem disposal, timing and other advice remain unchanged.",
+  "proof": "output/pdf/brussels-sprouts-copy-revision-2026-11-28/Vegetable-Guru-Brussels-Sprouts-Review.pdf",
+  "proofSha256": "5c75e07885d5ad9d634ca5de80754ddb33e8329b98c8fb1ad65e3fedfba3ba4f",
+  "asparagusApproval": {
+    "quote": "Goo - approved.",
+    "sourceProof": "docs/publication/asparagus-copy-revision-2026-11-28/CHECKS.json"
+  },
+  "fullInteriorChanged": false
+}

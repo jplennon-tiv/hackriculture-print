@@ -1,14 +1,31 @@
-// Frozen approved-page assembly. No catalogue export or legacy opener regeneration.
+// Publish/verify the accepted current edition; never reinstall a retired assembly.
 import fs from 'node:fs';
 import path from 'node:path';
-import {execFileSync} from 'node:child_process';
-import {root} from './lib/book-content.mjs';
-const python=process.env.BOOK_PYTHON||'/Users/johnlennon/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3';
-const manifest=path.join(root,'docs/publication/whole-book-order-preview/navigation-polish-2026-11-22/SOURCE.json');
-if(!fs.existsSync(manifest))throw new Error('The approved 22 November source manifest is missing. Restore it before rebuilding; do not fall back to older page designs.');
-for(const kind of ['reading','native']) {
-  execFileSync(python,['scripts/book-navigation-polish.py','build',kind],{cwd:root,stdio:'inherit'});
-  execFileSync(python,['scripts/book-navigation-polish.py','verify',kind],{cwd:root,stdio:'inherit'});
+import {createHash} from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+const root = fileURLToPath(new URL('../', import.meta.url));
+const record = JSON.parse(fs.readFileSync(path.join(root, 'docs/publication/current-edition/EDITION.json'), 'utf8'));
+const hash = async file => {
+  const sum = createHash('sha256');
+  for await (const chunk of fs.createReadStream(file)) sum.update(chunk);
+  return sum.digest('hex');
+};
+const verify = async item => {
+  const file = path.resolve(root, item.path);
+  if (!file.startsWith(root) || !fs.existsSync(file) || await hash(file) !== item.sha256)
+    throw new Error(`Accepted edition source is missing or changed: ${item.path}. Review the edition record; do not fall back to the retired book.`);
+  return file;
+};
+if (record.status !== 'official-working-edition') throw new Error('No adopted current edition is recorded.');
+const source = await verify(record.accepted_assembly);
+for (const item of record.sources) await verify(item);
+const destination = path.resolve(root, record.pdf.path);
+if (!destination.startsWith(root) || record.pdf.sha256 !== record.accepted_assembly.sha256)
+  throw new Error('The current edition must be the exact accepted assembly.');
+if (!fs.existsSync(destination)) {
+  fs.mkdirSync(path.dirname(destination), {recursive: true});
+  fs.copyFileSync(source, destination, fs.constants.COPYFILE_EXCL);
 }
-execFileSync(python,['scripts/book-navigation-polish.py','install'],{cwd:root,stdio:'inherit'});
-console.log('Current contents, index and Troubles presentation rebuilt and checked. Installation requires the exact visually inspected output hashes. Supplier files are unchanged.');
+await verify(record.pdf);
+console.log(`Official interior verified: ${destination}`);
+console.log(`${record.pages} pages. Native text and independent artwork layers preserved. Image-resolution and printer preparation remain pending.`);

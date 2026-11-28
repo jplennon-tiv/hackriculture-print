@@ -1,8 +1,8 @@
-# Photographic section opener experiment
+# Photographic development archive — adopted sources
 
-Updated 25 November 2026. John wants to create the trial artwork first and decide whether to adopt the concept before buying a paid subscription.
+Updated 25 November 2026. John has adopted the complete photorealistic interior as official. [Current edition](../current-edition/README.md) · [previous edition archive](../edition-transition-2026-11-25/README.md). Accepted component folders retain their names and frozen records. The dated trial decisions below are development history; adoption supersedes their trial-only status. Paid services and printer preparation remain deferred.
 
-## Current direction
+## Accepted development history
 
 - John accepted the balanced contents spread and concluded the photographic artwork trial on 25 November. The [complete 174-page interior trial](2026-11-25-complete-interior-trial-01/README.md) is now assembled with seven replacement pages, native fonts, independent layers and checked navigation. The full PDF is available locally; its Library attachment failed before preparation. Ordered printer files are unchanged; resolution upgrades and printer preparation remain deferred.
 
@@ -16,9 +16,9 @@ Updated 25 November 2026. John wants to create the trial artwork first and decid
 
 ## Mandatory before printer upload
 
-**Upscale the selected trial artwork and verify its quality before uploading an adopted version to Bookvault or another printer.** Work at trial resolution for now. When the concept is adopted, check each placed photograph at its final size: minimum 300 ppi, inspected fine detail and unchanged intended composition. A DPI metadata change or basic pixel enlargement alone is not evidence of new resolved detail. Keep lettering and shapes as native vector elements.
+**Upscale the selected trial artwork and verify its quality before uploading an adopted version to Bookvault or another printer.** The concept is adopted; before print production, check each photograph at its final size: minimum 300 ppi, inspected fine detail and unchanged intended composition. A DPI metadata change or basic pixel enlargement alone is not evidence of new resolved detail. Keep lettering and shapes as native vector elements.
 
-For a 191 x 246 mm full-bleed page, at least 2256 x 2906 pixels are required. The selected leek photograph is 1105 x 1423 (about 147 ppi); its proposed 4x enlargement would be 4420 x 5692. The paid HeyGen test was blocked; the existing upload reference is preserved in the selected Guides folder's `HEYGEN-UPSCALE.json`. Do not retry or purchase a subscription during this artwork trial.
+For a 191 x 246 mm full-bleed page, at least 2256 x 2906 pixels are required. The selected leek photograph is 1105 x 1423 (about 147 ppi); its proposed 4x enlargement would be 4420 x 5692. The paid HeyGen test was blocked; the existing upload reference is preserved in the selected Guides folder's `HEYGEN-UPSCALE.json`. Adoption alone does not authorise a new paid retry or subscription purchase.
 
 Screen-review files may be saved and shared for review; this production check applies before printer/supplier upload. No trial PDF is a new printer master until this check and the normal production checks are complete.
 

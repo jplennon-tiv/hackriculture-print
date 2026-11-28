@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-28",
+  "revision": 2,
+  "actor": "admin-correction: John explicitly corrected the Parsnip introduction punctuation to a semicolon on 28 November 2026; recorded by AI:Codex",
+  "beforeRevision": "2a492353b5083a7ea25f02dc4884cdbfd69a9ab45dfb9417e5af2caa2dad85ba",
+  "result": {
+    "changed": 1,
+    "revision": "9ff96c6bf6589ae45a28f144cbf81e0c9c453b80962e939c35f03888e39e4098"
+  },
+  "backup": "/Users/johnlennon/Documents/web_site/hackriculture-data/backups/admin/2026-11-28T19-00-36.426Z-3dfde7d5-89d8-4525-8db9-f4d247fb99e7",
+  "exactPriorBytesVerified": true,
+  "records": [
+    {
+      "file": "vegetables/parsnip/parsnip.json",
+      "backup": "0.json"
+    }
+  ],
+  "beforeSha256": "c1b0b93f83bb2a2f0a59546f79844433d381b77ab7fba48515c8e261340c332e",
+  "afterSha256": "130a15276831f7744de2794f3b412fad1521240706f0b2b9d3276a99eb88c9ee",
+  "change": "Only the comma/em dash becomes a semicolon in parsnip.introduction and its working-copy expected/proposed pair. No extract, approval, advice or layout changes.",
+  "workingCopy": {
+    "path": "src/print/book/workingCopy.ts",
+    "beforeSha256": "40088e7bc1b8dbe3698f196f4d3901f5caec68a597b98b526bf8051ffc9b9f50",
+    "afterSha256": "2d1b7439907aa14f15f8a6cb78710c4152cb73ef5be81f348d40a870047ce665"
+  },
+  "validation": "Complete record passes schema and all other fields are preserved.",
+  "proof": "output/pdf/parsnip-copy-revision-2026-11-28/Vegetable-Guru-Parsnip-Review.pdf",
+  "proofSha256": "2492a76c9001ae1940b1125d152dbda7bbd50b0ea367ff98b4d3547897fa2630",
+  "fullInteriorChanged": false
+}

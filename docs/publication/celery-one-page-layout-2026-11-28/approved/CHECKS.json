@@ -1,0 +1,235 @@
+{
+  "status": "Approved by John Lennon; complete-book integration pending",
+  "source": "output/pdf/troubles-current-review-2026-11-28/Vegetable-Guru-Troubles-Current-Review.pdf",
+  "sourceSha256": "62cf54c6d482f48980679ce711a6a8e3a7468fce1470b96d977ba7dcfb637fb9",
+  "output": "output/pdf/celery-one-page-layout-2026-11-28/Vegetable-Guru-Celery-One-Page-Trial.pdf",
+  "sha256": "bd8de37a8594a95cecd5daa0a276255c8bb164603e98fefe05c7bca6d0568f21",
+  "revision": 2,
+  "pages": 1,
+  "entries": 6,
+  "omissions": [
+    {
+      "key": "celery_heart_rot",
+      "name": "Celery Heart Rot",
+      "reason": "John explicitly requested removal of the last entry after rejecting the crowded seven-entry trial."
+    }
+  ],
+  "columns": [
+    [
+      "slugs_and_snails",
+      "damping_off",
+      "bolting"
+    ],
+    [
+      "celery_leaf_spot_blight",
+      "celery_fly_leaf_miner",
+      "splitting"
+    ]
+  ],
+  "placements": [
+    {
+      "key": "slugs_and_snails",
+      "sourceFolio": 113,
+      "sourceRect": [
+        48.1875,
+        97.5234375,
+        267.45703125,
+        324.93360012500005
+      ],
+      "x": 48.1875,
+      "y": 93,
+      "height": 205.41016262500005,
+      "column": 0,
+      "headingSpaceRemovedPt": 22
+    },
+    {
+      "key": "damping_off",
+      "sourceFolio": 113,
+      "sourceRect": [
+        48.1875,
+        330.93360012500005,
+        267.45703125,
+        496.3437613125001
+      ],
+      "x": 48.1875,
+      "y": 304.41016262500005,
+      "height": 165.41016118750002,
+      "column": 0,
+      "headingSpaceRemovedPt": 0
+    },
+    {
+      "key": "bolting",
+      "sourceFolio": 113,
+      "sourceRect": [
+        282.45703125,
+        97.5234375,
+        501.7265625,
+        256.332472953125
+      ],
+      "x": 48.1875,
+      "y": 475.8203238125001,
+      "height": 158.80903545312498,
+      "column": 0,
+      "headingSpaceRemovedPt": 0
+    },
+    {
+      "key": "celery_leaf_spot_blight",
+      "sourceFolio": 113,
+      "sourceRect": [
+        282.45703125,
+        262.332472953125,
+        501.7265625,
+        441.242634140625
+      ],
+      "x": 282.45703125,
+      "y": 93,
+      "height": 178.91016118750002,
+      "column": 1,
+      "headingSpaceRemovedPt": 0
+    },
+    {
+      "key": "celery_fly_leaf_miner",
+      "sourceFolio": 113,
+      "sourceRect": [
+        282.45703125,
+        447.242634140625,
+        501.7265625,
+        632.652795828125
+      ],
+      "x": 282.45703125,
+      "y": 277.9101611875,
+      "height": 185.41016168750002,
+      "column": 1,
+      "headingSpaceRemovedPt": 0
+    },
+    {
+      "key": "splitting",
+      "sourceFolio": 114,
+      "sourceRect": [
+        22.67578125,
+        60.0,
+        241.9453125,
+        232.33247395312503
+      ],
+      "x": 282.45703125,
+      "y": 469.32032287500004,
+      "height": 172.33247395312503,
+      "column": 1,
+      "headingSpaceRemovedPt": 0
+    }
+  ],
+  "nativeChecks": [
+    {
+      "key": "slugs_and_snails",
+      "rect": [
+        48.1875,
+        125.5234375,
+        267.45703125,
+        324.93360012500005
+      ],
+      "dx": 0.0,
+      "dy": 26.5234375,
+      "nativeGlyphsVerified": 362,
+      "maxGeometryErrorPt": 3.900000007206472e-05
+    },
+    {
+      "key": "slugs_and_snails badge",
+      "rect": [
+        190,
+        101.5234375,
+        262.45703125,
+        125.5234375
+      ],
+      "dx": 0.0,
+      "dy": 4.5234375,
+      "nativeGlyphsVerified": 11,
+      "maxGeometryErrorPt": 3.90000000152213e-05
+    },
+    {
+      "key": "damping_off",
+      "rect": [
+        48.1875,
+        330.93360012500005,
+        267.45703125,
+        496.3437613125001
+      ],
+      "dx": 0.0,
+      "dy": 26.5234375,
+      "nativeGlyphsVerified": 315,
+      "maxGeometryErrorPt": 3.900000007206472e-05
+    },
+    {
+      "key": "bolting",
+      "rect": [
+        282.45703125,
+        97.5234375,
+        501.7265625,
+        256.332472953125
+      ],
+      "dx": -234.26953125,
+      "dy": -378.2968863125001,
+      "nativeGlyphsVerified": 272,
+      "maxGeometryErrorPt": 3.868750002311572e-05
+    },
+    {
+      "key": "celery_leaf_spot_blight",
+      "rect": [
+        282.45703125,
+        262.332472953125,
+        501.7265625,
+        441.242634140625
+      ],
+      "dx": 0.0,
+      "dy": 169.33247295312498,
+      "nativeGlyphsVerified": 353,
+      "maxGeometryErrorPt": 3.895312499935244e-05
+    },
+    {
+      "key": "celery_fly_leaf_miner",
+      "rect": [
+        282.45703125,
+        447.242634140625,
+        501.7265625,
+        632.652795828125
+      ],
+      "dx": 0.0,
+      "dy": 169.33247295312498,
+      "nativeGlyphsVerified": 377,
+      "maxGeometryErrorPt": 3.895312499935244e-05
+    },
+    {
+      "key": "splitting",
+      "rect": [
+        22.67578125,
+        60.0,
+        241.9453125,
+        232.33247395312503
+      ],
+      "dx": 259.78125,
+      "dy": -409.32032287500004,
+      "nativeGlyphsVerified": 244,
+      "maxGeometryErrorPt": 3.9124999943851435e-05
+    }
+  ],
+  "bodyTypeSizeChanged": false,
+  "bodyWrappingChanged": false,
+  "retainedWordingChanged": false,
+  "artworkScaled": false,
+  "imageSizePt": 101.25,
+  "entryGapPt": 6,
+  "columnEnds": [
+    634.629359265625,
+    641.652796828125
+  ],
+  "footerClearancePt": 7.51907817187498,
+  "canonicalDataChanged": false,
+  "officialInteriorChanged": false,
+  "unitHandling": "Native regions reused verbatim, including all measurements and relative geometry; no unit-sensitive changes.",
+  "pagination": "Provisional folio 113; reconcile cumulative page savings, parity and references during later full-book assembly.",
+  "officialInteriorSha256": "99f0f0e9e2416d24fc1208089f6f044314e7929e0fadf640be0a248e9bc1f7d8",
+  "bodySizePt": 9,
+  "bodyLeadingPt": 11.25,
+  "visualReview": "Full-size six-entry page inspected: standard two-column flow, complete original-size images, original headings and wrapping, no clipped text or collisions.",
+  "provisionalSpreadReview": "Current-folio 112\u2013113 spread inspected; original 17 mm inner and 8 mm outer margins retained. Actual post-assembly parity is pending cumulative repagination.",
+  "approvalRecord": "APPROVAL.json"
+}

@@ -1,6 +1,6 @@
 # The Vegetable Guru — book design system
 
-Consolidated 8 October; opener approval added 22 November 2026. Based on the selected covers, approved Compact Book v1,
+Consolidated 8 October; photorealistic interior adopted 25 November 2026. Based on the selected covers, approved Compact Book v1,
 approved contents/how-to and current opening-page proposals. This is the shared
 design reference for the 185 × 240 mm paperback. It records existing choices;
 creating this document does not approve unfinished designs or change any artwork.
@@ -24,6 +24,14 @@ directions and **working** proposals/adaptations. Working values are useful
 starting points, not new approvals. A section-specific rule is intentional;
 consistency does not require the same title size or grid on every page.
 
+## Adopted opening-page system — 25 November 2026
+
+John adopted the complete photorealistic interior as official. The [current edition](publication/current-edition/README.md) and its exact component map supersede older title, contents, Introduction and divider compositions at 1, 2–3, 5, 7, 97 and 145. Use the selected full-page garden scenes, white display lettering and translucent coloured oval contents fields. Contents use the chosen two-page editorial layout with chard top right and aubergine bottom left. Introduction has two opaque irregular photographic ovals, flowing native text and matching “author's” captions, with unchanged prose.
+
+Keep photographs, native font lettering, vector shapes and folios separate. Exact adopted masters govern title placement, oval geometry, colour and transparency; do not reapply retired thumbnail-grid or PART-label rules to them. Older recipes below remain historical references. Detailed body-page styles, the cream cover and all 167 unreplaced pages carry forward. [Retired edition archive](publication/edition-transition-2026-11-25/README.md).
+
+Before printer upload, upscale and inspect low-resolution images and verify at least 300 ppi at placement, then complete print preparation. Replace the background layer; never upscale a flattened page with text.
+
 ## Current navigation treatment
 
 John's 22 November correction uses **the crop name alone** on every vegetable
@@ -36,13 +44,18 @@ owns the contents, index and Troubles follow-up; earlier six-fix changes remain 
 The approved navigation and heading treatment is:
 - Use **Vegetable Guides**, **Vegetable Troubles** and **Growing Techniques**
   consistently in section navigation and related-reading labels.
-- Restore **PART 1 / PART 2 / PART 3** above the respective opener titles,
-  at folios 7, 97 and 145. Contents retain their original plain section names,
-  without Pt labels, following John’s subsequent correction.
+- Adopted divider masters govern their title treatments at 7, 97 and 145. The PART labels belonged to retired 22 November openers. Contents retain plain section names without Pt labels.
 - Every Troubles content page title ends in **troubles**, including continuation
-  pages; its upper-right banner reads **Vegetable troubles**, tilted 4° clockwise.
+  pages. The [26 November approved header](publication/troubles-header-navigation-trial-2026-11-26/APPROVAL.json)
+  adds the uppercase category above it, matching the vegetable-guide position,
+  10 pt Nunito Sans 900 and category colour. The existing upper-right sticker,
+  tilted 4° clockwise, reads only **Page x of y**, centred on one line; x/y count
+  pages within that Troubles group. Omit the second-line folio range. This replaces
+  the repeated “Vegetable troubles” sticker as the approved design; full-section
+  installation is pending and the current official PDF still retains that older wording.
   Entry labels are **IDENTIFICATION / FIX / PREVENTION**; FIX has no background
-  highlight. Existing advice and the full-entry feature panels are unchanged.
+  highlight or inherited padding; align it flush with the other advice labels
+  and paragraph margin. Existing advice and the full-entry feature panels are unchanged.
 - In the index, use bold 800 for the 44 main vegetable-guide ranges and regular
   400 for other numeric references; retain orange, 9.45 pt size and all destinations.
 - The vegetable title's coloured terminal dot has no inherited cream text
@@ -275,7 +288,9 @@ their page total is not the interior count used for print costing/spine calculat
 | Vegetables | Expressive hero/circle/sticker opening, useful information hierarchy, practical continuation and full-width Final Tips | Approved [guide contract](BOOK-PRINT-STYLE.md#vegetable-opening-page); collection review remains separate |
 | Troubles | Open two-column entries, complete diagnostics, small IDENTIFICATION / FIX / PREVENTION advice labels. Approved separate wrapping masks, 4 mm gap and 25% larger drawings. Natural book flow leaves unused space after the final content, with normal gaps and unequal lower edges where complete entries require them. The Brassica specimen is accepted for rollout: descending importance, bounded fit moves and separated pale panels with top-right ribbons and no panel border; alphabetical ties are withdrawn. All 14 guides now use exactly 24 approved Common Pest / Common Disease / Common Problem highlights; potato slugs remain ordinary. Both-unit [complete section proofs](publication/troubles-rollout/README.md) are built; these exact approved pages are now integrated in the main book. The guide entries retain their advice labels; the new page-99 brief replaces the earlier opener explanation with mini-contents. | [Guide contract](BOOK-PRINT-STYLE.md#troubles); [image-treatment approval](publication/troubles-image-size-study/APPROVAL.json); [header revision](publication/troubles-header-refinement/README.md); no enclosing equal-height cards |
 
-### Approved section and inside-title opener format
+<a id="approved-section-and-inside-title-opener-format"></a>
+
+### Retired 22 November section and inside-title opener format
 
 John approved the exact **page 147 D2 with restored folio** on 22 November and chose it as the model for other section and inside title pages, with variations. The [approved proof](publication/overnight-2026-11-19/openings/page-147-layout-review/selected-d2-folio/README.md), [approval and hash](publication/overnight-2026-11-19/openings/page-147-layout-review/selected-d2-folio/APPROVAL.json), and [editable builder](publication/overnight-2026-11-19/openings/page-147-layout-review/selected-d2-folio/build-proof.swift) are the direct design sources. Approval covers this standalone page and reusable format; new page compositions still need review and book integration remains separate.
 

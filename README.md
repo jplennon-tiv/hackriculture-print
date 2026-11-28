@@ -13,13 +13,9 @@ entry point for current decisions, component status, outstanding work and
 publication/automation boundaries. It distinguishes approved designs from
 working book proofs and historical evidence. Follow John's latest instruction.
 
-**Latest state, 23 November:** the [restored-quality original-margin interior](docs/publication/bookvault-second-proof-2026-11-22/interior/quality-restored-option1/README.md) and unchanged production cover are supplier Approved. John confirmed on 23 November that he has placed the second-proof order; [the order record](docs/publication/bookvault-second-proof-2026-11-22/ORDER-CONFIRMATION.json) preserves the exact baseline. The next session will explore new ideas in separate proposals while awaiting the copy. The [local PDF cleanup](docs/maintenance/pdf-cleanup-2026-11-23/README.md) removed 38 obsolete diagnostics/intermediates (8.62 GB), preserving current printer files, source masters and approved proofs. The [header bleed correction](docs/publication/header-placement-review-2026-11-23/README.md) remains complete across all 88 guide and 47 Troubles pages. The [contents/index/Troubles follow-up](docs/publication/whole-book-order-preview/navigation-polish-2026-11-22/README.md) is installed. Contents have their original section names without Pt labels; 44 main vegetable-guide ranges are bold and other index references regular; Troubles banners tilt by 4° and FIX has no background. The earlier [six interior fixes](docs/publication/whole-book-order-preview/interior-six-fixes-2026-11-22/README.md) remain, including PART labels on section openers only. The [current book](docs/publication/whole-book-order-preview/README.md) remains **174 interior / 178 PDF pages**, retaining approved combined title/copyright C and the earlier two-page removal. All advice, artwork, 662 links and 89 bookmarks are preserved. The corrected production cover and all editable components remain preserved. Keep the ordered pair unchanged during experiments.
+**Latest state, 25 November:** John adopted the photorealistic interior as the **official working edition** and retired the previous interior. [Current edition](docs/publication/current-edition/README.md) · [Official 174-page PDF](output/pdf/current/Vegetable-Guru-Interior.pdf) · [Verified archive and restoration guide](docs/publication/edition-transition-2026-11-25/README.md). Seven new opening/divider pages are installed with native lettering and independent layers; the other 167 pages retain the latest corrected proof source. The cream cover is unchanged. Previous publication files, editable sources, artwork, fonts and data are archived with checksums, including the exact ordered Bookvault pair.
 
-The [garden-photo header experiment](docs/publication/vegetable-photo-header-trials-2026-11-22/README.md) is **set aside at John’s request**; original illustrated headers remain. The standard-setting second Bookvault proof now has [prepared production-colour files and checks](docs/publication/bookvault-second-proof-2026-11-22/README.md), including five focused photographic shadow corrections and consistent cream backgrounds. John reviewed them on 23 November and requested the header repair now completed above; he has now accepted the corrected proofs. The heavier-cover enquiry is deferred. The [readiness review](docs/publication/second-proof-readiness-2026-11-22.md) is historical; preparation, supplier checks and ordering are complete for this proof. Physical inspection and final retail metadata remain.
-
-The approved photographic openings and Techniques, all 44 latest guide pairs and thirteen variety derivatives remain installed. The caption omission, corrected greenhouse canes and full-resolution compost panorama are retained at current pages 162, 168 and 154. Contents are now 2–3, Introduction 5, Guides 7, Troubles 97, Techniques 145 and index 170–173. Older proof filenames retain prior folios; the current page map is authoritative.
-
-John accepted the physical proof’s print quality, colours, coated-paper feel, weight and size. That is physical-quality acceptance, not approval of revised supplier files. Preserve proof BV3012332 and all approved original components. Book sales remain inactive. The [current handover](docs/handover/START-HERE.md#resume-here) owns the new-ideas scope, source locations and publication boundaries. Canonical gardening advice is unchanged.
+Before another printer upload, upscale and inspect the low-resolution backgrounds, verify at least 300 ppi at placement, and complete bleed/colour preparation and print preflight. Adoption did not purchase services or change the order already placed. The physical second proof represents the 23 November edition and remains the comparison baseline. On 27 November, John authorised [ten Troubles FIX rewrites](docs/publication/troubles-fix-rewrite-2026-11-27/README.md): full and concise advice are saved in five canonical records, with a separate eight-page proof for review. The complete official interior has not yet been reassembled.
 
 Before design or artwork work, use the handover's
 [project skill map](docs/handover/START-HERE.md#design-skills--use-before-design-work)
@@ -55,19 +51,7 @@ For shared JSON work, use the
 in this and future sessions. Its maintained source is shared across the data,
 print, website and video projects.
 
-The [current full preview](docs/publication/whole-book-order-preview/REVIEW.html)
-contains **174 interior pages plus four cover leaves: 178 PDF pages**, Traditional measurements edition.
-The October reader edits, expanded Crop rotation & planning, the nutrient page
-and John's Growing Techniques headings, Netting and Supports are integrated. Its two internal
-blank pages have been removed. All 44 vegetables remain two-page facing guides. Contents, index and
-page references are refreshed; editing annotations are absent. The 24 approved featured-problem panels remain intentional; the separate FIX label backgrounds have been removed. Canonical advice is unchanged; the previously approved 24 star flags are retained. [Current page map and evidence](docs/publication/whole-book-order-preview/README.md).
-
-The opening sequence is combined title/copyright 1, facing contents 2–3,
-blank 4, Introduction 5, blank 6 and the approved Guides index/calendar at 7. Troubles and
-Techniques start on right-hand pages 97 and 145. The selected gold cover panels remain included for screen review; the corrected wrap is separately approved. Copyright year and ISBN remain placeholders. The ordered production files are separate from this reading PDF. G2/B5 remain historical references.
-Exact component sources are in the [asset registry](docs/assets/README.md).
-The older [technical pack](docs/publication/book-preparation/REVIEW.html) is
-historical evidence, not the current complete book or a current production specification.
+The [current full preview](docs/publication/current-edition/REVIEW.html) contains **174 interior pages**, Traditional measurements edition, with PDF page equal to folio. Title is 1, contents 2–3, Introduction 5, Guides 7, Troubles 97, Techniques 145 and index 170–173. Contents have chard top right and aubergine bottom left. All 44 facing guide pairs and body advice remain. The previous 178-page screen book with four cover-review leaves is now historical. [Exact sources](docs/publication/current-edition/EDITION.json) · [Asset registry](docs/assets/README.md).
 
 For the local app, run `zsh start.command` and open <http://127.0.0.1:5173>.
 The launcher selects the pinned Node version and asks privately for a session
@@ -76,16 +60,16 @@ browser-rendered PDFs need this server. Normal exports use no AI service.
 Detailed startup and check commands are in [SETUP.md](SETUP.md).
 
 The current index has 307 entries and 36 see references on pages 170–173.
-Contents use the approved photographic pages with 84 entries, one Vegetable Guides section heading and no category colours/key. [Contents notes](docs/publication/contents-update/README.md) and
+Contents use the adopted balanced two-photo spread with 84 entries, one Vegetable Guides section heading and no category colours/key. [Contents notes](docs/publication/contents-update/README.md) and
 [index notes](docs/publication/book-index/README.md) distinguish current derivatives
 from frozen approvals.
 
 Book opening/cover copy, contents and index terms are editable in the sibling
 [book-layout folder](../hackriculture-data/book-layout/README.md). Use its guarded
 writer for AI/app edits. `npm run book:check` validates copy; `npm run book:preview`
-is the current full-book rebuild route. See the
-[workflow](docs/publication/whole-book-order-preview/README.md).
-It reuses approved bodies and never exports the guide catalogue. Earlier
+verifies and publishes the exact accepted current PDF. See the
+[current workflow](docs/publication/current-edition/README.md).
+It never reruns retired installers or exports the guide catalogue. Earlier
 `book:build`, `book:entries` and `book:guide-key` commands retain standalone source
 compositions; they do not build the current full preview.
 

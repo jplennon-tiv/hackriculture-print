@@ -1,0 +1,581 @@
+{
+  "date": "2026-11-28",
+  "status": "Consolidated review output; entry layouts unchanged; not installed in full interior",
+  "output": "output/pdf/troubles-current-review-2026-11-28/Vegetable-Guru-Troubles-Current-Review.pdf",
+  "sha256": "62cf54c6d482f48980679ce711a6a8e3a7468fce1470b96d977ba7dcfb637fb9",
+  "bytes": 48283030,
+  "pages": 47,
+  "folios": [
+    98,
+    144
+  ],
+  "condition_entries": 220,
+  "fix_paragraphs": 217,
+  "section_ends": [
+    101,
+    103,
+    109,
+    112,
+    114,
+    119,
+    120,
+    123,
+    127,
+    129,
+    134,
+    136,
+    141,
+    144
+  ],
+  "sources": {
+    "alignment": {
+      "path": "output/pdf/troubles-fix-audit-2026-11-27/Vegetable-Guru-Troubles-FIX-Alignment.pdf",
+      "sha256": "23ce6ac45d3874f77aa39c1279fe75c61c65e830e1d45731576081295e1528f6"
+    },
+    "fix": {
+      "path": "docs/publication/troubles-fix-extract-2026-11-27/approved/Vegetable-Guru-First-Ten-FIX-Rewrites.pdf",
+      "sha256": "d681862ec0a3cd30ee45bd61325054b91e197a31a6e854e6f5dca2ea7a9d974d"
+    },
+    "tomato": {
+      "path": "docs/publication/tomato-troubles-grouping-2026-11-27/approved/Vegetable-Guru-Tomato-Troubles-Grouped.pdf",
+      "sha256": "87e7f376f2a7ee00131aef356d9494f500680cee19d266a706494188f8b0bdf8"
+    },
+    "aphid": {
+      "path": "docs/publication/aphid-advice-2026-11-27/approved/Vegetable-Guru-Aphid-Advice-Review.pdf",
+      "sha256": "8ad00c96ebd3e23aff86e82f0021031a548bb3b66b68197b82c7604c57291ad3"
+    }
+  },
+  "pages_with_new_header_rollout": 29,
+  "checks": [
+    {
+      "folio": 98,
+      "group": "bean_and_pea_troubles",
+      "source": "aphid",
+      "source_index": 16,
+      "category": "PEAS & BEANS",
+      "sticker": "Page 1 of 4",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 99,
+      "group": "bean_and_pea_troubles",
+      "source": "alignment",
+      "source_index": 1,
+      "category": "PEAS & BEANS",
+      "sticker": "Page 2 of 4",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 100,
+      "group": "bean_and_pea_troubles",
+      "source": "alignment",
+      "source_index": 2,
+      "category": "PEAS & BEANS",
+      "sticker": "Page 3 of 4",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 101,
+      "group": "bean_and_pea_troubles",
+      "source": "aphid",
+      "source_index": 17,
+      "category": "PEAS & BEANS",
+      "sticker": "Page 4 of 4",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 102,
+      "group": "beetroot_troubles",
+      "source": "fix",
+      "source_index": 0,
+      "category": "ROOT CROPS",
+      "sticker": "Page 1 of 2",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 103,
+      "group": "beetroot_troubles",
+      "source": "fix",
+      "source_index": 1,
+      "category": "ROOT CROPS",
+      "sticker": "Page 2 of 2",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 104,
+      "group": "brassica_troubles",
+      "source": "alignment",
+      "source_index": 6,
+      "category": "BRASSICAS",
+      "sticker": "Page 1 of 6",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 105,
+      "group": "brassica_troubles",
+      "source": "aphid",
+      "source_index": 18,
+      "category": "BRASSICAS",
+      "sticker": "Page 2 of 6",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 106,
+      "group": "brassica_troubles",
+      "source": "fix",
+      "source_index": 2,
+      "category": "BRASSICAS",
+      "sticker": "Page 3 of 6",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 107,
+      "group": "brassica_troubles",
+      "source": "fix",
+      "source_index": 3,
+      "category": "BRASSICAS",
+      "sticker": "Page 4 of 6",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 108,
+      "group": "brassica_troubles",
+      "source": "fix",
+      "source_index": 4,
+      "category": "BRASSICAS",
+      "sticker": "Page 5 of 6",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 109,
+      "group": "brassica_troubles",
+      "source": "alignment",
+      "source_index": 11,
+      "category": "BRASSICAS",
+      "sticker": "Page 6 of 6",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 110,
+      "group": "carrot_and_parsnip_troubles",
+      "source": "alignment",
+      "source_index": 12,
+      "category": "ROOT CROPS",
+      "sticker": "Page 1 of 3",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 111,
+      "group": "carrot_and_parsnip_troubles",
+      "source": "aphid",
+      "source_index": 19,
+      "category": "ROOT CROPS",
+      "sticker": "Page 2 of 3",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 112,
+      "group": "carrot_and_parsnip_troubles",
+      "source": "alignment",
+      "source_index": 14,
+      "category": "ROOT CROPS",
+      "sticker": "Page 3 of 3",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 113,
+      "group": "celery_troubles",
+      "source": "alignment",
+      "source_index": 15,
+      "category": "STALKS & SHOOTS",
+      "sticker": "Page 1 of 2",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 114,
+      "group": "celery_troubles",
+      "source": "alignment",
+      "source_index": 16,
+      "category": "STALKS & SHOOTS",
+      "sticker": "Page 2 of 2",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 115,
+      "group": "cucurbit_troubles",
+      "source": "alignment",
+      "source_index": 17,
+      "category": "FRUITING CROPS",
+      "sticker": "Page 1 of 5",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 116,
+      "group": "cucurbit_troubles",
+      "source": "alignment",
+      "source_index": 18,
+      "category": "FRUITING CROPS",
+      "sticker": "Page 2 of 5",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 117,
+      "group": "cucurbit_troubles",
+      "source": "alignment",
+      "source_index": 19,
+      "category": "FRUITING CROPS",
+      "sticker": "Page 3 of 5",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 118,
+      "group": "cucurbit_troubles",
+      "source": "alignment",
+      "source_index": 20,
+      "category": "FRUITING CROPS",
+      "sticker": "Page 4 of 5",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 119,
+      "group": "cucurbit_troubles",
+      "source": "alignment",
+      "source_index": 21,
+      "category": "FRUITING CROPS",
+      "sticker": "Page 5 of 5",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 120,
+      "group": "florence_fennel_troubles",
+      "source": "alignment",
+      "source_index": 22,
+      "category": "STALKS & SHOOTS",
+      "sticker": "Page 1 of 1",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 121,
+      "group": "lettuce_troubles",
+      "source": "aphid",
+      "source_index": 20,
+      "category": "SALADS & LEAVES",
+      "sticker": "Page 1 of 3",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 122,
+      "group": "lettuce_troubles",
+      "source": "alignment",
+      "source_index": 24,
+      "category": "SALADS & LEAVES",
+      "sticker": "Page 2 of 3",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 123,
+      "group": "lettuce_troubles",
+      "source": "alignment",
+      "source_index": 25,
+      "category": "SALADS & LEAVES",
+      "sticker": "Page 3 of 3",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 124,
+      "group": "onion_and_leek_troubles",
+      "source": "alignment",
+      "source_index": 26,
+      "category": "ONION FAMILY",
+      "sticker": "Page 1 of 4",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 125,
+      "group": "onion_and_leek_troubles",
+      "source": "alignment",
+      "source_index": 27,
+      "category": "ONION FAMILY",
+      "sticker": "Page 2 of 4",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 126,
+      "group": "onion_and_leek_troubles",
+      "source": "alignment",
+      "source_index": 28,
+      "category": "ONION FAMILY",
+      "sticker": "Page 3 of 4",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 127,
+      "group": "onion_and_leek_troubles",
+      "source": "alignment",
+      "source_index": 29,
+      "category": "ONION FAMILY",
+      "sticker": "Page 4 of 4",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 128,
+      "group": "oriental_leaves_troubles",
+      "source": "alignment",
+      "source_index": 30,
+      "category": "SALADS & LEAVES",
+      "sticker": "Page 1 of 2",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 129,
+      "group": "oriental_leaves_troubles",
+      "source": "alignment",
+      "source_index": 31,
+      "category": "SALADS & LEAVES",
+      "sticker": "Page 2 of 2",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 130,
+      "group": "potato_troubles",
+      "source": "alignment",
+      "source_index": 32,
+      "category": "ROOT CROPS",
+      "sticker": "Page 1 of 5",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 131,
+      "group": "potato_troubles",
+      "source": "aphid",
+      "source_index": 21,
+      "category": "ROOT CROPS",
+      "sticker": "Page 2 of 5",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 132,
+      "group": "potato_troubles",
+      "source": "fix",
+      "source_index": 5,
+      "category": "ROOT CROPS",
+      "sticker": "Page 3 of 5",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 133,
+      "group": "potato_troubles",
+      "source": "alignment",
+      "source_index": 35,
+      "category": "ROOT CROPS",
+      "sticker": "Page 4 of 5",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 134,
+      "group": "potato_troubles",
+      "source": "alignment",
+      "source_index": 36,
+      "category": "ROOT CROPS",
+      "sticker": "Page 5 of 5",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 135,
+      "group": "spinach_troubles",
+      "source": "alignment",
+      "source_index": 37,
+      "category": "SALADS & LEAVES",
+      "sticker": "Page 1 of 2",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 136,
+      "group": "spinach_troubles",
+      "source": "fix",
+      "source_index": 6,
+      "category": "SALADS & LEAVES",
+      "sticker": "Page 2 of 2",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 137,
+      "group": "tomato_troubles",
+      "source": "aphid",
+      "source_index": 22,
+      "category": "FRUITING CROPS",
+      "sticker": "Page 1 of 5",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 138,
+      "group": "tomato_troubles",
+      "source": "tomato",
+      "source_index": 1,
+      "category": "FRUITING CROPS",
+      "sticker": "Page 2 of 5",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 139,
+      "group": "tomato_troubles",
+      "source": "tomato",
+      "source_index": 2,
+      "category": "FRUITING CROPS",
+      "sticker": "Page 3 of 5",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 140,
+      "group": "tomato_troubles",
+      "source": "tomato",
+      "source_index": 3,
+      "category": "FRUITING CROPS",
+      "sticker": "Page 4 of 5",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 141,
+      "group": "tomato_troubles",
+      "source": "tomato",
+      "source_index": 4,
+      "category": "FRUITING CROPS",
+      "sticker": "Page 5 of 5",
+      "header_applied": false,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 142,
+      "group": "turnip_swede_radish_troubles",
+      "source": "alignment",
+      "source_index": 44,
+      "category": "ROOT CROPS",
+      "sticker": "Page 1 of 3",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 143,
+      "group": "turnip_swede_radish_troubles",
+      "source": "alignment",
+      "source_index": 45,
+      "category": "ROOT CROPS",
+      "sticker": "Page 2 of 3",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    },
+    {
+      "folio": 144,
+      "group": "turnip_swede_radish_troubles",
+      "source": "alignment",
+      "source_index": 46,
+      "category": "ROOT CROPS",
+      "sticker": "Page 3 of 3",
+      "header_applied": true,
+      "native_body_preserved": true,
+      "body_pixel_channels_changed": 0
+    }
+  ],
+  "official_interior_unchanged": true,
+  "canonical_data_changed": false,
+  "visual_review": {
+    "date": "2026-11-28",
+    "coverage": "Both section-ending contact sheets; corrected Cucurbit progress sticker rechecked. Existing entry layout retained.",
+    "most_noticeably_sparse_endings": [
+      109,
+      114,
+      127,
+      136,
+      144
+    ]
+  }
+}

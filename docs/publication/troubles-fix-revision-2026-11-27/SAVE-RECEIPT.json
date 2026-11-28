@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-27",
+  "actor": "admin-correction: John authorised adding micronutrient-fortified seaweed to manganese treatments and their print extracts on 27 November 2026; recorded by AI:Codex",
+  "authorisation": "John requested micronutrient-fortified seaweed as a manganese option and the already-approved category/Page x of y headers on this proof. Boron alternatives are researched separately; no new boron treatment is installed.",
+  "beforeRevision": "b07af200a31805e9b5d0dbf0d4057c8cb59e5f2f660304ca80e7bf2ce8579d9f",
+  "result": {
+    "changed": 3,
+    "revision": "c096253f67d9abc5cc23ac67104b3a4a20842141070018cca7d076a465f601fe"
+  },
+  "backup": "/Users/johnlennon/Documents/web_site/hackriculture-data/backups/admin/2026-11-27T17-11-11.442Z-e77f59cb-7c3e-4ba6-93e2-11b91dd3558a",
+  "exactPriorBytesVerified": true,
+  "records": [
+    {
+      "file": "troubles/beetroot_troubles/beetroot_troubles.json",
+      "backup": "0.json",
+      "beforeSha256": "ac9e8e4fb2f79a0fdbd92859e5f66536d3544b076c4fd5633f73070dc58784a4",
+      "afterSha256": "076c76a89c726b8a0f40b29d6d527c139b3b344c02a800466d982f135d1f3162"
+    },
+    {
+      "file": "troubles/brassica_troubles/brassica_troubles.json",
+      "backup": "1.json",
+      "beforeSha256": "c10b6e99a810d01631ef3b21c33db8d0f694a6a020f5c06f73175c50654284d7",
+      "afterSha256": "c5e29270e439dd9f9533fccdbacba026c82c86dfc71675f53959c1730213a6d9"
+    },
+    {
+      "file": "troubles/spinach_troubles/spinach_troubles.json",
+      "backup": "2.json",
+      "beforeSha256": "942310ff19b2cb47b11edf94ac122f8f41f550d295ca2d2990c26daa6b2407ef",
+      "afterSha256": "caa68885fe5a840437aa296f6b84ff84e5ad0f8999f0dd308a3011ec0c21c10d"
+    }
+  ],
+  "changes": [
+    {
+      "group": "beetroot_troubles",
+      "key": "speckled_yellows",
+      "name": "Speckled Yellows",
+      "folio": 103,
+      "before": {
+        "treatment": "Check soil pH, drainage, root health and watering; leaf colour alone does not confirm manganese deficiency. Correct moisture problems. For a confirmed shortage, apply a manganese sulphate foliar feed approved for organic growing, following the product's crop, dilution and application instructions. A seaweed feed fortified with manganese is another option if labelled for this use; ordinary seaweed extract is not a predictable substitute.",
+        "print": "Once confirmed, apply organic-approved manganese sulphate as a foliar feed; follow the label."
+      },
+      "after": {
+        "treatment": "Check soil pH, drainage, root health and watering; leaf colour alone does not confirm manganese deficiency. Correct moisture problems. For a confirmed shortage, apply a manganese sulphate foliar feed approved for organic growing, following the product's crop, dilution and application instructions. A seaweed feed fortified with micronutrients including manganese is another option: choose one approved for organic growing and labelled for foliar correction of manganese deficiency, and follow its crop, dilution and application instructions. Ordinary seaweed extract is not a predictable substitute.",
+        "print": "Foliar-feed with organic manganese sulphate or manganese-fortified seaweed; follow the label."
+      },
+      "sources": [
+        "https://gardenorganic-assets.s3.eu-west-2.amazonaws.com/documents/Function-of-plant-nutrients.pdf",
+        "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+        "https://www.soilassociation.org/media/sxrbpbgm/soil-association-farming-organic-standards-gb.pdf",
+        "https://www.rhs.org.uk/soil-composts-mulches/seaweed-products"
+      ]
+    },
+    {
+      "group": "brassica_troubles",
+      "key": "manganese_deficiency",
+      "name": "Manganese Deficiency",
+      "folio": 108,
+      "before": {
+        "treatment": "Check soil pH, drainage, root health and watering; leaf colour alone does not confirm manganese deficiency. Correct moisture problems. For a confirmed shortage, apply a manganese sulphate foliar feed approved for organic growing, following the product's crop, dilution and application instructions. A seaweed feed fortified with manganese is another option if labelled for this use; ordinary seaweed extract is not a predictable substitute.",
+        "print": "Once confirmed, apply organic-approved manganese sulphate as a foliar feed; follow the label."
+      },
+      "after": {
+        "treatment": "Check soil pH, drainage, root health and watering; leaf colour alone does not confirm manganese deficiency. Correct moisture problems. For a confirmed shortage, apply a manganese sulphate foliar feed approved for organic growing, following the product's crop, dilution and application instructions. A seaweed feed fortified with micronutrients including manganese is another option: choose one approved for organic growing and labelled for foliar correction of manganese deficiency, and follow its crop, dilution and application instructions. Ordinary seaweed extract is not a predictable substitute.",
+        "print": "Foliar-feed with organic manganese sulphate or manganese-fortified seaweed; follow the label."
+      },
+      "sources": [
+        "https://gardenorganic-assets.s3.eu-west-2.amazonaws.com/documents/Function-of-plant-nutrients.pdf",
+        "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+        "https://www.soilassociation.org/media/sxrbpbgm/soil-association-farming-organic-standards-gb.pdf",
+        "https://www.rhs.org.uk/soil-composts-mulches/seaweed-products"
+      ]
+    },
+    {
+      "group": "spinach_troubles",
+      "key": "manganese_deficiency",
+      "name": "Manganese Deficiency",
+      "folio": 136,
+      "before": {
+        "treatment": "Check soil pH, drainage, root health and watering; leaf colour alone does not confirm manganese deficiency. Correct moisture problems. For a confirmed shortage, apply a manganese sulphate foliar feed approved for organic growing, following the product's crop, dilution and application instructions. A seaweed feed fortified with manganese is another option if labelled for this use; ordinary seaweed extract is not a predictable substitute.",
+        "print": "Correct confirmed deficiency with an organic-approved manganese sulphate foliar feed; follow the label. Check pH and watering."
+      },
+      "after": {
+        "treatment": "Check soil pH, drainage, root health and watering; leaf colour alone does not confirm manganese deficiency. Correct moisture problems. For a confirmed shortage, apply a manganese sulphate foliar feed approved for organic growing, following the product's crop, dilution and application instructions. A seaweed feed fortified with micronutrients including manganese is another option: choose one approved for organic growing and labelled for foliar correction of manganese deficiency, and follow its crop, dilution and application instructions. Ordinary seaweed extract is not a predictable substitute.",
+        "print": "Foliar-feed with organic manganese sulphate or manganese-fortified seaweed; follow the label. Check pH and watering."
+      },
+      "sources": [
+        "https://gardenorganic-assets.s3.eu-west-2.amazonaws.com/documents/Function-of-plant-nutrients.pdf",
+        "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+        "https://www.soilassociation.org/media/sxrbpbgm/soil-association-farming-organic-standards-gb.pdf",
+        "https://www.rhs.org.uk/soil-composts-mulches/seaweed-products"
+      ]
+    }
+  ],
+  "validation": [
+    "Changed records pass current Zod and admin-equivalent semantic checks before and after save.",
+    "All non-target conditions and all other record files unchanged.",
+    "Descriptions, prevention, images, ranks, identities, locks and previous layout metadata preserved.",
+    "Three manganese treatments are current source-linked drafts; no new editorial approval stamped."
+  ],
+  "dependencies": {
+    "unchangedDescriptionPreventionReviews": [
+      {
+        "group": "beetroot_troubles",
+        "key": "speckled_yellows",
+        "field": "description",
+        "usable": false,
+        "reason": "source changed"
+      },
+      {
+        "group": "beetroot_troubles",
+        "key": "speckled_yellows",
+        "field": "prevention",
+        "usable": false,
+        "reason": "source changed"
+      },
+      {
+        "group": "brassica_troubles",
+        "key": "manganese_deficiency",
+        "field": "description",
+        "usable": false,
+        "reason": "source changed"
+      },
+      {
+        "group": "brassica_troubles",
+        "key": "manganese_deficiency",
+        "field": "prevention",
+        "usable": false,
+        "reason": "source changed"
+      },
+      {
+        "group": "spinach_troubles",
+        "key": "manganese_deficiency",
+        "field": "description",
+        "usable": false,
+        "reason": "source changed"
+      },
+      {
+        "group": "spinach_troubles",
+        "key": "manganese_deficiency",
+        "field": "prevention",
+        "usable": false,
+        "reason": "source changed"
+      }
+    ],
+    "note": "Historical description/prevention reviews and three group-layout approvals remain untouched and become stale where dependent on changed treatment. Ordinary exports fall back to canonical advice; explicit draft review uses the new concise FIX text. No website/video outputs regenerated."
+  },
+  "copySha256": "25b6f5b3feffbaf0e3eef374828674a5ed48eb6935dd3f59b1536f6f32874279",
+  "proof": "output/pdf/troubles-fix-revision-2026-11-27/Vegetable-Guru-First-Ten-FIX-Rewrites.pdf",
+  "officialPdfChanged": false
+}

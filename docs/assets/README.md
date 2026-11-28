@@ -4,7 +4,7 @@ Use this inventory before adapting a book component. Inspect its approved source
 and preserve accepted artwork and explanation; record deliberate departures.
 Current status and next actions belong in the [handover](../handover/START-HERE.md).
 Approval manifests record decisions at their date; their historical pending
-items are not a current work queue. Do not overwrite hashed references. John confirmed the second-proof order on 23 November; [its exact production pair](../publication/bookvault-second-proof-2026-11-22/ORDER-CONFIRMATION.json) is now the print-comparison baseline. New ideas remain separate proposals while awaiting the copy.
+items are not a current work queue. Do not overwrite hashed references. John confirmed the second-proof order on 23 November; [its exact production pair](../publication/bookvault-second-proof-2026-11-22/ORDER-CONFIRMATION.json) is now the print-comparison baseline. The photorealistic interior was adopted on 25 November; the preceding interior is archived.
 
 The [book design system](../BOOK-DESIGN-SYSTEM.md) consolidates shared colour,
 type, geometry and section treatments, linking back here for source provenance.
@@ -20,7 +20,13 @@ references; edit the JSON and build separate working pages rather than overwriti
 them. Cover JSON supplies editable copy; the historical G2/B5 concept lettering is raster,
 while the separate 19 October production cover already has native type.
 
-**Introduction ownership:** the official Introduction is now at folio 5 (former page 7), using [John's approved personal introduction](../publication/introduction-revision/APPROVAL.json), installed on 15 November. Its [copy, renderer and frozen proof](../publication/introduction-revision/README.md) supersede the earlier `why-grow` body. The [enhanced 1991 garden photograph](book-photographs/README.md) is a saved, approved book asset. Shared `book-layout/introduction.json` still belongs to the omitted older welcome/about-author composition; it is not this page's owner. The approved Guides index/calendar opener is at folio 7 (former page 9) and has its own source. Preserve prior source proofs as historical evidence.
+**Introduction prose ownership:** the Introduction remains at folio 5 (former page 7), using [John's approved personal introduction](../publication/introduction-revision/APPROVAL.json), installed on 15 November. Its [copy, renderer and frozen proof](../publication/introduction-revision/README.md) supersede the earlier `why-grow` body. The [enhanced 1991 garden photograph](book-photographs/README.md) is a saved, approved book asset. Shared `book-layout/introduction.json` still belongs to the omitted older welcome/about-author composition; it is not this page's owner. The retired Guides index/calendar opener has its own preserved source; the leek divider now occupies folio 7. Preserve prior source proofs as historical evidence.
+
+## Adopted photorealistic interior — 25 November
+
+The [current edition map](../publication/current-edition/EDITION.json) supersedes previous opening compositions at folios 1, 2–3, 5, 7, 97 and 145. It pins the fresh actor/wheelbarrow title, balanced chard/aubergine contents, two-photo Introduction, leek Guides, damaged-cabbage Troubles and old-jeans Techniques masters. Preserve separate backgrounds, vector ovals, native lettering, font sources and reference photos in their existing packages. Historical “trial” names remain provenance, not unaccepted status. The Introduction keeps the approved personal prose; the adopted two-photo layout now owns its composition.
+
+The [previous-edition archive](../publication/edition-transition-2026-11-25/README.md) preserves original pages, editable builders, artwork, fonts, data and production files for whole-book or individual-element recovery. The cover is unchanged. Upscale and inspect low-resolution backgrounds to at least 300 ppi before printer upload.
 
 ## Section opener proposals
 
@@ -182,6 +188,11 @@ artwork remains part of the design. All 44 hero files are now installed under
 [Approval hashes](../redesign-rollout/APPROVAL.json).
 `src/print/heroArtwork.json` is the active mapping. [Gallery](../redesign-rollout/REVIEW.html)
 and [AI provenance](../redesign-rollout/ARTWORK.json). Old hero artwork is preserved.
+
+The [26 November approved Troubles header](../publication/troubles-header-navigation-trial-2026-11-26/README.md)
+adds category labels matching the vegetable guides and a single centred “Page x of y”
+line in the existing tilted sticker. Its approval manifest freezes the exact revised
+proof and six sample pages; application to the full section is pending.
 
 Current book Troubles resources: the [complete 14-guide rollout](../publication/troubles-rollout/README.md)
 reuses the accepted [Brassica composition](../publication/brassica-priority-study/APPROVAL.json)

@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-28",
+  "actor": "admin-correction: John requested the exact Mushroom winter-months clarification in the page and hackriculture-data on 28 November 2026; recorded by AI:Codex",
+  "beforeRevision": "d847417cc89912d26087243133feb435edf6fe79adf264ae1ae3d1a8749632e0",
+  "result": {
+    "changed": 1,
+    "revision": "0aee3c931967054e92b94afc39e789d0f3bfd5f068a068eb2ed090f7138bac76"
+  },
+  "backup": "/Users/johnlennon/Documents/web_site/hackriculture-data/backups/admin/2026-11-28T18-47-22.802Z-305d74c6-6c8e-41b5-bbce-158e98e1b021",
+  "exactPriorBytesVerified": true,
+  "records": [
+    {
+      "file": "vegetables/mushroom/mushroom.json",
+      "backup": "0.json"
+    }
+  ],
+  "beforeSha256": "d52bb04a0219361fec117ab59b4d4678f9c0ab25e70344438191140415fe6ffa",
+  "afterSha256": "7d630ea090153290107ad5ae1c411085e65bc6e8b89e790ead68722e59c63f55",
+  "changes": {
+    "canonical": {
+      "before": "The first flush of mushrooms is an exciting reward for careful indoor growing. This page covers cultivated button and chestnut mushrooms (Agaricus bisporus), grown in prepared mushroom compost. They need shelter from direct sunlight and can crop while outdoor vegetable beds are quiet. Fresh ready-spawned kits give the simplest start for small quantities; preparing mushroom compost from raw ingredients requires controlled composting and conditioning. Follow the supplier’s instructions for each stage. Other edible mushroom species need different substrates and growing conditions.",
+      "after": "The first flush of mushrooms is an exciting reward for careful indoor growing. This page covers cultivated button and chestnut mushrooms (Agaricus bisporus), grown in prepared mushroom compost. They need shelter from direct sunlight and can crop while outdoor vegetable beds are dormant in the winter months. Fresh ready-spawned kits give the simplest start for small quantities; preparing mushroom compost from raw ingredients requires controlled composting and conditioning. Follow the supplier’s instructions for each stage. Other edible mushroom species need different substrates and growing conditions."
+    },
+    "extract": {
+      "before": "The first flush of mushrooms is an exciting reward for careful indoor growing. This page covers cultivated button and chestnut mushrooms (Agaricus bisporus), grown in prepared mushroom compost. They need shelter from direct sunlight and can crop while outdoor vegetable beds are quiet. Fresh ready-spawned kits give the simplest start for small quantities; preparing mushroom compost from raw ingredients requires controlled composting and conditioning. Follow the supplier’s instructions for each stage. Other edible mushroom species need different substrates and growing conditions. For the simplest route, buy a fresh ready-spawned button-mushroom kit in a bag, bucket or box. Check the supplier’s start-by date and begin promptly; pre-started kits may already have completed much of the colonisation stage. Button mushrooms use a moist casing layer after the compost is colonised. Use the kit’s supplied or recommended casing and timing; not every mushroom species needs casing. Keep it moist without saturation. Pick button mushrooms at the size you prefer, before the veil opens for closed buttons or later for open caps. Crops arrive in flushes with rests between them; the start and duration depend on the kit and growing conditions.",
+      "after": "The first flush of mushrooms is an exciting reward for careful indoor growing. This page covers cultivated button and chestnut mushrooms (Agaricus bisporus), grown in prepared mushroom compost. They need shelter from direct sunlight and can crop while outdoor vegetable beds are dormant in the winter months. Fresh ready-spawned kits give the simplest start for small quantities; preparing mushroom compost from raw ingredients requires controlled composting and conditioning. Follow the supplier’s instructions for each stage. Other edible mushroom species need different substrates and growing conditions. For the simplest route, buy a fresh ready-spawned button-mushroom kit in a bag, bucket or box. Check the supplier’s start-by date and begin promptly; pre-started kits may already have completed much of the colonisation stage. Button mushrooms use a moist casing layer after the compost is colonised. Use the kit’s supplied or recommended casing and timing; not every mushroom species needs casing. Keep it moist without saturation. Pick button mushrooms at the size you prefer, before the veil opens for closed buttons or later for open caps. Crops arrive in flushes with rests between them; the start and duration depend on the kit and growing conditions."
+    },
+    "workingCopy": {
+      "path": "src/print/book/workingCopy.ts",
+      "beforeSha256": "f14547152ad44a00ac5de8b050d342b4258e3836cef633ddf553f5b895ffda85",
+      "afterSha256": "0f4a5d1b3bdfe89e1cfbe1e55e648eb38d25c7a6c920e1b8bc6d043bbf89cff5",
+      "scope": "Only Mushroom .intro expected/proposed text."
+    }
+  },
+  "validation": "Complete raw record passes schema before and after save. Only introduction/source-linked extract changes; all other prose, ranks, artwork, locks, unknown fields and historical layout metadata are retained.",
+  "dependencies": [],
+  "proof": "output/pdf/mushroom-copy-revision-2026-11-28/Vegetable-Guru-Mushroom-Review.pdf",
+  "proofSha256": "22f6727b32fc5b92df3d390caece3d4b107031400980c5bb3ce22bee290f276e",
+  "fullInteriorChanged": false
+}

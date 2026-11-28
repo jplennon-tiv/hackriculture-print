@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "date": "2026-11-25",
+  "status": "official-working-edition",
+  "authorisation": "Thanks. The preview is looking good. I think we can make this the official version, and retire the old one. Please make sure that the old version and its source files is thoroughly archived so we can restore it, or elements of it, if we need to.",
+  "pages": 174,
+  "trim_mm": [
+    185,
+    240
+  ],
+  "pdf_page_equals_folio": true,
+  "pdf": {
+    "path": "output/pdf/current/Vegetable-Guru-Interior.pdf",
+    "sha256": "99f0f0e9e2416d24fc1208089f6f044314e7929e0fadf640be0a248e9bc1f7d8",
+    "bytes": 146686290
+  },
+  "accepted_assembly": {
+    "path": "output/pdf/photorealistic-trial-2026-11-25/Vegetable-Guru-Photorealistic-Trial-Complete-Interior.pdf",
+    "sha256": "99f0f0e9e2416d24fc1208089f6f044314e7929e0fadf640be0a248e9bc1f7d8"
+  },
+  "sources": [
+    {
+      "path": "output/pdf/header-placement-review-2026-11-23/Vegetable-Guru-Interior-Nunito-Fractions.pdf",
+      "sha256": "a7af3c88d43d7671a7e4904269f30af350b9be9194ea2dd74c4ccc09b1435b12"
+    },
+    {
+      "path": "docs/publication/artwork-proposals/2026-11-25-interior-title-actor-redraw-08/Layered-Title-Page/Layered-Master.pdf",
+      "sha256": "e0d74f508b640870c339425f315bfe785675c8b4de2d967e83de65459483a630"
+    },
+    {
+      "path": "docs/publication/artwork-proposals/2026-11-25-contents-balanced-corners-06/Layered-Pages-2-3.pdf",
+      "sha256": "0ccedbae613698b81cac8d77dd0aa0822a9128c37106da90ee2c073cb4bc3da4"
+    },
+    {
+      "path": "docs/publication/artwork-proposals/2026-11-25-introduction-oval-layout-01/Vegetable-Guru-Introduction-Oval-Trial.pdf",
+      "sha256": "9a3d6eabfdff06d0b546b9b18a67fce4815e9dec097ec5e52445a159019326a5"
+    },
+    {
+      "path": "docs/publication/artwork-proposals/2026-11-24-section-opener-layered-masters-01/guides-007/Layered-Master.pdf",
+      "sha256": "9ecd2cda5544cfd6040df27e5d850aa1c4e6f5a3667604cf8d9a2df5cd0de7c6"
+    },
+    {
+      "path": "docs/publication/artwork-proposals/2026-11-24-section-opener-layered-masters-01/troubles-097/Layered-Master.pdf",
+      "sha256": "fd1ca48733e6c74b86f1563da4878ec219b22f9b47ae72023315bb8acd4ecfe5"
+    },
+    {
+      "path": "docs/publication/artwork-proposals/2026-11-24-growing-techniques-jeans-12/Vegetable-Guru-Growing-Techniques-Jeans-Page-145.pdf",
+      "sha256": "0b64bc4d6f89450e0ec29b1f551af18bab974db6e37fae9e0d9738892c25eec1"
+    }
+  ],
+  "assembly_records": "docs/publication/artwork-proposals/2026-11-25-complete-interior-trial-01",
+  "replaced_folios": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    97,
+    145
+  ],
+  "live_links": 585,
+  "bookmarks": 86,
+  "independent_layer_groups": 33,
+  "previous_edition_archive": "archives/vegetable-guru-previous-edition-2026-11-25",
+  "archive_manifest_sha256": "db353829eae7cff0c663d4f3fa04d257b35b8968e6d9ea881ba69a3fcb94f0b4",
+  "cover": "output/pdf/bookvault-second-proof-2026-11-22/cover/Vegetable-Guru-Second-Proof-Cover-CMYK.pdf",
+  "production_status": "Adopted design and working interior. Image upscaling/detail review, minimum-300-ppi placement checks, bleed/colour preparation and print preflight remain required. No paid service, supplier upload or order performed.",
+  "preservation": "Byte-for-byte copy of the accepted assembly; existing internal trial metadata retained."
+}
