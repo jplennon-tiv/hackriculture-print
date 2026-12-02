@@ -647,7 +647,8 @@ class Book:
         if unused:self.unassigned.append({'folio':n,'unassigned':unused})
         return result
 
-    def pest_table(self,f,pest,tips):
+    @staticmethod
+    def pest_table(f,pest,tips,*,bottom=None):
         head=f.select(pest.y+9,pest.y+42,condition=lambda x:x.text in
                       ('Problem','What to look for','What to do','Problem · what to look for'))
         head=f.sorted(head)
@@ -660,7 +661,9 @@ class Book:
         low=max(x.y for x in head)+3
         # Each first cell starts at the same x. A wrapped cell uses the
         # within-cell leading (about 10 pt), rather than the row pitch.
-        all_rows=f.select(low,tips.y-(25 if f.page.number==78 else 5) if tips else 642,condition=lambda x:not x.display and abs(x.size-8.2)<.55)
+        if bottom is None:
+            bottom=tips.y-(25 if f.page.number==78 else 5) if tips else 642
+        all_rows=f.select(low,bottom,condition=lambda x:not x.display and abs(x.size-8.2)<.55)
         milestones=[]
         last=None
         for x in sorted([x for x in all_rows if abs(x.x-left)<3],key=lambda l:l.y):

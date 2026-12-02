@@ -1,6 +1,68 @@
 # The Vegetable Guru reflowable Kindle draft
 
-The current compost-caption revision is **63.6 MB (63,630,568 bytes)**. It includes 44 Vegetable Guides, 218 Troubles entries in 14 groups, 22 Growing Techniques chapters, the appendix and 314 linked index entries. [Current EPUB](../../../output/kindle/full-draft-2026-12-02-compost-caption/The-Vegetable-Guru-Kindle-Draft-Compost-Caption-Revision.epub) · [Editable contents and XHTML](../../../output/kindle/full-draft-2026-12-02-compost-caption/epub-source/OEBPS/nav.xhtml)
+The current **66.2 MB reflowable EPUB** contains all 44 Vegetable Guides, 218 Troubles entries in 14 groups, 22 Growing Techniques chapters and 312 index entries. [Current EPUB](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/The-Vegetable-Guru-Kindle-Draft-Contents-and-Troubles.epub) · [Editable XHTML and contents](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/epub-source/OEBPS/nav.xhtml)
+
+## Text title, Contents and Troubles group openings
+
+The selectable title page uses the Lilita font from the approved photographic title, with the SIL licence packaged alongside it. The publication line reads **Published in 2026**, with **ISBN [to be supplied]** below the existing copyright copy. The page fits at all four tested settings. [Text-title preview](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/Text-Title-Preview.png)
+
+The native Kindle Contents presents Vegetable Guides, Vegetable Troubles and Growing Techniques in three grey panels. Links use two columns where space permits and one on narrow screens. Its original navigation hierarchy, destinations and link order are preserved. The Vegetable Troubles landing page uses two panels, A–M and N–Z. Each of the 14 Troubles groups reuses one appropriate guide illustration after its introduction. The illustration and introduction share a page at the three standard reading settings tested. On the narrow view with 26-pixel text, the illustrations flow to the following page. [Contents preview](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/Contents-Preview.png) · [Cucurbit example](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/Cucurbit-Troubles-Preview.png)
+
+All 44 guides use the existing grey panel treatment for Sowing & planting, including **Starting a mushroom kit**. Final tips retains the icons and wrapping layout, with the grey fill and border removed. [Sowing & planting](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/Sowing-and-Planting-Preview.png) · [Final tips](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/Final-Tips-Preview.png)
+
+Chromium and WebKit checked the title, Contents and all guide and Troubles group layouts at four settings. Package verification covered 1,525 internal links, 544 image assets and all six approved print PDF checksums. Kindle Previewer converted the exact EPUB with Enhanced Typesetting and zero reported errors or quality issues. [Build and asset sources](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/BUILD-CHECKS.json) · [Browser checks](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/BROWSER-CHECKS.json) · [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/kindle-previewer/Summary_Log.csv)
+
+Rebuild from the repository root using the verified front-matter revision, the approved title font and Python with PyMuPDF, Pillow and pypdf. Run `python3 docs/publication/kindle-full-draft-2026-12-01/navigation_layout_revision.py`.
+
+## Earlier opening pages, Quick facts trial and Techniques corrections
+
+[Front-matter revision EPUB](../../../output/kindle/full-draft-2026-12-02-front-matter/The-Vegetable-Guru-Kindle-Draft-Front-Matter-Revision.epub)
+
+The photographic title page again shows the copyright and rights notice on its sage footer. The following page repeats the title, edition and legal copy as selectable text. In the Introduction, the 1991 garden follows the opening paragraph and the YouTube still follows the third paragraph. Each image keeps its original caption. [Title-page preview](../../../output/kindle/full-draft-2026-12-02-front-matter/Photographic-Title-Preview.png) · [Introduction preview](../../../output/kindle/full-draft-2026-12-02-front-matter/Introduction-Preview.png)
+
+The three section openers pair cropped versions of the approved photographs and original title lettering with responsive links. Vegetable Guides and Vegetable Troubles use alphabetic groups. Growing Techniques uses the six print subject groups. All 80 links retain their destinations and order. [Guides](../../../output/kindle/full-draft-2026-12-02-front-matter/Vegetable-Guides-Preview.png) · [Troubles](../../../output/kindle/full-draft-2026-12-02-front-matter/Vegetable-Troubles-Preview.png) · [Techniques](../../../output/kindle/full-draft-2026-12-02-front-matter/Growing-Techniques-Preview.png)
+
+Nutrient cycles and Main vegetable families use grey panels with four and seven entries respectively. The remaining Techniques tables match the previous EPUB. Duplicate Rabbit fence and greenhouse footprint labels were removed from the body text and represented in the diagrams’ alternative text. The rabbit and deer lead-ins and the three greenhouse installation steps are bold, as in print. [Nutrient cycles preview](../../../output/kindle/full-draft-2026-12-02-front-matter/Nutrient-Cycles-Preview.png)
+
+The review trial starts Quick facts on a new page in all 44 guides. The first fact stays with its heading. Chromium and WebKit passed 264 simulated page-boundary checks across three sizes. The package verified all 1,525 internal links and all six approved print PDF checksums. Kindle Previewer converted the exact EPUB with Enhanced Typesetting and zero reported errors or quality issues. [Build and sources](../../../output/kindle/full-draft-2026-12-02-front-matter/BUILD-CHECKS.json) · [Browser checks](../../../output/kindle/full-draft-2026-12-02-front-matter/BROWSER-CHECKS.json) · [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-02-front-matter/kindle-previewer/Summary_Log.csv)
+
+Rebuild from the repository root using the verified approved-design EPUB, layered artwork and Python with PyMuPDF, Pillow and pypdf. Run `python3 docs/publication/kindle-full-draft-2026-12-01/front_matter_revision.py`.
+
+## Earlier approved guide designs and photographic title page
+
+[66.4 MB approved-design EPUB](../../../output/kindle/full-draft-2026-12-02-approved-design/The-Vegetable-Guru-Kindle-Draft-Approved-Design.epub)
+
+John approved the Broad Bean and Kale design on 2 December and requested the full rollout and the wheelbarrow title page. The title artwork follows the cover and precedes Contents. It uses the approved layered title, with the existing Kindle copyright reproduced as live text immediately below. All three section openers now link back to Contents. [Approved pilot](../kindle-guide-icons-pilot-2026-12-02/README.md) · [Title-page preview](../../../output/kindle/full-draft-2026-12-02-approved-design/Kindle-Photographic-Title-Preview.png)
+
+All guides use the approved grey panels, ratings, rounded calendars with larger dots, and responsive Final tips. The 306 illustrated Common problems entries combine Key risks and the former Pests & Diseases table using **Symptom:** and **Cure:**. Eleven entries use the existing inspection icon where the approved artwork library has no specific match. The print master supplied all 106 Final tips and their icons. Recovering the print panel boundary restored three tips and corrected ten pest-table rows that contained part of a tip. All 79 guide See also links resolve in the full book.
+
+Chromium and WebKit checked all 44 guides at three widths, including 320 pixels with 26-pixel text. All 3,588 heading and opening-content checks passed at the tested settings. Package verification covered 1,525 internal links, 544 images and all six approved print PDF checksums. Kindle Previewer converted the exact EPUB with Enhanced Typesetting and zero reported errors or quality issues. [Build and sources](../../../output/kindle/full-draft-2026-12-02-approved-design/BUILD-CHECKS.json) · [Browser checks](../../../output/kindle/full-draft-2026-12-02-approved-design/BROWSER-CHECKS.json) · [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-02-approved-design/kindle-previewer/Summary_Log.csv)
+
+Rebuild from the repository root using the verified navigation-group EPUB and full-quality approved PDFs. With Node 24, macOS `sips`, Python 3.11 or later, PyMuPDF, Pillow, pypdf and lxml available, run `python3 docs/publication/kindle-full-draft-2026-12-01/apply_guide_design.py`.
+
+## Earlier Contents and section navigation revision
+
+[64.8 MB navigation-group EPUB](../../../output/kindle/full-draft-2026-12-02-navigation-groups/The-Vegetable-Guru-Kindle-Draft-Troubles-Group-Navigation.epub)
+
+Every vegetable guide starts with **Contents | Vegetable Guides**. The 14 Troubles group introductions start with **Contents | Vegetable Troubles**. All 218 individual Troubles entries add a third link back to their own group. For example, Cabbage Caterpillars in the Brassica chapter opens with **Contents | Vegetable Troubles | Brassica Troubles**. Each entry’s navigation, title and diagnostic illustration share the existing page-opening group. Index links to individual entries land at the navigation line.
+
+All 24 titled Techniques topics open with **Contents | Growing Techniques**. The 22 chapter files start on a fresh reading page. Two titled continuations flow within their chapters. The link stays immediately above each title.
+
+The package verified 1,697 internal links and all six print PDF checksums. Browser tests covered all 218 entry link lines at 320, 375 and 760 pixels and followed the group links to all 14 introductions at each width. Longer link lines wrap when space is tight. The reading order, page-break rules and all 435 image files match the previous navigation revision. [Navigation checks](../../../output/kindle/full-draft-2026-12-02-navigation-groups/NAVIGATION-CHECKS.json) · [Browser checks](../../../output/kindle/full-draft-2026-12-02-navigation-groups/BROWSER-CHECKS.json) · [Group links and content comparison](../../../output/kindle/full-draft-2026-12-02-navigation-groups/GROUP-LINK-CHECKS.json)
+
+Kindle Previewer converted the EPUB with Enhanced Typesetting and reported zero errors or quality issues. Its phone view showed all three links above Cabbage Caterpillars on one line at Bookerly size 4. [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-02-navigation-groups/kindle-previewer/Summary_Log.csv)
+
+## Vegetable Guides revision
+
+Every guide has compact Difficulty and Harvest seasons lines with the original season symbols. Quick Facts, Core Needs and Key Risks use the print artwork. Core Needs and Difficulty retain their textual scores beside five squares.
+
+All 44 opening reminder panels on the guides’ second print pages were omitted from the ebook. All 103 Final Tips items match the earlier draft. The Appendix is omitted. The index points readers to the Runner Bean calendar key and to Perennial Crops in Rotation & planning. The Oriental Leaves rotation note also points to Rotation & planning.
+
+Kindle Previewer converted the draft with Enhanced Typesetting and reported zero quality issues. The Broad Bean phone preview showed Key Risks followed directly by Soil & preparation. At that setting the engine split a Quick Facts row across screens. Package checks verified 923 internal links and all six print PDF checksums. All 44 guides passed the layout checks at 320, 375 and 760 pixels. [Guide inventory](../../../output/kindle/full-draft-2026-12-02-guide-edition/GUIDE-REVISION-INVENTORY.json) · [Content comparison](../../../output/kindle/full-draft-2026-12-02-guide-edition/CONTENT-PARITY.json) · [Browser checks](../../../output/kindle/full-draft-2026-12-02-guide-edition/BROWSER-CHECKS.json) · [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-02-guide-edition/kindle-previewer/Summary_Log.csv)
+
+Rebuild this revision using the verified production EPUB as input. On the Mac with Node 24, ImageMagick and `sips` available, run `python3 docs/publication/kindle-full-draft-2026-12-01/guide_edition.py`. If the source EPUB needs rebuilding, use the production build instructions below.
+
+The source compost-caption revision is **63.6 MB (63,630,568 bytes)**. It includes 44 Vegetable Guides, 218 Troubles entries in 14 groups, 22 Growing Techniques chapters, the appendix and 314 linked index entries. [Source EPUB](../../../output/kindle/full-draft-2026-12-02-compost-caption/The-Vegetable-Guru-Kindle-Draft-Compost-Caption-Revision.epub) · [Editable contents and XHTML](../../../output/kindle/full-draft-2026-12-02-compost-caption/epub-source/OEBPS/nav.xhtml)
 
 ## Numbered compost bins
 
@@ -70,7 +132,7 @@ Apple Books displayed the remade smothering pair together with no paper or clipp
 
 Kindle Previewer converted the final EPUB with Enhanced Typesetting and 5,356 locations. The paired smothering photos held together on the tablet profile and on the phone profile at Bookerly sizes 4 and 10. At the largest font the surrounding prose reflows across several pages. Browser checks loaded all 360 images across all 89 documents at 320, 375 and 768 pixels without horizontal overflow and followed representative contents, troubleshooting and index links. [Browser checks](../../../output/kindle/full-draft-2026-12-01-artwork/BROWSER-CHECKS.json)
 
-The 63.6 MB measurement is for the local EPUB. Amazon’s chargeable download size remains unknown, and £6.99 remains a proposal. The file remains a local draft. Release proofreading, physical-device proofing, final cover and publication metadata remain open. [Pricing research](../pricing-2026-12-01/README.md) · [Kindle Create and Print Replica assessment](../kindle-sample-2026-12-01/README.md)
+The compost-caption source EPUB measured 63.6 MB locally. Amazon’s chargeable download size remains unknown, and £6.99 remains a proposal. The file remains a local draft. Release proofreading, physical-device proofing, final cover and publication metadata remain open. [Pricing research](../pricing-2026-12-01/README.md) · [Kindle Create and Print Replica assessment](../kindle-sample-2026-12-01/README.md)
 
 ## Rebuild locally
 
