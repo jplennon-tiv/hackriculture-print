@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "date": "2026-11-29",
+  "fullPdfSha256": "ff4d90cf9b883231a8e49a84f2207a630cb130628a0a0bb7e8d4ebdf9d109a5b",
+  "browsingPdfSha256": "5affa03dcf9af8309dbcac8db8cfe53085e50bfd2be91f0577b7d647f4bfcc87",
+  "all172PagesInspected": true,
+  "independentGuideReviewPassed": true,
+  "browsingInspected": true,
+  "inspectionScope": "Actual complete contact-sheet inspection of the preceding172-page assembly, plus final corrected header inspection and a rendered172-page delta proving only the44 intended terminal-dot regions changed. Unchanged later-page visual review carries forward through pixel identity.",
+  "coverage": [
+    {
+      "folios": [
+        1,
+        95
+      ],
+      "reviewer": "rotation_consistency_review",
+      "record": "GUIDE-VISUAL-REVIEW.json"
+    },
+    {
+      "folios": [
+        96,
+        172
+      ],
+      "reviewer": "rebuild_book_interior",
+      "record": "LATER-PAGES-VISUAL-REVIEW.json"
+    }
+  ],
+  "finalCorrectionVerification": "TITLE-ACCENT-DELTA-CHECKS.json",
+  "rootEnlargedChecks": [
+    60,
+    86,
+    87,
+    112,
+    166,
+    167
+  ],
+  "assemblyEnlargedChecks": [
+    [
+      142,
+      143
+    ],
+    [
+      164,
+      165
+    ],
+    [
+      168,
+      169
+    ],
+    [
+      170,
+      171
+    ]
+  ],
+  "browsingChecks": {
+    "actualViewedContactFolios": [
+      1,
+      7,
+      60,
+      86,
+      112,
+      128,
+      142,
+      165,
+      166
+    ],
+    "actualFinalCorrectedHeadersViewed": [
+      48,
+      52
+    ],
+    "exactImageAndNativeInstructionProof": "BROWSING-APPEARANCE-CHECKS.json",
+    "nativeTypeAndNavigationPreserved": true
+  },
+  "resolvedFindings": [
+    "Mixed Celery/Celeriac category header names both groups at10pt.",
+    "Old category-tinted native paper fills replaced consistently with cream on30affected source pages.",
+    "All44guide title dots use their new group accent; only those bounded regions changed in the final correction."
+  ],
+  "remainingVisualBlockers": [],
+  "calendarColours": "Preserved source calendar graphics are intentionally unchanged; group identity is given by headings and category panels.",
+  "approval": "Agent review passed. New presentation/explanation remains a candidate awaiting author review."
+}

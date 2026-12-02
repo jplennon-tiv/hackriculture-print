@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-29",
+  "revision": 2,
+  "status": "Assistant visual checks complete; not author approval",
+  "reference_pages": [
+    164,
+    168
+  ],
+  "reviewed": [
+    "Imperial and metric full-page renders at reading size",
+    "Normal native body and introduction sizes retained",
+    "No clipped text or footer collision",
+    "Complete corrected introduction and slug paragraphs present",
+    "Aphid and fencing copy exactly unchanged from revision 1",
+    "Source line and footer remain clear"
+  ],
+  "layout_change": "Small slug-section video still and caption omitted from this revision to fit the longer author copy; original retained with revision 1.",
+  "limitations": [
+    "Single-page trial only",
+    "Final folio, parity, facing spread and contents/index not assembled"
+  ],
+  "editions": [
+    {
+      "units": "imperial",
+      "sha256": "056ae438fdf8d65a6b5557283da273d009f5502d3e2b742cdc2dcd5dd359e285",
+      "pages": 1
+    },
+    {
+      "units": "metric",
+      "sha256": "0a49f634eba992c8cafa223bf148027804b75d4237b4a7865d767fb75ff9f34e",
+      "pages": 1
+    }
+  ]
+}

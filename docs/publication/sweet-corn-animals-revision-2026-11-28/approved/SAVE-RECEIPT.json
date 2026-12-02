@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-28",
+  "actor": "admin-correction: John explicitly requested Sweet Corn Badgers -> Animals and supplied the new What to look for wording on 28 November 2026; recorded by AI:Codex",
+  "beforeRevision": "9ff96c6bf6589ae45a28f144cbf81e0c9c453b80962e939c35f03888e39e4098",
+  "result": {
+    "changed": 1,
+    "revision": "03db3e4a9bee0eb49a78fd506c77d6b05f9d27aaa817508d48729a469de04ab6"
+  },
+  "backup": "/Users/johnlennon/Documents/web_site/hackriculture-data/backups/admin/2026-11-28T19-08-28.553Z-5b09d047-7e68-421c-a6d4-6dd2a605d579",
+  "exactPriorBytesVerified": true,
+  "records": [
+    {
+      "file": "vegetables/sweet_corn/sweet_corn.json",
+      "backup": "0.json"
+    }
+  ],
+  "beforeSha256": "7dae4e098169f46f9a9bedc37a667f2d794b51e1d5293f18db91309142f9217c",
+  "afterSha256": "620cf1d633e79df8a4101adf83ee1265fb235a02c7741f0ffb3f89cdc20f3522",
+  "changes": {
+    "label": {
+      "before": "Badgers",
+      "after": "Animals"
+    },
+    "signs": {
+      "before": "Plants flattened; cobs eaten near ripeness.",
+      "after": "Plants flattened; cobs eaten near ripeness. Culprits can include Deer, Badgers and Rats"
+    }
+  },
+  "preservation": "Entry rank, insertion position, fuller badger-specific advice and control retained. Every other source field, lock, approval and historical dependency signature preserved. No matching text override is needed; the table consumes the inline label/signs directly.",
+  "validation": "Full record schema and preservation checks passed before and after guarded save.",
+  "proof": "output/pdf/sweet-corn-animals-revision-2026-11-28/Vegetable-Guru-Sweet-Corn-Review.pdf",
+  "proofSha256": "edc53f145aa99b5bfe4da66d50904c9c99e32696bbfbdb2f49be8bf65caa85c1",
+  "fullInteriorChanged": false
+}

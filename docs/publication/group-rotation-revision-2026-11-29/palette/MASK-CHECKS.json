@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-29",
+  "status": "working masks; not a new artwork approval",
+  "sources": [
+    {
+      "path": "output/pdf/whole-book-order-preview/the-vegetable-guru-order-preview.pdf",
+      "sha256": "f87ea66a3dcd06314e518e627c54e574dabac31a31a3035aba69013ad8e1f682"
+    },
+    {
+      "path": "output/pdf/current/Vegetable-Guru-Interior.pdf",
+      "sha256": "99f0f0e9e2416d24fc1208089f6f044314e7929e0fadf640be0a248e9bc1f7d8"
+    }
+  ],
+  "fullPageImagesIndexed": 135,
+  "samples": [
+    {
+      "originalFolio": 24,
+      "oldGroup": "Root Crops",
+      "sizeCorrect": true,
+      "onlyExactRoleColours": true,
+      "widgetsPreserveAllNonPaperGraphics": true,
+      "preview": "output/pdf/group-rotation-revision-2026-11-29/palette/masks/sample-024.png"
+    },
+    {
+      "originalFolio": 25,
+      "oldGroup": "Root Crops",
+      "sizeCorrect": true,
+      "onlyExactRoleColours": true,
+      "widgetsPreserveAllNonPaperGraphics": true,
+      "preview": "output/pdf/group-rotation-revision-2026-11-29/palette/masks/sample-025.png"
+    },
+    {
+      "originalFolio": 64,
+      "oldGroup": "Other",
+      "sizeCorrect": true,
+      "onlyExactRoleColours": true,
+      "widgetsPreserveAllNonPaperGraphics": true,
+      "preview": "output/pdf/group-rotation-revision-2026-11-29/palette/masks/sample-064.png"
+    },
+    {
+      "originalFolio": 128,
+      "oldGroup": "Salads & Leaves",
+      "sizeCorrect": true,
+      "onlyExactRoleColours": true,
+      "widgetsPreserveAllNonPaperGraphics": true,
+      "preview": "output/pdf/group-rotation-revision-2026-11-29/palette/masks/sample-128.png"
+    },
+    {
+      "originalFolio": 132,
+      "oldGroup": "Root Crops",
+      "sizeCorrect": true,
+      "onlyExactRoleColours": true,
+      "widgetsPreserveAllNonPaperGraphics": true,
+      "preview": "output/pdf/group-rotation-revision-2026-11-29/palette/masks/sample-132.png"
+    },
+    {
+      "originalFolio": 134,
+      "oldGroup": "Root Crops",
+      "sizeCorrect": true,
+      "onlyExactRoleColours": true,
+      "widgetsPreserveAllNonPaperGraphics": true,
+      "preview": "output/pdf/group-rotation-revision-2026-11-29/palette/masks/sample-134.png"
+    }
+  ],
+  "visualReview": [
+    24,
+    25,
+    64,
+    128,
+    132,
+    134
+  ],
+  "restrictions": [
+    "Caller must match actual original CMYK flat colour before any overlay.",
+    "Only original image Do placements should receive an overlay, retaining exact transformation and clipping.",
+    "Opaque non-Multiply illustrations and coloured/isolated details remain fully excluded.",
+    "Only flood-connected near-white backgrounds in exclusively Multiply RGB images may be eligible; all original source pixels remain untouched.",
+    "Bleed beyond the original trimmed RGB source is paper eligible only.",
+    "Image alpha edges and flat-fill edges are conservatively eroded by one output pixel; Multiply background also eroded one source pixel."
+  ],
+  "maskVersion": 3,
+  "implementationSha256": "4020de5be5b46a95f97a7c1af6170ec93d6ac8114cc3eb64788521686c61b845",
+  "multiplyRefinement": {
+    "version": 3,
+    "visuallyInspectedOriginalFolio": 128,
+    "result": "Plant silhouettes remain fully excluded; flat near-white Multiply backgrounds are eligible instead of protected rectangles.",
+    "unitChecks": [
+      "edge-connected white allowed",
+      "edge-connected near-white with min248 and spread<=6 allowed",
+      "isolated internal white detail remains protected",
+      "coloured artwork remains protected",
+      "channel<248 remains protected",
+      "channel spread>6 remains protected",
+      "source image bytes unchanged"
+    ],
+    "unitChecksPassed": true
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "approved",
+  "date": "2026-11-30",
+  "author": "John Lennon",
+  "userStatement": "This is all looking good now. I have some minor changes to do yet, but mark this set down as approved, so we can move on.",
+  "scope": "Complete 170-page corrected interior set, including its full-quality and browsing PDFs; accepted baseline for subsequent minor changes.",
+  "files": [
+    {
+      "workingPath": "output/pdf/interior-corrected-refresh-2026-11-30/Vegetable-Guru-Interior-Corrected-2026-11-30.pdf",
+      "approvedPath": "output/pdf/interior-corrected-refresh-2026-11-30/approved/Vegetable-Guru-Interior-Corrected-2026-11-30.pdf",
+      "sha256": "6ce7fb8dc59e91136e27c67d45698c4cbe1f04c062793b1f58dc2a86ef97979b",
+      "bytes": 1077677469,
+      "pages": 170
+    },
+    {
+      "workingPath": "output/pdf/interior-corrected-refresh-2026-11-30/Vegetable-Guru-Interior-Corrected-2026-11-30-Browsing.pdf",
+      "approvedPath": "output/pdf/interior-corrected-refresh-2026-11-30/approved/Vegetable-Guru-Interior-Corrected-2026-11-30-Browsing.pdf",
+      "sha256": "1ec5181205d7054deb2fabc67e16008b68ea12f3fcd7182e1a959f6df26cf6b4",
+      "bytes": 229260423,
+      "pages": 170
+    }
+  ],
+  "sourceSnapshots": [
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/assemble.py",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/assemble.py",
+      "sha256": "6504af5a347b44d674b18898aa3cde551971c3ecb12aee2019b86819e1a5c526"
+    },
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/verify.py",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/verify.py",
+      "sha256": "aa88c699439d21280b4af0a6fedd863af3a4620949067b0d90140f195e625a6f"
+    },
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/build-browsing.py",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/build-browsing.py",
+      "sha256": "ee197165f99423eff7319290f36802767d0f3f949b02f1d9b40ba24129154760"
+    },
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/check-browsing.py",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/check-browsing.py",
+      "sha256": "0e0c43cb5442b2fbd88c6489f5ee81fc9cb8aa10da08632e098e9eac191d224c"
+    },
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/PAGE-MAP.json",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/PAGE-MAP.json",
+      "sha256": "326edc38e530c2a838c3b860c505c4e4841a6e2152ae95e71ac689e80d57068b"
+    },
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/APPROVAL.json",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/APPROVAL.json",
+      "sha256": "ec7e83fe105ea8d14da9bbc5ecab2ba4afdb9868da0bf045f17b79e4b3073568"
+    },
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/ASSEMBLY.json",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/ASSEMBLY.json",
+      "sha256": "f9fab868accfde648638fef23be86e688021bb829c3a4daa9d57516187ff3b54"
+    },
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/CHECKS.json",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/CHECKS.json",
+      "sha256": "14e2445144b3656fb4aa7d74292ef2bc938b1627e551351bac886bd06e2261ce"
+    },
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/BROWSING-CHECKS.json",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/BROWSING-CHECKS.json",
+      "sha256": "fc9098810d282f9ad2bca4a98323ca58e73e266e226bb280203081f18846ce60"
+    },
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/BROWSING-VISUAL-CHECKS.json",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/BROWSING-VISUAL-CHECKS.json",
+      "sha256": "c4553c93d59c810b72ebbedb60e3f7c791a3941796c0135c629258aea4f396d8"
+    },
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/VISUAL-REVIEW.json",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/VISUAL-REVIEW.json",
+      "sha256": "2387b6ffe394ea706085ca150750e9e01aa8348137e7c3f66448467cc280b85b"
+    },
+    {
+      "original": "docs/publication/interior-corrected-refresh-2026-11-30/DELIVERY.json",
+      "snapshot": "docs/publication/interior-corrected-refresh-2026-11-30/approved/DELIVERY.json",
+      "sha256": "79bcb2dffcf3a7c1b3fdde3e6a73a83a017293b96ffc644269e62a564298f59e"
+    }
+  ],
+  "remainingWork": [
+    "Author-directed minor changes, using focused page previews unless another complete refresh is requested.",
+    "Previously deferred physical-proof brightness review and image-resolution uplift."
+  ],
+  "preservation": "Earlier complete versions, original artwork, source data and printer files unchanged. Approved PDF copies are local; no off-device backup is claimed.",
+  "actionsNotPerformed": [
+    "No regeneration",
+    "No Bookvault upload or order",
+    "No canonical horticultural data changes",
+    "No replacement of the older official/ordered export files"
+  ]
+}

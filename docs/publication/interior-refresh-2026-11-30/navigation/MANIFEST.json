@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-30",
+  "status": "candidate navigation for restored A\u2013Z guide order",
+  "components": [
+    {
+      "source": "docs/publication/artwork-proposals/2026-11-25-contents-balanced-corners-06/Layered-Pages-2-3.pdf",
+      "source_sha256": "0ccedbae613698b81cac8d77dd0aa0822a9128c37106da90ee2c073cb4bc3da4",
+      "output": "output/pdf/interior-refresh-2026-11-30/navigation/Contents-Pages-2-3.pdf",
+      "sha256": "034b46340d12532941ce95822564ad35f65f3147aab3ef9aa29c2773ea5a9269",
+      "layers": [
+        "Paper",
+        "Photographs",
+        "Contents and folios",
+        "Contents headings"
+      ],
+      "photos_identical": true,
+      "body_font_pt": 10.5,
+      "subsection_labels": []
+    },
+    {
+      "source": "docs/publication/artwork-proposals/2026-11-24-section-opener-layered-masters-01/guides-007/Layered-Master.pdf",
+      "source_sha256": "9ecd2cda5544cfd6040df27e5d850aa1c4e6f5a3667604cf8d9a2df5cd0de7c6",
+      "output": "output/pdf/interior-refresh-2026-11-30/navigation/Guides-Divider-7.pdf",
+      "sha256": "4bf7bfd7e256bc8d964ed5632acc020b998383faee885f1594e7dd77cd30db14",
+      "layers": [
+        "Background",
+        "Oval",
+        "Title",
+        "Contents",
+        "Folio"
+      ],
+      "mediaMM": [
+        191,
+        246
+      ],
+      "trimbox_pdf_points": [
+        8.50393701,
+        8.50393701,
+        532.913386,
+        688.818898
+      ],
+      "photos_identical": true,
+      "bodyFontPt": 9.75,
+      "subsectionLabels": [],
+      "layoutChanges": [
+        "One A\u2013Z list across two22-entry columns at4.65mm pitch; no subsection headings.",
+        "All original title/oval/background/folio layers retained."
+      ]
+    }
+  ],
+  "checks": {
+    "nativeText": true,
+    "sourcePhotosUnchanged": true,
+    "existingLayersPreserved": true
+  },
+  "baselineChanged": false
+}

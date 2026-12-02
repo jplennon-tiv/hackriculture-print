@@ -133,50 +133,115 @@ These are RGB design values, not a confirmed CMYK/press specification.
 
 The current cover choice is the **cream development of Version 1-1**, selected on 17 November. Its [layered working master](publication/cover-versions/version-1-1/layered-master/README.md) owns the cream scrubbed-wood treatment, photographic-style vegetables, yellow Organic ribbon and separate stickers. Preserve its source pixels and edit components independently. These are working cover values, not new interior tokens or a measured press specification. The [saved yellow photographic candidate](publication/cover-image-direction/COLOUR-SELECTION.json) and original sage/ivory Version 1-1 remain historical references. Follow the [handover](handover/START-HERE.md#resume-here) for current scope.
 
-### Family Tint
+### Growing-group colours and alphabetical guide order — updated 30 November
 
-Retain the family colour system in guides and frozen reference contents. John approved the
-[revised contents on 22 November](publication/overnight-2026-11-19/openings/contents-no-category-colours/swapped-headers/APPROVAL.json):
-house dark-green text, no category colours/key, seven 32 mm photographic thumbnails,
-84 entries, shortened Introduction and one Vegetable Guides section heading.
-The approved standalone spread awaits later authorised integration; installed
-contents remain the earlier approved composition.
-John’s 30 October instruction places complete vegetable spreads in title
-alphabetical order while retaining their family colours. Family blocks no longer
-determine reading order. His current simple contents deliberately omits family
-headings. John approved larger category names on both guide pages on 30 October:
-10 pt Nunito Sans 900, uppercase, in the existing family deep colour, with the
-practical title moved slightly down at its existing size. The
-[scoped approval and exact examples](publication/category-navigation-preview/APPROVAL.json)
-own this treatment; it is integrated across all 88 vegetable pages. The how-to colour key was
-rejected, including its smaller title/hero adaptation. The how-to uses its separate approved three-panel revision at 9. John also selected [contents option A](publication/contents-colour-study/APPROVAL.json):
-vegetable titles and folios use the existing category `deep` colour; titles retain
-10.5 pt size with weight 600. It is integrated at 4–5. The separate
-[complete contents approval](publication/contents-colour-study/key-preview/APPROVAL.json)
-also covers Troubles titles/folios in their group colours and the key, with
-root-family `wash` as its pale fill. The [3 November approval](publication/contents-key-reflow/APPROVAL.json)
-places H6 harvest below the left column and the key across the full page width. H5 seedlings is omitted.
-This approved composition is now integrated. Exact `ink`, `dark`,
-`deep`, `accent`, `soft`, `wash` and `paper` values live in the existing
-[familyThemes.json](../src/print/familyThemes.json), derived from the approved
-[Family Tint study](vegetable-style-pilot/group-colours/TINTED.html). Reuse those
-tokens instead of maintaining another palette file. Main heading/paper pairs:
+John retains the seven practical growing groups, including Perennials & Mushrooms,
+but on 30 November rejected the separation of the guide section into annual and
+perennial/mushroom subsections. Keep the categories and a brief explanation of
+their relationship to traditional rotation; do not reorganise the book around
+the rotation scheme. [Current staged changes](publication/interior-revisions-2026-11-30/README.md)
+supersede the corresponding parts of the preserved 29 November candidate.
+The official 174-page edition and frozen approvals remain preserved. John authorised the full refresh on 30 November after approving the simplified Appendix. The 170-page review is recorded in [the refresh](publication/interior-refresh-2026-11-30/README.md); historical focused proofs remain preserved.
 
-| Family | Deep heading | Paper |
-| --- | --- | --- |
-| Root Crops | `#a44007` | `#fff8e9` |
-| Brassicas | `#386337` | `#fff8e9` |
-| Peas & Beans | `#586d2d` | `#fff8e9` |
-| Salads & Leaves | `#2e694e` | `#f4f7ed` |
-| Onion Family | `#754359` | `#faf3f6` |
-| Fruiting Crops | `#a34332` | `#fff8e9` |
-| Stalks & Shoots | `#316c65` | `#f1f6f2` |
-| Other | `#795834` | `#fff8e9` |
+Use the exact shared group labels and identities from `hackriculture-data/vegetable_groups.json`
+and `growing_rotation.json`. Some groups are botanical families and others combine
+families deliberately; call them **growing groups** in reader-facing explanations.
+The four numbered **rotation groups** are a practical planning example. Do not
+identify every colour as a separate bed or imply that a change of colour necessarily
+means a change of botanical family. Keep the factual mixed-guide exceptions;
+the length and presentation of the explanation are being reconsidered separately.
 
-Troubles uses the explicit group mapping in [familyTheme.ts](../src/print/familyTheme.ts),
-including mixed-crop groups. Calendar usual/less-usual sow/harvest colours and
-the sun/water/nutrition scales retain their meanings; do not recolour them merely
-to match a family heading. Approved how-to diagrams explain those same signals.
+All 44 guide pairs belong in one continuous A–Z sequence, including globe
+artichoke, Jerusalem artichoke, asparagus, mushroom and rhubarb in their normal
+alphabetical positions. Main contents and the Vegetable Guides divider have one
+guide list, without Annual crops, Annual crops continued or Perennials & mushrooms
+subsection headings. Retain Perennials & Mushrooms as a category on the applicable
+guides and in the category key. No separate annual/perennial navigation branch,
+subsection index range or divider leaf is needed. Preserve complete facing pairs,
+the adopted photographic composition and house-green contents text.
+
+Retain uppercase category headers at 10 pt Nunito Sans 900 on both guide pages
+and all Troubles pages. A bounded width adjustment for the longest category label
+may be used to clear inherited header art and season symbols; preserve the type
+size and document the measured fit. Existing crop titles, artwork, body type,
+Troubles Page x of y stickers and approved advice remain intact.
+
+The current palette file is [familyThemes.json](../src/print/familyThemes.json).
+Its legacy filename does not imply that all seven categories are botanical families.
+On 30 November John rejected the loss of coloured page backgrounds. The live file now contains the accepted 30 November coloured-paper treatment. The [colour review and selected choices](publication/interior-revisions-2026-11-30/colour-review/README.md)
+own the staged palette: option **8 for Roots & Onions**, **9 for Perennials &
+Mushrooms**, and **5 for Potato & Tomato Family** instead of option 3. John then
+accepted the colours after reviewing the representative Troubles proof. All seven accepted choices are installed in the live print palettes and integrated in the 30 November refresh. Coordinate page papers,
+headings, panels and decorative calendar backgrounds at integration while
+preserving the calendar's timing signals. Do not replace category identities
+with the original identity of an option copied from another group.
+
+| Growing group | Rotation group | Staged colour / paper | Choice status |
+| --- | --- | --- | --- |
+| Peas & Beans | 1 | Olive / pale olive | Option 1, accepted |
+| Brassicas | 2 | Green / pale leaf green | Option 2, accepted |
+| Potato & Tomato Family | 3 | Harvest orange / pale apricot | Option 5, accepted |
+| Cucumbers, Squash & Sweetcorn | 3 | Ochre / pale straw | Option 4, accepted |
+| Roots & Onions | 4 | Onion plum / rose-white | Option 8, accepted |
+| Salads & Leafy Crops | 4 | Teal / cool green-grey | Option 6, accepted |
+| Perennials & Mushrooms | Outside the annual cycle | Warm earth / oatmeal | Option 9, accepted |
+
+Use names alongside colour swatches; colour alone must not carry instructions.
+The [30 November Rotation & planning proof](publication/interior-revisions-2026-11-30/rotation-planning/README.md)
+restores earlier material, with an updated seven-category examples table and a
+simple mapping from six rotating categories to four traditional blocks. It
+supersedes the 29 November rotation copy and is integrated at 142–143, including the authorised “one practical way” wording.
+The [30 November one-page Appendix proof](publication/interior-revisions-2026-11-30/appendix-summary/README.md)
+supersedes the expanded Appendix and was approved by John. Retain the calendar and
+its exact timing states; show seven concise group summaries of soil, nutrition and
+common growing needs in the accepted colours. Include one reference to Rotation &
+planning 142–143, with no repeated mapping or rotation-number badges. The individual
+guides own detailed care; do not imply identical feeding requirements within mixed
+groups. Expanded-candidate Appendix pages166–167 are omitted. The approved page is integrated at 165; the index is 166–169 and final blank 170.
+
+### Rendering corrections — accepted 30 November 2026
+
+John accepted the complete rendering correction sweep and requested its full-book
+integration. The [corrected complete interior](publication/interior-corrected-refresh-2026-11-30/README.md)
+uses original native background graphics and artwork, with category fills applied
+before compositing. Do not reuse the flattened recolour masks that introduced
+old-colour outlines, pale illustration fringes and season-icon squares. Quiet
+table and Troubles separators use a 22% category-deep / 78% paper mix. Original
+calendar timing colours and Core Needs meaning remain fixed.
+
+Preserve original image assets and encoded colour samples. The accepted season
+symbols and carrot-fly inset have narrowly scoped PDF opacity corrections; no
+blanket pale-colour removal or generated redraw is authorised. Keep before/after
+pairs and source recovery paths. The sweep's approved proofs and full-book source
+map record the exact implementation and review evidence.
+
+### Printed source notes — 30 November 2026
+
+John requested removal of the source notes at the bottom of every interior page.
+Retain citations, exact source wording and research evidence in project metadata;
+do not print these lines. This does not remove photo captions, copyright text,
+page numbers or useful reader-facing cross-references. The complete refresh owns
+the removal ledger in `publication/interior-refresh-2026-11-30/source-notes/REMOVAL.json`.
+Active Appendix and Rotation builders now omit their source lines; earlier builder
+sources and focused proof PDFs remain preserved as historical evidence.
+
+Troubles categories follow the live explicit subject mapping in
+[familyTheme.ts](../src/print/familyTheme.ts). Recolour only identified category
+panels, headings and decorative fields. Preserve diagnostic and botanical artwork,
+photographs, calendar signals and sun/water/nutrition scales. Calendar usual/less-usual
+sowing and harvest colours have their own meanings and must not be repurposed.
+
+Celery Troubles covers both celery and celeriac, so its header names both
+**Salads & Leafy Crops** and **Roots & Onions**, each in its own deep heading
+colour. Retain its primary teal panels; this is not an eighth growing group.
+All other current Troubles subjects fall within one growing group. The Oriental
+Leaves guide also states its rotation exception in native text: brassica leaves
+use group 2, while shungiku uses group 4.
+
+Earlier eight-group Family Tint studies, mixed family-block contents and rejected
+how-to colour keys are historical source references, not current instructions.
+New colour values are screen-design proposals; the deferred physical-proof colour
+assessment and image-resolution uplift still precede the next print upload.
 
 ## Typography
 

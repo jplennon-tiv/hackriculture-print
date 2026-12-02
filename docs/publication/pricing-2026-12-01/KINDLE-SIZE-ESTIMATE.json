@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-01",
+  "scope": "Size research using disposable partial PDF derivatives; no Kindle manuscript created, full-book regeneration or upload",
+  "conclusion": "Optimised PDF proxy, retaining the existing page design: approximately 90–110 MB, based on 87.28/111.70 MB section-weighted estimates. About 100 MB is a provisional planning allowance for this layout-preserving route, not a measured Kindle file or KDP delivery charge.",
+  "source_bytes": 229260423,
+  "source_sha256": "1ec5181205d7054deb2fabc67e16008b68ea12f3fcd7182e1a959f6df26cf6b4",
+  "source_page_count": 170,
+  "source_note": "Latest complete 30 November baseline. Later approved wording changes, including Perennial Crops and Tumbling Tom, remain staged separately and are not in these test samples. These samples must not become the production ebook.",
+  "sample_count": 31,
+  "method": "31 pages sampled across front matter, crop guides, Troubles, Techniques, dividers/appendix/index and blanks. Native text retained. Images rewritten at 150 dpi / JPEG quality 80 or 200 dpi / quality 85 where eligible; some masked or already-small images retain their dimensions. PDF objects deduplicated and compressed, including object streams. Scale each section sample size by section page count, then sum.",
+  "measurements": [
+    {
+      "dpi": 150,
+      "jpeg_quality": 80,
+      "sections": [
+        {
+          "name": "front",
+          "pages": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "total_pages_in_section": 5,
+          "sample_bytes": 2029003,
+          "weighted_bytes": 2029003.0,
+          "path": "/tmp/hackriculture-kindle-size-20261201/front-150dpi-q80.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/front-150dpi-q80-compact.pdf",
+          "compact_bytes": 2013033,
+          "compact_weighted_bytes": 2013033.0
+        },
+        {
+          "name": "crops",
+          "pages": [
+            8,
+            9,
+            40,
+            41,
+            72,
+            73,
+            92,
+            93
+          ],
+          "total_pages_in_section": 88,
+          "sample_bytes": 6458670,
+          "weighted_bytes": 71045370.0,
+          "path": "/tmp/hackriculture-kindle-size-20261201/crops-150dpi-q80.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/crops-150dpi-q80-compact.pdf",
+          "compact_bytes": 5936425,
+          "compact_weighted_bytes": 65300675.0
+        },
+        {
+          "name": "troubles",
+          "pages": [
+            99,
+            109,
+            119,
+            129,
+            138
+          ],
+          "total_pages_in_section": 41,
+          "sample_bytes": 6536163,
+          "weighted_bytes": 53596536.6,
+          "path": "/tmp/hackriculture-kindle-size-20261201/troubles-150dpi-q80.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/troubles-150dpi-q80-compact.pdf",
+          "compact_bytes": 1720618,
+          "compact_weighted_bytes": 14109067.6
+        },
+        {
+          "name": "techniques",
+          "pages": [
+            140,
+            143,
+            150,
+            161,
+            164
+          ],
+          "total_pages_in_section": 25,
+          "sample_bytes": 980078,
+          "weighted_bytes": 4900390.0,
+          "path": "/tmp/hackriculture-kindle-size-20261201/techniques-150dpi-q80.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/techniques-150dpi-q80-compact.pdf",
+          "compact_bytes": 916542,
+          "compact_weighted_bytes": 4582710.0
+        },
+        {
+          "name": "other",
+          "pages": [
+            97,
+            139,
+            165,
+            166,
+            167,
+            168,
+            169
+          ],
+          "total_pages_in_section": 7,
+          "sample_bytes": 1288297,
+          "weighted_bytes": 1288297.0,
+          "path": "/tmp/hackriculture-kindle-size-20261201/other-150dpi-q80.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/other-150dpi-q80-compact.pdf",
+          "compact_bytes": 1143042,
+          "compact_weighted_bytes": 1143042.0
+        },
+        {
+          "name": "blank",
+          "pages": [
+            4
+          ],
+          "total_pages_in_section": 4,
+          "sample_bytes": 32345,
+          "weighted_bytes": 129380.0,
+          "path": "/tmp/hackriculture-kindle-size-20261201/blank-150dpi-q80.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/blank-150dpi-q80-compact.pdf",
+          "compact_bytes": 32309,
+          "compact_weighted_bytes": 129236.0
+        }
+      ],
+      "weighted_whole_book_PDF_bytes": 132988976.6,
+      "compact_weighted_whole_book_PDF_bytes": 87277763.6
+    },
+    {
+      "dpi": 200,
+      "jpeg_quality": 85,
+      "sections": [
+        {
+          "name": "front",
+          "pages": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "total_pages_in_section": 5,
+          "sample_bytes": 2403750,
+          "weighted_bytes": 2403750.0,
+          "path": "/tmp/hackriculture-kindle-size-20261201/front-200dpi-q85.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/front-200dpi-q85-compact.pdf",
+          "compact_bytes": 2387834,
+          "compact_weighted_bytes": 2387834.0
+        },
+        {
+          "name": "crops",
+          "pages": [
+            8,
+            9,
+            40,
+            41,
+            72,
+            73,
+            92,
+            93
+          ],
+          "total_pages_in_section": 88,
+          "sample_bytes": 8504164,
+          "weighted_bytes": 93545804.0,
+          "path": "/tmp/hackriculture-kindle-size-20261201/crops-200dpi-q85.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/crops-200dpi-q85-compact.pdf",
+          "compact_bytes": 7981962,
+          "compact_weighted_bytes": 87801582.0
+        },
+        {
+          "name": "troubles",
+          "pages": [
+            99,
+            109,
+            119,
+            129,
+            138
+          ],
+          "total_pages_in_section": 41,
+          "sample_bytes": 6649477,
+          "weighted_bytes": 54525711.4,
+          "path": "/tmp/hackriculture-kindle-size-20261201/troubles-200dpi-q85.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/troubles-200dpi-q85-compact.pdf",
+          "compact_bytes": 1833935,
+          "compact_weighted_bytes": 15038267.0
+        },
+        {
+          "name": "techniques",
+          "pages": [
+            140,
+            143,
+            150,
+            161,
+            164
+          ],
+          "total_pages_in_section": 25,
+          "sample_bytes": 1103191,
+          "weighted_bytes": 5515955.0,
+          "path": "/tmp/hackriculture-kindle-size-20261201/techniques-200dpi-q85.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/techniques-200dpi-q85-compact.pdf",
+          "compact_bytes": 1039654,
+          "compact_weighted_bytes": 5198270.0
+        },
+        {
+          "name": "other",
+          "pages": [
+            97,
+            139,
+            165,
+            166,
+            167,
+            168,
+            169
+          ],
+          "total_pages_in_section": 7,
+          "sample_bytes": 1288297,
+          "weighted_bytes": 1288297.0,
+          "path": "/tmp/hackriculture-kindle-size-20261201/other-200dpi-q85.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/other-200dpi-q85-compact.pdf",
+          "compact_bytes": 1143042,
+          "compact_weighted_bytes": 1143042.0
+        },
+        {
+          "name": "blank",
+          "pages": [
+            4
+          ],
+          "total_pages_in_section": 4,
+          "sample_bytes": 32345,
+          "weighted_bytes": 129380.0,
+          "path": "/tmp/hackriculture-kindle-size-20261201/blank-200dpi-q85.pdf",
+          "native_text_unchanged": true,
+          "compact_path": "/tmp/hackriculture-kindle-size-20261201/blank-200dpi-q85-compact.pdf",
+          "compact_bytes": 32309,
+          "compact_weighted_bytes": 129236.0
+        }
+      ],
+      "weighted_whole_book_PDF_bytes": 157408897.4,
+      "compact_weighted_whole_book_PDF_bytes": 111698231.0
+    }
+  ],
+  "limitations": [
+    "PDF proxy only: Kindle format and conversion may change size substantially. Reflowable and layout-preserving editions have different constraints.",
+    "Non-random representative sample; variation between pages and shared-resource reuse make extrapolation approximate, not a confidence interval.",
+    "Existing print-only resources, optional layers, masks and repeated assets may permit further savings during ebook-specific preparation.",
+    "Source browsing PDF already downsamples some images. A final edition should be built from appropriate high-quality sources.",
+    "Front cover, Kindle packaging and final conversion are not included.",
+    "Visual spot-checks are not a device readability or accessibility sign-off."
+  ],
+  "checks": {
+    "native_text_preserved_all_samples": true,
+    "rendered_spot_checks": [
+      {
+        "page": 8,
+        "dpi": 150
+      },
+      {
+        "page": 143,
+        "dpi": 150
+      },
+      {
+        "page": 165,
+        "dpi": 150
+      },
+      {
+        "page": 92,
+        "dpi": 200
+      }
+    ],
+    "visual_observation": "Sample page structure and text remained intact and readable in the rendered previews. Final tablet/phone/e-reader compatibility, zoom and navigation are untested.",
+    "source_hash_unchanged": true
+  },
+  "royalty_implication": {
+    "UK_price_assumption_GBP": 6.99,
+    "price_approval": "not approved",
+    "35_percent_return_GBP": 2.45,
+    "crossover_chargeable_MB": 34.95,
+    "comment": "If the final KDP chargeable size exceeds approximately 35 MB, 35% pays more than 70% at £6.99 for an eligible UK sale. Do not apply a 90–110 MB PDF proxy as if it were a confirmed delivery charge.",
+    "official_source": "https://kdp.amazon.com/en_US/help/topic/G200634500",
+    "final_grid_guidance": "https://kdp.amazon.com/en_US/help/topic/G201499400"
+  },
+  "temporary_evidence": "/tmp/hackriculture-kindle-size-20261201"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "status": "approved-addition-pending-assembly",
+  "id": "technique:organic-pest-control",
+  "title": "Organic pest control",
+  "section": "Growing Techniques",
+  "subsection": "Plant care",
+  "running_title": "GROWING TECHNIQUES - PLANT CARE",
+  "insert_after": "technique:watering",
+  "insert_before": "technique:greenhouse-choose",
+  "physical_pages": 1,
+  "replaces_existing_page": false,
+  "approval": "docs/publication/topic-pages/organic-pest-control/APPROVAL.json",
+  "proofs": [
+    {
+      "units": "imperial",
+      "path": "output/pdf/topic-pages/organic-pest-control/approved/Vegetable-Guru-Organic-Pest-Control-Trial.pdf",
+      "sha256": "a6cb84fbb3d7fc77cf29f911c1b71ce00ff8727f6af98ad8c5a0cabb1489ca1c",
+      "pages": 1
+    },
+    {
+      "units": "metric",
+      "path": "output/pdf/topic-pages/organic-pest-control/approved/Vegetable-Guru-Organic-Pest-Control-Trial-Metric.pdf",
+      "sha256": "df694163eb4025ca32d54771256a01948864bd85c2ef53bc25707b209815088b",
+      "pages": 1
+    }
+  ],
+  "copy": "docs/publication/topic-pages/organic-pest-control/approved/source/copy.json",
+  "final_folio": null,
+  "assembly_dependencies": [
+    "docs/publication/troubles-combined-review-2026-11-28/APPROVAL.json"
+  ],
+  "assembly_actions": [
+    "Assign final folio and mirrored margins alongside approved six-page Troubles reduction",
+    "Replace TRIAL footer with final folio using native text",
+    "Insert Organic pest control in main contents and Plant Care list on Growing Techniques divider",
+    "Shift subsequent Greenhouses/index folios and update their references and links",
+    "Index organic pest control and applicable aphid, slug/snail, rabbit/deer and fencing references",
+    "Check actual page and facing spread; retain approved copy, photograph and fonts"
+  ],
+  "current_full_book_changed": false
+}

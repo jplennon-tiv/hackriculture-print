@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-29",
+  "node_runtime": "Node 24",
+  "data_integrity": {
+    "passed": true,
+    "vegetables": 44,
+    "troubles": 14,
+    "growing_groups": 7
+  },
+  "rotation_map": {
+    "passed": true,
+    "stages": 4,
+    "annual_guides": 39,
+    "outside_cycle": 5,
+    "annual_family_checks": 9,
+    "mixed_guide_exceptions": 2,
+    "book_metadata_agreement": true
+  },
+  "category_semantic_preservation": {
+    "passed": true,
+    "changed": 35,
+    "unchanged_crop_records": 9,
+    "only_content_field": "category",
+    "only_audit_field": "/category",
+    "scope": "Initial category migration; later layout dependency linkage is recorded separately below."
+  },
+  "exact_navigation_backup_bytes_verified": true,
+  "group_rotation_tests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "book_copy_check": {
+    "passed": true,
+    "editions": [
+      "imperial",
+      "metric"
+    ],
+    "existing_contents_references": 85
+  },
+  "book_copy_guard_tests": {
+    "passed": 9,
+    "failed": 0
+  },
+  "consumer_boundaries": [
+    "Print category/theme and contents consumers are being updated by the parallel print work.",
+    "Website presentation categories are independently owned and have not been rewritten or published.",
+    "Canonical record identities and video inputs are preserved."
+  ],
+  "documentation_boundary": "Owning README, SHARED-DATA, book-layout README and project notes are updated. Existing linked/personal skill files are untouched; the existing unsupported-resource write procedure is unchanged. No skill installation, Git commit or push performed.",
+  "layout_metadata_followup": {
+    "passed": true,
+    "rebased_current_layouts": 26,
+    "only_content_field": "ai_print_layout.dependencies.category",
+    "resolved_body_choices_identical": true,
+    "pre_existing_stale_layouts_unchanged": 9,
+    "approval_states_dates_locks_outputs_unchanged": true,
+    "receipt": "LAYOUT-REBASE-RECEIPT.json",
+    "focused_carrot_test": {
+      "passed": 1,
+      "skipped": 4
+    },
+    "existing_test_expectation": "Mushroom introduction was already stale before regrouping; old warnings=[] assertion is not a new revision failure."
+  },
+  "troubles_scopes": {
+    "passed": true,
+    "canonical_subjects": 14,
+    "printed_subjects": 14,
+    "printed_pages": 41,
+    "printed_entries": 218,
+    "mixed_subjects": [
+      "celery_troubles"
+    ],
+    "receipt": "TROUBLES-GROUP-SCOPE-AUDIT.json"
+  }
+}

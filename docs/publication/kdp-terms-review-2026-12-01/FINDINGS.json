@@ -1,0 +1,112 @@
+{
+  "checked_on": "2026-12-01",
+  "agreement_last_updated": "2026-10-21",
+  "scope": "Current KDP rights, ISBN and distribution review for The Vegetable Guru paperback; read-only account inspection, not a comprehensive asset-rights audit or formal legal opinion.",
+  "account_observations": {
+    "browser": "Chrome, existing user session",
+    "bookshelf_access": "Succeeded without an acceptance screen",
+    "existing_titles": "Three DIY Home Insulation eBooks display KDP Select: eBook enrolled. This is title-specific, not an account-wide requirement for new paperbacks.",
+    "changes": "None; no terms accepted, new title created, setting changed, upload or publication."
+  },
+  "conclusion": "Ordinary KDP paperback publication with John’s own ISBN does not require exclusive print distribution or transfer his copyright. Bookvault can be used alongside KDP or as a later replacement. Keep Expanded Distribution off for the proposed multi-provider arrangement; assess any future ebook/Select enrolment separately.",
+  "recommendation_status": "Advice only; no publishing configuration has been selected or applied by this review.",
+  "agreement_points": {
+    "5.5": "Broad non-exclusive printing/distribution licence, including anticipatory stock and delegated fulfilment; called irrevocable.",
+    "6": "Publisher retains book copyright; Amazon controls customer data and its own supplied materials.",
+    "5.1.4_and_3": "Withdrawal/termination provides five business days for future POD withdrawal; pending orders and existing stock may still be supplied. Digital customers retain access. Survival clauses mean withdrawal is not erasure of all rights.",
+    "5.7_and_5.8": "Publisher warrants required rights and bears clearance/indemnity responsibilities.",
+    "5.3.4_and_5.4.8": "Amazon controls retail pricing, handles refunds/customer service, and may reclaim royalties on refunded sales."
+  },
+  "isbn": {
+    "reserved_paperback": "9781065652700",
+    "imprint": "Hackriculture",
+    "portable": true,
+    "condition": "Same book/edition and format; title, author, format and imprint must match ISBN registration. New formats or materially changed editions require separate ISBNs.",
+    "free_kdp_isbn": "KDP’s own policy limits its free ISBN to KDP; this restricts that identifier, not ownership of the underlying book.",
+    "project_pending": "Complete accurate Nielsen title metadata before publication; ownership of the ISBN block alone is not a completed title record.",
+    "source_keys": [
+      "isbn",
+      "imprint"
+    ]
+  },
+  "expanded_distribution": {
+    "recommended_for_this_plan": false,
+    "restriction": "KDP states the ISBN must not have been submitted for distribution through another service. This is an optional wholesale channel, not ordinary Amazon retail.",
+    "custom_trim": "185 × 240mm is not in the published eligible trim-size table; do not assume eligibility.",
+    "status": "No existing title’s enrolment was inspected or changed.",
+    "source_key": "expanded"
+  },
+  "select": {
+    "scope": "Optional digital-title exclusivity; does not restrict physical-book distribution.",
+    "period_days": 90,
+    "renewal": "Automatic unless opted out before renewal; unpublishing does not end the remaining current exclusivity period.",
+    "website_implication": "Avoid enrolment for a future ebook if distributing that digital book or substantially similar digital content through hackriculture.com, PDF sales or other retailers. Mere paperback publication creates no such restriction.",
+    "account": "Existing insulation eBook enrolments do not automatically enrol The Vegetable Guru.",
+    "source_key": "select"
+  },
+  "parallel_bookvault_use": {
+    "supported": true,
+    "recommended_route": "KDP for Amazon retail; Bookvault optionally for direct orders/own website/other chosen channels, with aligned ISBN metadata.",
+    "amazon_listing": "Bookvault can attach its offer to the existing same-edition Amazon listing; multiple feeds can create metadata conflicts. Avoid duplicate product pages.",
+    "price_or_seller_priority": "Amazon controls catalogue/seller prominence; no guarantee of which offer is prominent.",
+    "free_isbn_source_conflict": "Bookvault describes some uses of KDP-free ISBNs more permissively than KDP itself; follow KDP’s stricter rule. John’s owned ISBN avoids that issue.",
+    "source_keys": [
+      "bookvault_parallel",
+      "bookvault_amazon"
+    ]
+  },
+  "withdrawal": {
+    "practical": "Unpublish this paperback if leaving KDP; do not close the account or affect unrelated books.",
+    "help_timing": "Help page says within 72 hours; contract provides five business days. Plan using the contractual allowance.",
+    "residual": "Existing stock, outstanding orders, used-copy offers and the catalogue page may remain.",
+    "isbn": "Changing the printer/distribution provider for the same edition does not by itself require replacing an owned ISBN.",
+    "source_keys": [
+      "agreement",
+      "unpublish",
+      "isbn"
+    ]
+  },
+  "project_content_requirements": {
+    "rights": "Check commercial licences/permissions for third-party text, photos, illustrations and other assets; this review has not cleared every asset.",
+    "ai_generated": "KDP requires disclosure of generated text, images and translations, including cover/interior art and substantially edited generated outputs.",
+    "ai_assisted": "Editing/refining human-created work is treated differently and does not itself require disclosure. Classify actual workflows rather than reuse Bookvault’s solely-AI checkbox definition.",
+    "project_action": "Generated artwork must be declared at publication; review text provenance for the appropriate answer. This is a disclosure/rights requirement, not a blanket prohibition or exclusivity obligation.",
+    "source_key": "content"
+  },
+  "commercial_notes": {
+    "uk_paperback_royalty": "60% of tax-exclusive list price at £7.99 or more; 50% at £7.98 or less; printing deducted. Working £17.50 sits in 60% tier.",
+    "payment": "Standard sales normally paid approximately 60 days after month end; Expanded Distribution around 90.",
+    "discounts": "Amazon may price-match other physical-edition offers; print pricing policy retains the list-price royalty formula. No general outside-channel print price-parity obligation identified in the reviewed pricing rules.",
+    "refunds": "Amazon serves the customer; refunded sales can reverse royalties.",
+    "source_keys": [
+      "pricing",
+      "royalty",
+      "agreement"
+    ]
+  },
+  "next_actions_if_kdp_chosen": [
+    "Finish Nielsen metadata with Hackriculture imprint.",
+    "Use owned paperback ISBN and ordinary Amazon distribution; leave Expanded Distribution off for the proposed parallel plan.",
+    "Prepare printer-specific PDFs/cover geometry and proof before publication.",
+    "Confirm rights/AI declarations from source records.",
+    "Treat ebook publication and KDP Select as separate future decisions."
+  ],
+  "sources": {
+    "agreement": "https://kdp.amazon.com/en_US/terms-and-conditions",
+    "isbn": "https://kdp.amazon.com/en_US/help/topic/GTJ8LBXL6Z4WV5QX",
+    "imprint": "https://kdp.amazon.com/en_US/help/topic/G201834170",
+    "expanded": "https://kdp.amazon.com/en_US/help/topic/GQTT4W3T5AYK7L45",
+    "select": "https://kdp.amazon.com/en_US/select",
+    "unpublish": "https://kdp.amazon.com/en_US/help/topic/G4QJH4ENN4FZRFMP",
+    "content": "https://kdp.amazon.com/en_US/help/topic/G200672390",
+    "pricing": "https://kdp.amazon.com/en_US/help/topic/G8BKPU9AGVZSF9QF",
+    "royalty": "https://kdp.amazon.com/en_US/help/topic/G201834330",
+    "bookvault_parallel": "https://help.bookvault.app/can-i-use-bookvault-alongside-kdp-or-ingramspark",
+    "bookvault_amazon": "https://help.bookvault.app/do-i-need-to-create-a-kdp-account-to-sell-on-amazon-with-bookvault"
+  },
+  "not_done": [
+    "No comparison with a complete 2023/2024 contract archive; this establishes current terms, not an exhaustive historical redline.",
+    "No account changes, terms acceptance, ISBN submission, file upload, publication or supplier contact.",
+    "No publication choice made on John’s behalf."
+  ]
+}

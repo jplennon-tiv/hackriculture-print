@@ -1,0 +1,55 @@
+{
+  "componentSHA256": "cdbea9fa1d939c7c8d9ae9482558481475248be8d9efcb6b3240f9d1b5bc6b4f",
+  "authorApproval": "Pending review",
+  "rootVisualPassFolios": [
+    64,
+    65,
+    68,
+    112,
+    113,
+    121
+  ],
+  "assemblyContactSheetSampleFolios": [
+    8,
+    14,
+    24,
+    25,
+    40,
+    48,
+    54,
+    55,
+    58,
+    64,
+    65,
+    68,
+    84,
+    98,
+    112,
+    113,
+    121,
+    124,
+    126,
+    128,
+    137
+  ],
+  "nativePaperRegression": "Detected on initial112/121 and124 strip; corrected globally; root rechecked112/121 and confirmed uniform cream with intended cards.",
+  "structuralPreservation": "All129 pages passed. See PRESERVATION-CHECKS.json.",
+  "sourceTests": {
+    "command": "Node24 npm run test:focused -- src/print/familyTheme.test.ts src/print/troubleContent.test.ts src/print/redesign.test.ts",
+    "passed": 10,
+    "failed": 1,
+    "existingFailure": "Mushroom saved layout has pre-existing stale introduction dependency; warnings=[] assertion fails. No approval bypass applied."
+  },
+  "priorComponentSHA256": "2c12f89de1dd579facf25d6c9f035669cc10237295ef03fb9459110d73c853ee",
+  "terminalTitleDotCorrection": {
+    "affectedPages": 44,
+    "boundedTarget": "Isolated native terminal dot text block only",
+    "visualSampleBaselineFolios": [
+      54,
+      58,
+      64,
+      68
+    ],
+    "checks": "TITLE-DOT-CHECKS.json, TITLE-DOT-POSTCHECK.json; full129-page structural preservation rerun"
+  }
+}

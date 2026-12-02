@@ -1,0 +1,723 @@
+{
+  "date": "2026-11-30",
+  "canonical_access": "hackriculture-data/lib/records.mjs readRecord; read-only",
+  "canonical_data_mutated": false,
+  "scope": "Crop needs only; no revised rotation mapping or fertiliser quantities.",
+  "rows": [
+    {
+      "id": "peas-beans",
+      "summary": "Nitrogen-fixing legumes still need fertile, moisture-holding soil. Runner beans especially appreciate plenty of compost and water.",
+      "basis": "Editorial synthesis of individual crop records; not a universal feeding prescription for every crop in the group.",
+      "records": [
+        {
+          "key": "pea",
+          "name": "Pea",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "75ec81de0bf6dfd71b192aea640a60393481623ae95859adb4870638a99050ba",
+          "soil_evidence": [
+            "Use cool, moist, humus-rich loam; poor soil gives low yields.",
+            "Prepare deeply in autumn, add compost if needed and avoid excess nitrogen.",
+            "Lime acid soil to about pH 6.5 and add minerals only where deficient.",
+            "Keep soil moist, especially while pods fill; humus and watering raise yields.",
+            "Do not sow into cold, wet soil; autumn sow only hardy types in mild districts."
+          ]
+        },
+        {
+          "key": "bean_broad",
+          "name": "Bean, Broad",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "6f5b9bf63d027605d5f94fc7ddf22eadd92583b47b0f400035e328b6699fcb5f",
+          "soil_evidence": [
+            "Use rich, moisture-retentive, free-draining soil around pH 6.5; avoid waterlogging.",
+            "Choose sunny ground where beans did not grow last year; old potato ground is ideal.",
+            "Dig in autumn, add organic matter and potash, then fertilise before spring sowing."
+          ]
+        },
+        {
+          "key": "bean_french",
+          "name": "Bean, French",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "1dd87cf37e57c41f4c3565a88a266bda7a1cb8184abd63bbb2b79fa9e4a1f853",
+          "soil_evidence": [
+            "Choose warm, sheltered, sunny, well-drained soil; avoid cold clay and acid ground.",
+            "Use ground free of beans last year; dig in organic matter and fertilise before sowing.",
+            "Enrich climbing-bean rows deeply with compost or manure where soil is poor."
+          ]
+        },
+        {
+          "key": "bean_runner",
+          "name": "Bean, Runner",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "35ca884de7e37e7cff4e5df7593cac3c948f000be2fc3793b9754a0a0f8676c8",
+          "soil_evidence": [
+            "Choose a sunny, sheltered site with rich, moist, free-draining soil around pH 6.5.",
+            "Dig deeply and add plenty of compost or manure, ideally in a moisture-holding trench.",
+            "Site rows to avoid shading neighbours, and mulch established plants in dry gardens.",
+            "Rake in a general fertiliser about two weeks before sowing or planting."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brassicas",
+      "summary": "Most prefer firm, fertile soil and steady moisture. Large leafy crops are hungry; prepare beds with well-rotted organic matter.",
+      "basis": "Editorial synthesis of individual crop records; not a universal feeding prescription for every crop in the group.",
+      "records": [
+        {
+          "key": "cabbage",
+          "name": "Cabbage",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "eebb507bdeda1794f0704eaed136dde4bb8b62089709c153866cbae575d22f7e",
+          "soil_evidence": [
+            "Use fertile, firm soil; test before liming acid ground.",
+            "Prepare in autumn, adding compost or manure, then let the bed settle before planting.",
+            "Choose a sunny site; harvest mature heads before exceptionally hard frost.",
+            "Tread the bed firm, rake lightly and clear debris before planting.",
+            "Use collars or fine mesh where cabbage root fly is common."
+          ]
+        },
+        {
+          "key": "broccoli",
+          "name": "Broccoli",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "06f7a017f4aeab9b0a8ef99cd886a21533f2efff21eedd3aa71630c8a5f8b5f9",
+          "soil_evidence": [
+            "Use firm, fertile, humus-rich soil; avoid loose, hungry or acid ground.",
+            "Choose sun, dig deeply in autumn, add compost or manure, and lime if needed.",
+            "Firm and level the bed before planting; do not leave brassica soil fluffy.",
+            "Follow early crops such as peas, beans, garlic, roots or salads where useful."
+          ]
+        },
+        {
+          "key": "cauliflower",
+          "name": "Cauliflower",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "de415e3ac64a2b9ec424a4f98f35a85defa8a71668a509aa365d4a822ca94e29",
+          "soil_evidence": [
+            "Use rich, moist, firm, humus-rich soil and allow ample space for large plants.",
+            "Add compost or manure in autumn, let soil settle and avoid loosening it before planting.",
+            "Use fertile, moist soil; test before liming and firm around transplants.",
+            "Keep growth steady with fertile soil, mulch and reliable moisture."
+          ]
+        },
+        {
+          "key": "radish",
+          "name": "Radish",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "7f1db31a5e14228b496f951651e129233b85368b5fcbcfd7ecd12c20163e00cb",
+          "soil_evidence": [
+            "Use rich, damp soil in cool conditions for rapid, tender growth.",
+            "Give even small or intercropped rows compost and a fine seedbed.",
+            "Lime acid soil and provide humus-rich drainage, especially for winter radishes.",
+            "Use sun in spring and light shade in summer to avoid hot, woody roots.",
+            "Give winter radishes wider spacing and time to grow before hard frost."
+          ]
+        },
+        {
+          "key": "swede",
+          "name": "Swede",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "73abf36b9ffdac63b53ec0ce66b2381a1df8c5549992a9a47250ad176aba60d4",
+          "soil_evidence": [
+            "Use firm, fertile, well-drained, non-acid soil; lime if needed.",
+            "Grow in cool, damp weather and avoid hot, dry conditions.",
+            "Prepare a fine, firm, moist seedbed; light fertile loam is ideal.",
+            "Add manure or compost well before sowing, not immediately beforehand.",
+            "Allow about 12 in. per plant and enough season for a second crop."
+          ]
+        },
+        {
+          "key": "turnip",
+          "name": "Turnip",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "83ffa66c07798e9d3bf0757b00be92de7c42c1651c9c724015d8d63ff6c3083a",
+          "soil_evidence": [
+            "Use firm, well-drained, non-acid soil; lime if needed.",
+            "Grow in cool, damp weather; avoid heat that makes roots fibrous or causes bolting.",
+            "Prepare a fine, moist, fertile seedbed for rapid growth.",
+            "Cultivate deeply, use ridges in heavy rain and manure the previous year.",
+            "Use turnips as a quick catch crop after early or summer harvests."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "potato-tomato",
+      "summary": "Fertile, well-drained soil and steady moisture suit these crops. Potassium supports tubers and fruits; avoid liming potato ground.",
+      "basis": "Editorial synthesis of individual crop records; not a universal feeding prescription for every crop in the group.",
+      "records": [
+        {
+          "key": "potato",
+          "name": "Potato",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "b4179efc8c3ffce39c7a7a645731f077b70ea7ebc1d68266c7c0e6811776929f",
+          "soil_evidence": [
+            "Check newly cleared ground for wireworms; watch slugs and lift mature crops promptly.",
+            "Prepare fertile soil deeply with compost or manure, or use a well-covered no-dig bed.",
+            "Keep soil slightly acid, never lime, and supply potash for good crops.",
+            "Avoid frost pockets; surviving underground stems may regrow.",
+            "Rotate crops and remove volunteers; diagnosed persistent diseases need specific advice.",
+            "Keep plants moist while tubers swell; mulch in dry weather for cleaner yields."
+          ]
+        },
+        {
+          "key": "tomato_greenhouse",
+          "name": "Tomato, Greenhouse",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "9fd1d68c583c5747cf18584b09b79a17a57ebeb738858e6664eef8827f4ed7a4",
+          "soil_evidence": [
+            "Enrich well-drained soil with compost; rotate or use fresh container compost.",
+            {
+              "metric": "Use growing bags or pots at least 30 cm across with drainage.",
+              "imperial": "Use growing bags or pots at least 12 in. across with drainage."
+            },
+            "Use growbags only if you can maintain reliable watering.",
+            {
+              "metric": "Add about 5 cm of mature compost before planting.",
+              "imperial": "Add about 2 in. of mature compost before planting."
+            },
+            "Improve borders with compost; feed containers as fruit forms.",
+            "Ventilate well and water soil, not leaves, to reduce blight and mould.",
+            "Feed growbags and pots regularly; rich border soil may need less extra feed."
+          ]
+        },
+        {
+          "key": "tomato_outdoor",
+          "name": "Tomato, Outdoor",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "db60c4a2f7d3eae7f84034445910515b9b09052ffe860852168b3d8b24c10e6d",
+          "soil_evidence": [
+            "Choose a warm sheltered site and improve soil with mature compost.",
+            {
+              "metric": "Use pots at least 30 cm across; water and feed containers regularly.",
+              "imperial": "Use pots at least 12 in. across; water and feed containers regularly."
+            },
+            "Use early varieties in cool areas and ripen sound late fruit indoors.",
+            "Enrich the planting area with compost and plant a little deeper.",
+            "Use light soil for early crops or improve clay over several years with compost.",
+            "Grow tall outdoor tomatoes where summers are dry to reduce blight risk."
+          ]
+        },
+        {
+          "key": "aubergine",
+          "name": "Aubergine",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "c18b31aa5524ff0efca96c1b4c92dca94170d01dde02af38fcd6ad47df28e87b",
+          "soil_evidence": [
+            "Choose rich soil in a sunny, sheltered site; add mature compost.",
+            "Keep soil well drained yet evenly moist; avoid cold, wet or waterlogged roots.",
+            "Aim for slightly acid to neutral soil, ideally around pH 6.",
+            {
+              "metric": "One plant per 30 cm pot, or two per standard growing bag.",
+              "imperial": "One plant per 12 in. pot, or two per standard growing bag."
+            }
+          ]
+        },
+        {
+          "key": "capsicum",
+          "name": "Capsicum",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "66bc0be97644e897153ce5cdd726f946e7219873895e845ad0813bfb533af926",
+          "soil_evidence": [
+            "Use light, fertile, well-drained soil in a warm, sheltered site.",
+            {
+              "metric": "Use 30 cm or larger pots for sweet peppers; compact chillies can use 22 cm pots.",
+              "imperial": "Use 12 in. or larger pots for sweet peppers; compact chillies can use 9 in. pots."
+            },
+            "Keep soil fertile and moisture-retentive, but never cold or waterlogged.",
+            {
+              "metric": "Grow above 15°C where possible; ventilate before temperatures exceed 30°C.",
+              "imperial": "Grow above 59°F where possible; ventilate before temperatures exceed 86°F."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cucurbits-sweetcorn",
+      "summary": "Vigorous summer crops for warm, compost-rich soil. Give them room and steady moisture while fruits and cobs develop.",
+      "basis": "Editorial synthesis of individual crop records; not a universal feeding prescription for every crop in the group.",
+      "records": [
+        {
+          "key": "marrow_courgette",
+          "name": "Courgettes and Marrows",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "e47d00d13ec6c1f0337cbda5c2637ee94dc51d6159c2c3d210dcfb0aba6eefa8",
+          "soil_evidence": [
+            "Choose a warm, sunny, sheltered site with rich, moist, well-drained soil.",
+            "Plant in compost-rich pockets or beside a compost heap for food and moisture.",
+            {
+              "metric": "Prepare compost-rich pockets about 30 cm deep and wide.",
+              "imperial": "Prepare compost-rich pockets about 12 in. deep and wide."
+            },
+            "Avoid poor drainage; mulch thickly and water generously in dry soil."
+          ]
+        },
+        {
+          "key": "squash_pumpkin",
+          "name": "Squashes and Pumpkins",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "ed4b69dc9d3ee49ad884ced1d47c416d29bb13f33f33c0847a506529f21992d3",
+          "soil_evidence": [
+            "Give plants the warmest, sunniest, sheltered site with ample room to trail.",
+            "Use rich, moist, well-drained ground and let stems root into fertile bare soil.",
+            "Prepare compost-rich stations; water during establishment but avoid cold wet soil.",
+            "In cool areas choose quick, smaller varieties that ripen in a shorter season."
+          ]
+        },
+        {
+          "key": "cucumber_greenhouse",
+          "name": "Cucumber, Greenhouse",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "04886db1753a1683124f5c05a88fc1bba9f0edbc8d205739b1eddf027a33d065",
+          "soil_evidence": [
+            "Use very rich, moist but free-draining compost, pots or growbags.",
+            "Enrich beds with well-rotted organic matter; allow room between mounds.",
+            "Avoid cold, waterlogged roots; keep established plants moist in warm, humid air.",
+            "Provide humidity without stagnant air, and ventilate to limit mould and mildew."
+          ]
+        },
+        {
+          "key": "cucumber_outdoor",
+          "name": "Cucumber, Outdoor",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "e56c11e5c412f1a8f51d35bbc886b0c858e8569acf356c4592dc60f9385a206e",
+          "soil_evidence": [
+            "Choose the sunniest, most sheltered site; avoid frost and cold, wet soil.",
+            "Use rich, humus-filled, well-drained ground with compost or rotted manure.",
+            "Prepare warm, compost-rich pockets, ridges or mounds before planting.",
+            "Allow room to trail, or train plants vertically and keep soil moist."
+          ]
+        },
+        {
+          "key": "sweet_corn",
+          "name": "Sweet Corn",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "97f1d05642d53aec56658318d377e9e7c2a3675f5adf4e4d7628b048788994d2",
+          "soil_evidence": [
+            "Use deep, warm, humus-rich soil that drains well yet holds moisture.",
+            {
+              "metric": "Add mature compost before planting or mulch warm soil about 5 cm deep.",
+              "imperial": "Add mature compost before planting or mulch warm soil about 2 in. deep."
+            },
+            "Grow on fertile ground and compost chopped stems after harvest.",
+            "Aim for neutral to slightly acid soil, around pH 6.5–7.",
+            "Choose the warmest, sunniest, sheltered site and plant after cold checks pass."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roots-onions",
+      "summary": "Prepare soil well ahead; avoid fresh manure for carrots and parsnips. Leeks and celeriac need rich soil and steady moisture.",
+      "basis": "Editorial synthesis of individual crop records; not a universal feeding prescription for every crop in the group.",
+      "records": [
+        {
+          "key": "carrot",
+          "name": "Carrot",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "cc78ec3e26fd1369c36cbed8c97169d77f6651d2da3d7026750c92e3c8799845",
+          "soil_evidence": [
+            "Use deep, fertile, sandy, stone-free soil; choose short roots for heavy or stony ground.",
+            "Follow a manured crop, avoid fresh manure, lime acid soil and prepare a fine seedbed."
+          ]
+        },
+        {
+          "key": "parsnip",
+          "name": "Parsnip",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "218807c5e2b360edff889ceea5a68dbfdf0ad7411e94cdc08b46597be0f2683e",
+          "soil_evidence": [
+            "Use deep, friable, stone-free soil; choose shorter varieties for ordinary ground.",
+            "Avoid fresh manure; sow where a previous crop received compost or manure.",
+            "Aim for pH 6.5 and avoid stones, compaction, acid soil and fresh organic lumps.",
+            "Grow in cool climates where frost can improve root sweetness.",
+            "Top-dress with fine mature compost and mulch between larger plants in early summer."
+          ]
+        },
+        {
+          "key": "beetroot",
+          "name": "Beetroot",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "e781b3855dec4522086379ee65de1b5e48a068f36e6b95729550948872366342",
+          "soil_evidence": [
+            "Use humus-rich, well-drained soil, but avoid fresh manure before sowing.",
+            "For long roots, provide deep, sandy, stone-free soil; most prepared soils crop well.",
+            "Dig well, remove stones and use ground manured earlier or composted in autumn.",
+            "Lime acid soil to about pH 6.5 and fertilise poor ground before sowing.",
+            "Keep moisture steady; drought hardens roots and sudden wet can split them."
+          ]
+        },
+        {
+          "key": "onion_shallot",
+          "name": "Onions and Shallots",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "04b582630b0bc811901ca3cdf268b33d366532e084cf2fe85fb40878566bd2be",
+          "soil_evidence": [
+            "Choose open, sunny, well-drained ground with a firm, fertile, weed-free bed.",
+            "Rotate kitchen onions yearly, even if permanent beds are used for exhibition crops.",
+            "Add well-rotted organic matter and test before liming.",
+            "Prepare a fine, settled seedbed; avoid compacting wet soil.",
+            "Give sets good, free-draining soil; seed onions need finer, richer ground.",
+            "Add compost; feed poor ground with an organic fertiliser if needed.",
+            "Feed shallow roots without excessive nitrogen.",
+            "Use sandy loam, silt or improved soil; amend clay or loose sand with compost.",
+            "Firm the soil before sowing or planting, then rake to a fine tilth.",
+            "Aim for pH 6; add rotted organic matter in autumn, not fresh manure at planting.",
+            "Grow shallots like onions and keep them regularly weeded."
+          ]
+        },
+        {
+          "key": "garlic",
+          "name": "Garlic",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "2eefbbb12cf272c55eff1411fda17be21b72f08617785ff0f86598526cade38c",
+          "soil_evidence": [
+            "Choose sunny, open, rich, well-drained ground; avoid stagnant winter wet.",
+            "Give full sun so bulbs ripen and dry properly, even in cooler regions.",
+            "Top-dress with compost or rotted manure without burying emerging shoots.",
+            "Water while bulbs develop; stop as mature foliage yellows."
+          ]
+        },
+        {
+          "key": "leek",
+          "name": "Leek",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "ca8fd4785c1e8c86e92cbc333e897fdbda349a762d0fcb661080453e5cc81aa7",
+          "soil_evidence": [
+            "Use rich, moist, well-drained soil; avoid compaction and poor drainage.",
+            "Test soil before adding lime.",
+            "Loosen compacted ground and add well-rotted organic matter.",
+            "Mulch and water roots; avoid crowding and prolonged leaf wetness."
+          ]
+        },
+        {
+          "key": "celeriac",
+          "name": "Celeriac",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "5621aced07596a6bf834eb71bc5c04082d9a39eacb167ed63e6fe39d1f8e3482",
+          "soil_evidence": [
+            "Use rich, mellow, moisture-retentive soil; well-composted heavy ground often suits best.",
+            "Add well-rotted organic matter; mulch without burying the crown.",
+            "Use an appropriate organic feed only if needed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salads-leaves",
+      "summary": "Steady moisture and fertile soil keep leaves tender. Celery is especially thirsty and needs plenty of well-rotted organic matter.",
+      "basis": "Editorial synthesis of individual crop records; not a universal feeding prescription for every crop in the group.",
+      "records": [
+        {
+          "key": "lettuce",
+          "name": "Lettuce",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "68cf984a3cb1d9e2dcfe6064de68ae0415b253dd309507622c06aae7b528f36f",
+          "soil_evidence": [
+            "Use cool, moist, humus-rich soil; avoid hot, dry conditions that cause bolting.",
+            "Prepare a clean, fertile bed with well-rotted compost or manure.",
+            "Lime acid soil toward neutral and improve heavy clay repeatedly with compost.",
+            "Use fleece or cloches for early crops, allowing room for growth."
+          ]
+        },
+        {
+          "key": "spinach",
+          "name": "Spinach",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "210ad14feee3e017d41ea190d143f8912f0bca398f4d706a537c708615fb10ee",
+          "soil_evidence": [
+            "Use rich soil with plenty of organic matter to prevent bitter, starved growth.",
+            "Give summer spinach dappled shade, but sow winter and New Zealand types in sun.",
+            "Improve with compost; test before liming and feed organically if needed.",
+            "Keep rich loam damp, but avoid soil recently dressed with fresh manure.",
+            "Grow in cool weather and sow successively to reduce bolting.",
+            "Aim around pH 6–6.5; test before liming and avoid excess lime.",
+            "Dig well or mulch with compost; use ridges in wet winter and flat beds later.",
+            "Grow New Zealand spinach after frost and shade it from extreme summer sun."
+          ]
+        },
+        {
+          "key": "beet_leaf",
+          "name": "Beet, Leaf",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "478497ce311ee1ea679b32b2729f859d1159674b4bdaa01e79259344d6b2eef9",
+          "soil_evidence": [
+            "Grow in rich, well-manured soil that is not waterlogged.",
+            "Grow chard widely, but give spinach beet cool, moist conditions and deep soil.",
+            "Dig in autumn, add compost or manure, and lime to about pH 6.5 if needed.",
+            "Mulch to conserve moisture and keep leaves tender."
+          ]
+        },
+        {
+          "key": "chicory",
+          "name": "Chicory",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "a5663c671657c9d9b9f80f2627bc7daa3c734430b26549a8c39d50860891f178",
+          "soil_evidence": [
+            "Choose a sunny site in a coolish climate for strong leaf growth.",
+            "Use rich, well-drained soil around pH 6–7, though heavy feeding is unnecessary.",
+            "Prepare loose ground so forcing roots develop and lift without damage.",
+            "Add compost where humus is low, especially in deep forcing beds.",
+            "Rake a fine seedbed; feed only where fertility is poor."
+          ]
+        },
+        {
+          "key": "celery",
+          "name": "Celery",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "366e80b3bb965c8477b4adf7399293cec7820946e161dea052f6519c695094de",
+          "soil_evidence": [
+            "Grow in rich, humus-filled soil kept evenly moist; add compost and water often.",
+            "Do not lime routinely; hand-pick slugs on damp evenings and encourage predators.",
+            {
+              "metric": "Prepare a 30 cm deep, 45 cm wide trench; refill to 10 cm below ground.",
+              "imperial": "Prepare a 12 in. deep, 18 in. wide trench; refill to 4 in. below ground."
+            },
+            {
+              "metric": "Leave about 1 m between trench rows for earthing-up.",
+              "imperial": "Leave about 3 ft between trench rows for earthing-up."
+            },
+            "Plant self-blanching celery closely in clean blocks so neighbouring plants shade stems."
+          ]
+        },
+        {
+          "key": "florence_fennel",
+          "name": "Florence Fennel",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "37976e6b24d19a57db67427ab8e68eadac2380ce661331194ba77c935b588e0c",
+          "soil_evidence": [
+            "Use fertile, moisture-retentive soil with good drainage.",
+            "Dig deeply and add plenty of well-rotted manure or compost.",
+            {
+              "metric": "Spread about 5 cm of compost before planting.",
+              "imperial": "Spread about 2 in. of compost before planting."
+            },
+            "Grow Florence fennel as an annual bulb crop.",
+            "Keep soil evenly moist, especially once bulbs begin swelling."
+          ]
+        },
+        {
+          "key": "endive",
+          "name": "Endive",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "c72f06f0a953e43f22a29c0f79be0bbb0a71f0a31c68eb231662831c33d2478c",
+          "soil_evidence": [
+            "Use fertile, humus-rich soil in a cool, moist position around pH 6–7.",
+            "Avoid heat and drought; give summer crops some shade and late crops sun.",
+            "Dig in compost or manure in autumn and fertilise poor soil before sowing.",
+            "Improve sticky clay with organic matter to keep it open yet moisture-retentive."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perennials-mushrooms",
+      "summary": "Prepare permanent beds well and maintain fertility with mulches. Mushrooms are different: use a prepared growing medium.",
+      "basis": "Editorial synthesis of individual crop records; not a universal feeding prescription for every crop in the group.",
+      "records": [
+        {
+          "key": "artichoke_globe",
+          "name": "Artichoke, Globe",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "de3e3b5bf3b88ae30b99c53783cf4d566e242c53c31a392b9c2ceaa4342e3937",
+          "soil_evidence": [
+            "Choose a sunny, sheltered site with rich, moist but well-drained soil.",
+            "Dig deeply in autumn, add compost or manure, and lime to about pH 6.5 if needed.",
+            "Mulch generously and soak deeply in dry summers rather than watering lightly."
+          ]
+        },
+        {
+          "key": "artichoke_jerusalem",
+          "name": "Artichoke, Jerusalem",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "1f41c6ccfb9f02c794a2878dd8db362231cb32e0d1b0c5f78106d80ddfbc6475",
+          "soil_evidence": [
+            "Choose light, free-draining, non-acid soil; improve heavy clay and avoid waterlogging.",
+            "Dig in autumn, remove perennial weeds and add compost or manure if humus is low."
+          ]
+        },
+        {
+          "key": "asparagus",
+          "name": "Asparagus",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "01345e7130d6d98f8dd7b0cf1ea5bcb6ca04121312c2265559d555aab37a7376",
+          "soil_evidence": [
+            "Choose a sunny, sheltered, well-drained bed; enrich it and lime very acid soil.",
+            "Clear all perennial weeds before planting, as they are hard to remove later.",
+            "Use a raised bed where needed for drainage; clear persistent weeds first.",
+            "Dig deeply in autumn, add compost and needed fertiliser, then leave rough over winter."
+          ]
+        },
+        {
+          "key": "rhubarb",
+          "name": "Rhubarb",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "ced8b174658704dea5c84f8677a6097c5eeb278ecba406f98dbeb888f8a6f6a1",
+          "soil_evidence": [
+            "Choose a permanent, open site with rich, moist, well-drained soil.",
+            "Cool conditions suit rhubarb; green stems can be harvested too.",
+            "Clear perennial weeds and improve the bed with well-rotted organic matter.",
+            "Do not lime routinely; feed generously with organic matter and spring moisture.",
+            "Site crowns at a plot edge so spreading roots do not crowd annual crops.",
+            "Mulch generously and water in spring to prevent thin, stringy stalks."
+          ]
+        },
+        {
+          "key": "mushroom",
+          "name": "Mushroom",
+          "fields": [
+            "soil_facts",
+            "looking_after_the_crop"
+          ],
+          "fields_sha256": "a43def7c1472230e93256bcf537e2fbf5c66ecf80c97025a1499fcfeec34cc83",
+          "soil_evidence": [
+            "Use fresh, prepared button-mushroom compost or a kit.",
+            "Homemade compost needs controlled pasteurisation and conditioning.",
+            "Use the kit’s recommended casing material and timing."
+          ]
+        }
+      ]
+    }
+  ],
+  "external_checks": [
+    {
+      "title": "RHS: How to grow peas",
+      "url": "https://www.rhs.org.uk/vegetables/peas/grow-your-own",
+      "accessed": "2026-11-30",
+      "supports": "Legumes fix nitrogen at their roots; the summary does not claim an immediate nitrogen bonus for neighbouring crops."
+    },
+    {
+      "title": "RHS: How to grow runner beans",
+      "url": "https://www.rhs.org.uk/vegetables/runner-beans/grow-your-own",
+      "accessed": "2026-11-30",
+      "supports": "Organic matter in the bed and ample water; no claim that ground-grown beans require routine extra fertiliser."
+    },
+    {
+      "title": "RHS: How to grow celery",
+      "url": "https://www.rhs.org.uk/vegetables/celery/grow-your-own",
+      "accessed": "2026-11-30",
+      "supports": "Moisture-retentive soil and consistently damp growing conditions."
+    }
+  ],
+  "editorial_limits": [
+    "Six rotating groups plus Perennials & Mushrooms; no mapping repeated on this Appendix page.",
+    "Roots & Onions and Salads & Leafy Crops contain crops with different fertility needs; leeks, celeriac and celery are named exceptions.",
+    "Mushrooms use prepared substrate; they are not treated as perennial plants or assigned garden-bed nutrition.",
+    "No new compost/manure rate or routine liming instruction introduced."
+  ]
+}

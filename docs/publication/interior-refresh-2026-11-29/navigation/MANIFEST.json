@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-29",
+  "status": "candidate navigation; appendix remains draft",
+  "components": [
+    {
+      "source": "docs/publication/artwork-proposals/2026-11-25-contents-balanced-corners-06/Layered-Pages-2-3.pdf",
+      "source_sha256": "0ccedbae613698b81cac8d77dd0aa0822a9128c37106da90ee2c073cb4bc3da4",
+      "output": "output/pdf/interior-refresh-2026-11-29/navigation/Contents-Pages-2-3.pdf",
+      "sha256": "8db382447f8e1cd6aa76c188de9f21667b8ed2d8fcfde688eacc0c0341cf7387",
+      "layers": [
+        "Paper",
+        "Photographs",
+        "Contents and folios",
+        "Contents headings"
+      ],
+      "page2_stream_identical": true,
+      "photos_identical": true,
+      "body_font_pt": 10.5
+    },
+    {
+      "source": "docs/publication/artwork-proposals/2026-11-24-section-opener-layered-masters-01/troubles-097/Layered-Master.pdf",
+      "source_sha256": "fd1ca48733e6c74b86f1563da4878ec219b22f9b47ae72023315bb8acd4ecfe5",
+      "output": "output/pdf/interior-refresh-2026-11-29/navigation/Troubles-Divider-97.pdf",
+      "sha256": "05f178ee006d12443700ed93f51d525e16e497b61610d6adf34719f21c6f5e6c",
+      "layers": [
+        "Background",
+        "Oval",
+        "Title",
+        "Contents",
+        "Folio"
+      ],
+      "media_mm": [
+        191,
+        246
+      ],
+      "trimbox_pdf_points": [
+        8.50393701,
+        8.50393701,
+        532.913386,
+        688.818898
+      ],
+      "cropbox_pdf_points": [
+        0.0,
+        0.0,
+        541.4173,
+        697.3228
+      ],
+      "photos_identical": true,
+      "body_font_pt": 12.5,
+      "layout_changes": []
+    },
+    {
+      "source": "docs/publication/artwork-proposals/2026-11-24-growing-techniques-jeans-12/Vegetable-Guru-Growing-Techniques-Jeans-Page-145.pdf",
+      "source_sha256": "0b64bc4d6f89450e0ec29b1f551af18bab974db6e37fae9e0d9738892c25eec1",
+      "output": "output/pdf/interior-refresh-2026-11-29/navigation/Techniques-Divider-139.pdf",
+      "sha256": "155fc37443a4a6c55d28afe80f77ed1f9cea7f27e00b389e47b68e0fef39c308",
+      "layers": [
+        "Background",
+        "Oval",
+        "Title",
+        "Contents",
+        "Folio"
+      ],
+      "media_mm": [
+        191,
+        246
+      ],
+      "trimbox_pdf_points": [
+        8.50393701,
+        8.50393701,
+        532.913386,
+        688.818898
+      ],
+      "cropbox_pdf_points": [
+        8.50393701,
+        8.50393701,
+        532.913386,
+        688.818898
+      ],
+      "photos_identical": true,
+      "body_font_pt": 10.8,
+      "layout_changes": [
+        "Plant care five-row pitch 4.7 mm instead of 5.2 mm; heading unchanged; extra Organic pest control row",
+        "Greenhouses group moves down 1 mm; all font sizes unchanged; other row pitches unchanged"
+      ]
+    }
+  ],
+  "checks": {
+    "native_text": true,
+    "source_photo_pixels_unchanged": true,
+    "existing_ocg_layer_groups_preserved": true,
+    "baseline_not_modified": true
+  },
+  "remaining": "Parent assembles the complete book and verifies final hyperlink destinations; appendix remains a draft until approved."
+}

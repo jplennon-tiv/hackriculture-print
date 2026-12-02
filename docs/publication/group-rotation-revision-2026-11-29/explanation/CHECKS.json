@@ -1,0 +1,3080 @@
+{
+  "date": "2026-11-29",
+  "status": "Working review; no author approval implied",
+  "params": {
+    "rotation_start": 142,
+    "rotation_end": 143,
+    "appendix_start": 165,
+    "membership_page": 166,
+    "appendix_end": 167,
+    "kale_pages": "50–51"
+  },
+  "source_hashes": {
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/group-rotation-revision-2026-11-29/explanation/build.py": "0fe5c403e79b76c7d2ec8e91fcc30876d906bcf973a499d549a13119b71f1b19",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/group-rotation-revision-2026-11-29/explanation/copy.json": "25d7b09398a09785f93e99373e21f27441117aef2636b654792c28f068adc08b",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/overnight-2026-11-19/techniques/page-150-crop-review/SQUARE-ARTWORK.json": "603bd6a8961548d50d4dc064ee74db5b7c69dbde18356c04e1290ac18697159d",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/overnight-2026-11-19/techniques/page-151-same-bed-review/camera-grounded-winter-review/APPROVAL.json": "bd69f17dec2fcc9dc2c03df39e4c64be51c0226e9f46e99375177eede7ddf828",
+    "/Users/johnlennon/Documents/web_site/hackriculture-data/growing_rotation.json": "616778c0d35d81c9dbe44965cdade6dc016ac75684d734920361378635c70f4e",
+    "/Users/johnlennon/Documents/web_site/hackriculture-data/vegetable_groups.json": "8e24c1ed0eab34cac7ca2927dd3a4d423a9c4710b71ac1f955c6a6e43cc08bdf",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/src/print/familyThemes.json": "34b9742c6cfa5f2276b4547c53db08e43c94eaedd495d2049b4b03b8d86b77a7",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/overnight-2026-11-19/openings/page-9-index-review/selected-thumbnails/PANEL-COPY.json": "10e2e315b2ff3321fc8880623f7b85253be5c019f26fd72d0bdb23d763ad0d74"
+  },
+  "pages": [
+    {
+      "folio": 142,
+      "kind": "Rotation",
+      "pdf": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Rotation-142.pdf",
+      "sha256": "0599036d612d0e539a919867f6a89225c6b1ae1cee08b84cb1afb81ed6e1023e",
+      "content_bottom_mm": 210.17,
+      "font_pt_min_body": 8.25,
+      "violations": [],
+      "displayed_fonts": [
+        [
+          "/AAAAAA+LilitaOne",
+          true
+        ],
+        [
+          "/AAAAAA+NunitoSans12pt-Bold",
+          true
+        ],
+        [
+          "/AAAAAA+NunitoSans12ptExtraLight12pt-Regular",
+          true
+        ]
+      ],
+      "images": [
+        {
+          "key": "peas",
+          "file": "/Users/johnlennon/Documents/web_site/hackriculture-print/generated_images/exec-f9517289-97e8-4382-9874-4c9fd7adef00.png",
+          "sha256": "b01ac3a176b942611bf9dbfe00df9f7981b53c596c385d0e593c39245fd385a8",
+          "crop": [
+            0,
+            385,
+            1024
+          ],
+          "x": 69,
+          "y": 59.23458333333333,
+          "side_mm": 24
+        },
+        {
+          "key": "cabbage",
+          "file": "/Users/johnlennon/Documents/web_site/hackriculture-print/generated_images/exec-0a84ba14-c49c-4943-80b4-766ca8dc1abc.png",
+          "sha256": "85951c84f77483cdccf6f0d4538fe9049a9e45c7169a0a30b2b4d3403606202f",
+          "crop": [
+            0,
+            245,
+            1024
+          ],
+          "x": 102,
+          "y": 59.23458333333333,
+          "side_mm": 24
+        },
+        {
+          "key": "carrots",
+          "file": "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/overnight-2026-11-19/techniques/page-150-crop-review/Carrots-Square.png",
+          "sha256": "79fcfc2743dbd43bade81031694bc5499cc676dc42e320610c66606852d13e4e",
+          "crop": [
+            0,
+            0,
+            1254
+          ],
+          "x": 135,
+          "y": 59.23458333333333,
+          "side_mm": 24
+        }
+      ],
+      "rotation_map": [
+        {
+          "rotation_group": 1,
+          "group_ids": [
+            "peas-beans"
+          ],
+          "y": 140.23525,
+          "height": 6.0
+        },
+        {
+          "rotation_group": 2,
+          "group_ids": [
+            "brassicas"
+          ],
+          "y": 146.23525,
+          "height": 6.0
+        },
+        {
+          "rotation_group": 3,
+          "group_ids": [
+            "potato-tomato",
+            "cucurbits-sweetcorn"
+          ],
+          "y": 152.23525,
+          "height": 10.7
+        },
+        {
+          "rotation_group": 4,
+          "group_ids": [
+            "roots-onions",
+            "salads-leaves"
+          ],
+          "y": 162.93525,
+          "height": 10.7
+        }
+      ],
+      "matrix": null,
+      "calendar_cells": [],
+      "group_rows": [],
+      "blocks": [
+        {
+          "text": "GROWING TECHNIQUES - ORGANIC GROWING",
+          "x": 8,
+          "y": 12,
+          "right": 68.30647916666666,
+          "bottom": 14.645833333333332,
+          "font_pt": 7.5,
+          "font_name": "Bold",
+          "role": "running"
+        },
+        {
+          "text": "Organic growing",
+          "x": 8,
+          "y": 19,
+          "right": 86.65427499999998,
+          "bottom": 30.112499999999997,
+          "font_pt": 31.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Rotation & planning",
+          "x": 88.65427499999998,
+          "y": 21.6,
+          "right": 156.29764999999998,
+          "bottom": 29.5375,
+          "font_pt": 22.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Rotation means moving related crops to different ground instead of growing them in the same place year after year. It helps reduce shared pests and diseases, and lets following crops make use of nutrients left behind. Our seven growing groups fit into four rotation groups.",
+          "x": 8,
+          "y": 34,
+          "right": 168,
+          "bottom": 48.23458333333333,
+          "font_pt": 10.12,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Different families",
+          "x": 12,
+          "y": 54.23458333333333,
+          "right": 62,
+          "bottom": 60.23533333333333,
+          "font_pt": 15.75,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Peas, cabbages and carrots belong to different families. Their numbers show where they fit in the four-group plan below.",
+          "x": 12,
+          "y": 62.23458333333333,
+          "right": 62,
+          "bottom": 79.59125,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "GROUP 1",
+          "x": 74.499584375,
+          "y": 54.23458333333333,
+          "right": 87.500415625,
+          "bottom": 57.144999999999996,
+          "font_pt": 8.25,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Peas",
+          "x": 76.45035729166666,
+          "y": 84.23458333333333,
+          "right": 85.54964270833332,
+          "bottom": 88.7325,
+          "font_pt": 12.75,
+          "font_name": "Display",
+          "role": "body"
+        },
+        {
+          "text": "GROUP 2",
+          "x": 107.499584375,
+          "y": 54.23458333333333,
+          "right": 120.500415625,
+          "bottom": 57.144999999999996,
+          "font_pt": 8.25,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Cabbages",
+          "x": 104.80850729166667,
+          "y": 84.23458333333333,
+          "right": 123.19149270833334,
+          "bottom": 88.7325,
+          "font_pt": 12.75,
+          "font_name": "Display",
+          "role": "body"
+        },
+        {
+          "text": "GROUP 4",
+          "x": 140.499584375,
+          "y": 54.23458333333333,
+          "right": 153.50041562500002,
+          "bottom": 57.144999999999996,
+          "font_pt": 8.25,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Carrots",
+          "x": 139.801084375,
+          "y": 84.23458333333333,
+          "right": 154.19891562499998,
+          "bottom": 88.7325,
+          "font_pt": 12.75,
+          "font_name": "Display",
+          "role": "body"
+        },
+        {
+          "text": "Keep a simple record",
+          "x": 8.0,
+          "y": 95.23458333333333,
+          "right": 83.5,
+          "bottom": 101.23533333333333,
+          "font_pt": 15.75,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Sketch your beds and note what grew where, including a second crop in the same year. Move the main crop to ground that held an unrelated family. Changing cabbage for broccoli does not count: they share too many problems.",
+          "x": 8.0,
+          "y": 102.63533333333334,
+          "right": 83.5,
+          "bottom": 125.30130555555556,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Let plants help each other",
+          "x": 92.5,
+          "y": 95.23458333333333,
+          "right": 168.0,
+          "bottom": 101.23533333333333,
+          "font_pt": 15.75,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Bacteria in pea and bean root nodules fix nitrogen from the air. Leave healthy roots to decay for following leafy greens, and add mature compost where needed. Feed demanding crops such as potatoes and cucumbers; carrots can follow on ground improved for the earlier crop.",
+          "x": 92.5,
+          "y": 102.63533333333334,
+          "right": 168.0,
+          "bottom": 129.8345,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Seven colours, four rotation groups",
+          "x": 8,
+          "y": 132.8345,
+          "right": 168,
+          "bottom": 138.83525,
+          "font_pt": 15.75,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "1",
+          "x": 9.88875,
+          "y": 141.1831666666667,
+          "right": 12.11125,
+          "bottom": 144.88733333333337,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Peas & Beans",
+          "x": 24,
+          "y": 140.83525,
+          "right": 46.38375,
+          "bottom": 144.36302777777777,
+          "font_pt": 10.0,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 9.88875,
+          "y": 147.1831666666667,
+          "right": 12.11125,
+          "bottom": 150.88733333333337,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Brassicas",
+          "x": 24,
+          "y": 146.83525,
+          "right": 39.39875,
+          "bottom": 150.36302777777777,
+          "font_pt": 10.0,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 9.88875,
+          "y": 155.5331666666667,
+          "right": 12.11125,
+          "bottom": 159.23733333333337,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Potato & Tomato Family",
+          "x": 24,
+          "y": 152.83525,
+          "right": 63.9415,
+          "bottom": 156.36302777777777,
+          "font_pt": 10.0,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Cucumbers, Squash & Sweetcorn",
+          "x": 24,
+          "y": 157.63525,
+          "right": 78.32425,
+          "bottom": 161.16302777777778,
+          "font_pt": 10.0,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 9.88875,
+          "y": 166.23316666666668,
+          "right": 12.11125,
+          "bottom": 169.93733333333336,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Roots & Onions",
+          "x": 24,
+          "y": 163.53525,
+          "right": 49.576388888888886,
+          "bottom": 167.06302777777776,
+          "font_pt": 10.0,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Salads & Leafy Crops",
+          "x": 24,
+          "y": 168.33525,
+          "right": 59.08022222222222,
+          "bottom": 171.86302777777777,
+          "font_pt": 10.0,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Perennials & Mushrooms — outside the annual cycle",
+          "x": 24,
+          "y": 174.23524999999998,
+          "right": 110.00722222222221,
+          "bottom": 177.76302777777775,
+          "font_pt": 10.0,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Follow rotation groups 1, 2, 3 and 4 in order, then repeat. Each group can occupy one bed or several.",
+          "x": 8,
+          "y": 181.83524999999997,
+          "right": 168,
+          "bottom": 186.17441666666664,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "A rotation is not a disease cure",
+          "x": 11.5,
+          "y": 189.17441666666664,
+          "right": 168.0,
+          "bottom": 195.17516666666666,
+          "font_pt": 15.75,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Clubroot and onion white rot can remain in soil for many years. A short circuit round the beds does not make infected ground clean. Keep contaminated soil off clean beds, and do not put infected allium debris into good compost.",
+          "x": 11.5,
+          "y": 196.57516666666666,
+          "right": 168.0,
+          "bottom": 210.17475,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "John’s rotation notes and approved succession advice; crop and Troubles records. Group plan: RHS and Garden Organic.",
+          "x": 8,
+          "y": 222,
+          "right": 168,
+          "bottom": 225.13972222222222,
+          "font_pt": 7.04,
+          "font_name": "Body",
+          "role": "source"
+        },
+        {
+          "text": "GROWING TECHNIQUES",
+          "x": 8,
+          "y": 230,
+          "right": 38.60938125,
+          "bottom": 232.59291666666667,
+          "font_pt": 7.35,
+          "font_name": "Bold",
+          "role": "footer"
+        },
+        {
+          "text": "142",
+          "x": 163.33275,
+          "y": 230,
+          "right": 168.0,
+          "bottom": 232.59291666666667,
+          "font_pt": 7.35,
+          "font_name": "Bold",
+          "role": "footer"
+        }
+      ]
+    },
+    {
+      "folio": 143,
+      "kind": "Rotation",
+      "pdf": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Rotation-143.pdf",
+      "sha256": "911cb83770a696c5798a781a4ab7499f970456a3a713c4841a15954d585161b9",
+      "content_bottom_mm": 217.34,
+      "font_pt_min_body": 8.25,
+      "violations": [],
+      "displayed_fonts": [
+        [
+          "/AAAAAA+LilitaOne",
+          true
+        ],
+        [
+          "/AAAAAA+NunitoSans12pt-Bold",
+          true
+        ],
+        [
+          "/AAAAAA+NunitoSans12ptExtraLight12pt-Regular",
+          true
+        ]
+      ],
+      "images": [
+        {
+          "key": "beans",
+          "file": "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/overnight-2026-11-19/techniques/page-151-same-bed-review/supplied-photo-revision/Broad-Beans-Supplied.png",
+          "sha256": "c06344c711a75ce97b5f582a0c94b8c2038d868ab92ec82018926287292714d5",
+          "crop": [
+            245,
+            0,
+            1672
+          ],
+          "x": 22,
+          "y": 46,
+          "side_mm": 19.05
+        },
+        {
+          "key": "kale",
+          "file": "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/overnight-2026-11-19/techniques/page-151-same-bed-review/camera-grounded-winter-review/Cavolo-Nero-Early-December.png",
+          "sha256": "0f35d7cc13c77859d90c5fa40199cc89c9df839b6b19429d847938aee6c54252",
+          "crop": [
+            0,
+            0,
+            1254
+          ],
+          "x": 51,
+          "y": 46,
+          "side_mm": 19.05
+        }
+      ],
+      "rotation_map": [],
+      "matrix": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          1,
+          2
+        ],
+        [
+          4,
+          1,
+          2,
+          3
+        ]
+      ],
+      "calendar_cells": [],
+      "group_rows": [],
+      "blocks": [
+        {
+          "text": "GROWING TECHNIQUES - ORGANIC GROWING",
+          "x": 17,
+          "y": 12,
+          "right": 77.30647916666666,
+          "bottom": 14.645833333333332,
+          "font_pt": 7.5,
+          "font_name": "Bold",
+          "role": "running"
+        },
+        {
+          "text": "Organic growing",
+          "x": 17,
+          "y": 19,
+          "right": 95.65427499999998,
+          "bottom": 30.112499999999997,
+          "font_pt": 31.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Rotation & planning",
+          "x": 97.65427499999998,
+          "y": 21.6,
+          "right": 165.29764999999998,
+          "bottom": 29.5375,
+          "font_pt": 22.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "One bed, two crops in the same year",
+          "x": 21,
+          "y": 37,
+          "right": 173,
+          "bottom": 43.00075,
+          "font_pt": 15.75,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Broad beans",
+          "x": 21.714514583333333,
+          "y": 66,
+          "right": 41.33548541666667,
+          "bottom": 69.70416666666667,
+          "font_pt": 10.5,
+          "font_name": "Display",
+          "role": "body"
+        },
+        {
+          "text": "Group 1",
+          "x": 26.063603125,
+          "y": 70.5,
+          "right": 36.986396875,
+          "bottom": 73.41041666666666,
+          "font_pt": 8.25,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Kale",
+          "x": 57.01530208333333,
+          "y": 66,
+          "right": 64.03469791666666,
+          "bottom": 69.70416666666667,
+          "font_pt": 10.5,
+          "font_name": "Display",
+          "role": "body"
+        },
+        {
+          "text": "Group 2",
+          "x": 55.063603125,
+          "y": 70.5,
+          "right": 65.986396875,
+          "bottom": 73.41041666666666,
+          "font_pt": 8.25,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "After early broad beans, use the bed for kale. Sow kale separately in June or early July; plant promptly when ready, often July or early August. Leave the bean roots in the soil by cutting the plants off at the base. As the roots decay, some of the nitrogen fixed while the beans grew becomes available to help feed the kale. See Kale, pages 50–51.",
+          "x": 80,
+          "y": 46,
+          "right": 173,
+          "bottom": 72.035,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Four beds, four years",
+          "x": 17,
+          "y": 80,
+          "right": 177,
+          "bottom": 86.00075,
+          "font_pt": 15.75,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Divide your growing area into four beds or groups of beds. The numbers below refer to the four rotation groups on page 142. Grow the next rotation group in each bed the following year.",
+          "x": 17,
+          "y": 87.70075,
+          "right": 177,
+          "bottom": 96.7671388888889,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Year",
+          "x": 21.501229375,
+          "y": 100.7671388888889,
+          "right": 28.498770625,
+          "bottom": 104.10088888888889,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Bed A",
+          "x": 46.2594075,
+          "y": 100.7671388888889,
+          "right": 55.740592500000005,
+          "bottom": 104.10088888888889,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Bed B",
+          "x": 82.35275250000001,
+          "y": 100.7671388888889,
+          "right": 91.6472475,
+          "bottom": 104.10088888888889,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Bed C",
+          "x": 118.367754375,
+          "y": 100.7671388888889,
+          "right": 127.632245625,
+          "bottom": 104.10088888888889,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Bed D",
+          "x": 154.22940375,
+          "y": 100.7671388888889,
+          "right": 163.77059624999998,
+          "bottom": 104.10088888888889,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 23.88875,
+          "y": 108.36713888888889,
+          "right": 26.111250000000002,
+          "bottom": 112.07130555555555,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 49.73,
+          "y": 108.0171388888889,
+          "right": 52.269999999999996,
+          "bottom": 112.25047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 85.73,
+          "y": 108.0171388888889,
+          "right": 88.27000000000001,
+          "bottom": 112.25047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 121.73,
+          "y": 108.0171388888889,
+          "right": 124.27000000000001,
+          "bottom": 112.25047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 157.73,
+          "y": 108.0171388888889,
+          "right": 160.26999999999998,
+          "bottom": 112.25047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 23.88875,
+          "y": 115.86713888888889,
+          "right": 26.111250000000002,
+          "bottom": 119.57130555555555,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 49.73,
+          "y": 115.5171388888889,
+          "right": 52.269999999999996,
+          "bottom": 119.75047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 85.73,
+          "y": 115.5171388888889,
+          "right": 88.27000000000001,
+          "bottom": 119.75047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 121.73,
+          "y": 115.5171388888889,
+          "right": 124.27000000000001,
+          "bottom": 119.75047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 157.73,
+          "y": 115.5171388888889,
+          "right": 160.26999999999998,
+          "bottom": 119.75047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 23.88875,
+          "y": 123.36713888888889,
+          "right": 26.111250000000002,
+          "bottom": 127.07130555555555,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 49.73,
+          "y": 123.0171388888889,
+          "right": 52.269999999999996,
+          "bottom": 127.25047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 85.73,
+          "y": 123.0171388888889,
+          "right": 88.27000000000001,
+          "bottom": 127.25047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 121.73,
+          "y": 123.0171388888889,
+          "right": 124.27000000000001,
+          "bottom": 127.25047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 157.73,
+          "y": 123.0171388888889,
+          "right": 160.26999999999998,
+          "bottom": 127.25047222222223,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 23.88875,
+          "y": 130.8671388888889,
+          "right": 26.111250000000002,
+          "bottom": 134.57130555555557,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 49.73,
+          "y": 130.5171388888889,
+          "right": 52.269999999999996,
+          "bottom": 134.75047222222221,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 85.73,
+          "y": 130.5171388888889,
+          "right": 88.27000000000001,
+          "bottom": 134.75047222222221,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 121.73,
+          "y": 130.5171388888889,
+          "right": 124.27000000000001,
+          "bottom": 134.75047222222221,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 157.73,
+          "y": 130.5171388888889,
+          "right": 160.26999999999998,
+          "bottom": 134.75047222222221,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Read across for one year, down for one bed. Bed A follows 1, 2, 3, 4; the other beds start at different points. Year 5 repeats Year 1.",
+          "x": 17,
+          "y": 138.2671388888889,
+          "right": 177,
+          "bottom": 146.94547222222224,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Plan the changeover",
+          "x": 17.0,
+          "y": 149.94547222222224,
+          "right": 92.5,
+          "bottom": 155.94622222222225,
+          "font_pt": 15.75,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "A bed may still be occupied when the new year starts. Make the change after harvesting, in time for the next crop’s sowing or planting window. The calendar is a guide to the work, not a reason to clear a useful crop early.",
+          "x": 17.0,
+          "y": 157.44622222222225,
+          "right": 92.5,
+          "bottom": 179.14205555555557,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Count every crop",
+          "x": 101.5,
+          "y": 149.94547222222224,
+          "right": 177.0,
+          "bottom": 155.94622222222225,
+          "font_pt": 15.75,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Broad beans followed by kale means that both pea/bean and brassica families have used the bed. Record both and allow for both when planning the next crop. A second harvest does not create a fresh rotation year.",
+          "x": 101.5,
+          "y": 157.44622222222225,
+          "right": 177.0,
+          "bottom": 179.14205555555557,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "A right British muddle",
+          "x": 21,
+          "y": 184.64205555555557,
+          "right": 173,
+          "bottom": 190.64280555555558,
+          "font_pt": 15.75,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "If you have a small plot or beds of different sizes, work with smaller patches and keep things moving. You need not force the garden into four equal rectangles. Keep a history of each patch and use it when choosing the next crop, rather than relying on a change of name or colour alone.",
+          "x": 21,
+          "y": 191.64280555555558,
+          "right": 173,
+          "bottom": 204.6603055555556,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "The Appendix, pages 165–167, lists every growing group, explains the exceptions and takes you through making a plan.",
+          "x": 17,
+          "y": 208.6603055555556,
+          "right": 177,
+          "bottom": 217.33863888888894,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "John’s rotation notes and approved succession advice; crop and Troubles records. Group plan: RHS and Garden Organic.",
+          "x": 17,
+          "y": 222,
+          "right": 177,
+          "bottom": 225.13972222222222,
+          "font_pt": 7.04,
+          "font_name": "Body",
+          "role": "source"
+        },
+        {
+          "text": "GROWING TECHNIQUES",
+          "x": 17,
+          "y": 230,
+          "right": 47.60938125,
+          "bottom": 232.59291666666667,
+          "font_pt": 7.35,
+          "font_name": "Bold",
+          "role": "footer"
+        },
+        {
+          "text": "143",
+          "x": 172.33275,
+          "y": 230,
+          "right": 177.0,
+          "bottom": 232.59291666666667,
+          "font_pt": 7.35,
+          "font_name": "Bold",
+          "role": "footer"
+        }
+      ]
+    },
+    {
+      "folio": 165,
+      "kind": "Appendix",
+      "pdf": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Appendix-165.pdf",
+      "sha256": "ce5dc879564d7ba30b2e12a75ae58c4cc74b7e447b6212ffc5d960ac24013339",
+      "content_bottom_mm": 213.87,
+      "font_pt_min_body": 8.5,
+      "violations": [],
+      "displayed_fonts": [
+        [
+          "/AAAAAA+LilitaOne",
+          true
+        ],
+        [
+          "/AAAAAA+NunitoSans12pt-Bold",
+          true
+        ],
+        [
+          "/AAAAAA+NunitoSans12ptExtraLight12pt-Regular",
+          true
+        ]
+      ],
+      "images": [],
+      "rotation_map": [],
+      "matrix": null,
+      "calendar_cells": [
+        {
+          "row": "SOW",
+          "month": 1,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW",
+          "month": 2,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW",
+          "month": 3,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW",
+          "month": 4,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW",
+          "month": 5,
+          "state": "usual",
+          "colour": "#d6ea9b"
+        },
+        {
+          "row": "SOW",
+          "month": 6,
+          "state": "usual",
+          "colour": "#d6ea9b"
+        },
+        {
+          "row": "SOW",
+          "month": 7,
+          "state": "extra",
+          "colour": "#6b9069"
+        },
+        {
+          "row": "SOW",
+          "month": 8,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW",
+          "month": 9,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW",
+          "month": 10,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW",
+          "month": 11,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW",
+          "month": 12,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 1,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 2,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 3,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 4,
+          "state": "usual",
+          "colour": "#d6ea9b"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 5,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 6,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 7,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 8,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 9,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 10,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 11,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "SOW INDOORS",
+          "month": 12,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 1,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 2,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 3,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 4,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 5,
+          "state": "usual",
+          "colour": "#d6ea9b"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 6,
+          "state": "usual",
+          "colour": "#d6ea9b"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 7,
+          "state": "extra",
+          "colour": "#6b9069"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 8,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 9,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 10,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 11,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "PLANT OUT",
+          "month": 12,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "HARVEST",
+          "month": 1,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "HARVEST",
+          "month": 2,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "HARVEST",
+          "month": 3,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "HARVEST",
+          "month": 4,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "HARVEST",
+          "month": 5,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "HARVEST",
+          "month": 6,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "HARVEST",
+          "month": 7,
+          "state": "usual",
+          "colour": "#ff781f"
+        },
+        {
+          "row": "HARVEST",
+          "month": 8,
+          "state": "usual",
+          "colour": "#ff781f"
+        },
+        {
+          "row": "HARVEST",
+          "month": 9,
+          "state": "usual",
+          "colour": "#ff781f"
+        },
+        {
+          "row": "HARVEST",
+          "month": 10,
+          "state": "extra",
+          "colour": "#ae7950"
+        },
+        {
+          "row": "HARVEST",
+          "month": 11,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        },
+        {
+          "row": "HARVEST",
+          "month": 12,
+          "state": "",
+          "colour": "Color(1,1,1,.082353)"
+        }
+      ],
+      "group_rows": [
+        {
+          "id": "peas-beans",
+          "label": "Peas & Beans",
+          "rotation_group": 1,
+          "x": 17,
+          "y": 137.0568611111111,
+          "colours": {
+            "id": "peas-beans",
+            "group": "Peas & Beans",
+            "name": "Pea olive",
+            "accent": "#819539",
+            "deep": "#586d2d",
+            "soft": "#e3e9be",
+            "wash": "#f0f2dd",
+            "ink": "#173e2c",
+            "dark": "#064d32",
+            "paper": "#fff8e9",
+            "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+          }
+        },
+        {
+          "id": "brassicas",
+          "label": "Brassicas",
+          "rotation_group": 2,
+          "x": 99,
+          "y": 137.0568611111111,
+          "colours": {
+            "id": "brassicas",
+            "group": "Brassicas",
+            "name": "Cabbage green",
+            "accent": "#56834a",
+            "deep": "#386337",
+            "soft": "#dce6cc",
+            "wash": "#eff2e4",
+            "ink": "#173e2c",
+            "dark": "#064d32",
+            "paper": "#fff8e9",
+            "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+          }
+        },
+        {
+          "id": "potato-tomato",
+          "label": "Potato & Tomato Family",
+          "rotation_group": 3,
+          "x": 17,
+          "y": 152.75686111111108,
+          "colours": {
+            "id": "potato-tomato",
+            "group": "Potato & Tomato Family",
+            "name": "Tomato coral",
+            "accent": "#cb6147",
+            "deep": "#a34332",
+            "soft": "#f2dacc",
+            "wash": "#faede2",
+            "ink": "#173e2c",
+            "dark": "#064d32",
+            "paper": "#fff8e9",
+            "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+          }
+        },
+        {
+          "id": "cucurbits-sweetcorn",
+          "label": "Cucumbers, Squash & Sweetcorn",
+          "rotation_group": 3,
+          "x": 99,
+          "y": 152.75686111111108,
+          "colours": {
+            "id": "cucurbits-sweetcorn",
+            "group": "Cucumbers, Squash & Sweetcorn",
+            "name": "Squash ochre",
+            "accent": "#bd8b25",
+            "deep": "#8a620f",
+            "soft": "#efdfb2",
+            "wash": "#f8efd6",
+            "ink": "#173e2c",
+            "dark": "#064d32",
+            "paper": "#fff8e9",
+            "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+          }
+        },
+        {
+          "id": "roots-onions",
+          "label": "Roots & Onions",
+          "rotation_group": 4,
+          "x": 17,
+          "y": 168.4568611111111,
+          "colours": {
+            "id": "roots-onions",
+            "group": "Roots & Onions",
+            "name": "Harvest orange",
+            "accent": "#ff781f",
+            "deep": "#a44007",
+            "soft": "#ffe1b7",
+            "wash": "#fff0dc",
+            "ink": "#173e2c",
+            "dark": "#064d32",
+            "paper": "#fff8e9",
+            "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+          }
+        },
+        {
+          "id": "salads-leaves",
+          "label": "Salads & Leafy Crops",
+          "rotation_group": 4,
+          "x": 99,
+          "y": 168.4568611111111,
+          "colours": {
+            "id": "salads-leaves",
+            "group": "Salads & Leafy Crops",
+            "name": "Leaf teal",
+            "accent": "#3f8981",
+            "deep": "#236b68",
+            "soft": "#d5e8df",
+            "wash": "#eaf3ec",
+            "ink": "#173e2c",
+            "dark": "#064d32",
+            "paper": "#fff8e9",
+            "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+          }
+        },
+        {
+          "id": "perennials-mushrooms",
+          "label": "Perennials & Mushrooms",
+          "rotation_group": null,
+          "x": 17,
+          "y": 184.15686111111108,
+          "colours": {
+            "id": "perennials-mushrooms",
+            "group": "Perennials & Mushrooms",
+            "name": "Garden slate",
+            "accent": "#7189a5",
+            "deep": "#4b607d",
+            "soft": "#dce3ec",
+            "wash": "#edf0f5",
+            "ink": "#173e2c",
+            "dark": "#064d32",
+            "paper": "#fff8e9",
+            "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+          }
+        }
+      ],
+      "blocks": [
+        {
+          "text": "APPENDIX - GUIDE COLOURS & ROTATION",
+          "x": 17,
+          "y": 12,
+          "right": 72.21589583333332,
+          "bottom": 14.645833333333332,
+          "font_pt": 7.5,
+          "font_name": "Bold",
+          "role": "running"
+        },
+        {
+          "text": "Appendix",
+          "x": 17,
+          "y": 19,
+          "right": 63.6391625,
+          "bottom": 30.112499999999997,
+          "font_pt": 31.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Reading the guides",
+          "x": 65.6391625,
+          "y": 21.6,
+          "right": 129.63922499999998,
+          "bottom": 29.5375,
+          "font_pt": 22.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Use the calendar to plan each crop’s jobs, then look up its growing group in the key below to find its rotation number. The crop’s own guide still supplies its planting and care instructions.",
+          "x": 17,
+          "y": 34,
+          "right": 177,
+          "bottom": 43.48972222222222,
+          "font_pt": 10.12,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Reading the calendar",
+          "x": 20,
+          "y": 49.48972222222222,
+          "right": 174,
+          "bottom": 56.061972222222224,
+          "font_pt": 17.25,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Runner beans · example",
+          "x": 23,
+          "y": 61.48972222222222,
+          "right": 67.87333333333333,
+          "bottom": 65.89944444444444,
+          "font_pt": 12.5,
+          "font_name": "Display",
+          "role": "body"
+        },
+        {
+          "text": "J",
+          "x": 50.96774652777778,
+          "y": 68.48972222222221,
+          "right": 52.03225347222222,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "F",
+          "x": 55.65739027777778,
+          "y": 68.48972222222221,
+          "right": 57.34260972222222,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "M",
+          "x": 60.19860277777778,
+          "y": 68.48972222222221,
+          "right": 62.80139722222222,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "A",
+          "x": 65.38451666666667,
+          "y": 68.48972222222221,
+          "right": 67.61548333333333,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "M",
+          "x": 70.19860277777778,
+          "y": 68.48972222222221,
+          "right": 72.80139722222222,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "J",
+          "x": 75.96774652777778,
+          "y": 68.48972222222221,
+          "right": 77.03225347222222,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "J",
+          "x": 80.96774652777778,
+          "y": 68.48972222222221,
+          "right": 82.03225347222222,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "A",
+          "x": 85.38451666666667,
+          "y": 68.48972222222221,
+          "right": 87.61548333333333,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "S",
+          "x": 90.55393819444444,
+          "y": 68.48972222222221,
+          "right": 92.44606180555556,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "O",
+          "x": 95.32304513888889,
+          "y": 68.48972222222221,
+          "right": 97.67695486111111,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "N",
+          "x": 100.37851944444445,
+          "y": 68.48972222222221,
+          "right": 102.62148055555556,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "D",
+          "x": 105.35752916666667,
+          "y": 68.48972222222221,
+          "right": 107.64247083333333,
+          "bottom": 71.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "SOW",
+          "x": 23,
+          "y": 73.48972222222221,
+          "right": 30.5834875,
+          "bottom": 76.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "SOW INDOORS",
+          "x": 23,
+          "y": 77.98972222222221,
+          "right": 45.42061527777778,
+          "bottom": 80.98833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "PLANT OUT",
+          "x": 23,
+          "y": 82.48972222222221,
+          "right": 40.21502638888889,
+          "bottom": 85.48833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "HARVEST",
+          "x": 23,
+          "y": 86.98972222222221,
+          "right": 37.288381944444446,
+          "bottom": 89.98833333333333,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Usual",
+          "x": 144,
+          "y": 60.48972222222222,
+          "right": 152.480425,
+          "bottom": 63.66472222222222,
+          "font_pt": 9,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Less usual",
+          "x": 159,
+          "y": 60.48972222222222,
+          "right": 174.43685,
+          "bottom": 63.66472222222222,
+          "font_pt": 9,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Sow / plant",
+          "x": 117,
+          "y": 66.48972222222221,
+          "right": 136.0246,
+          "bottom": 70.19388888888888,
+          "font_pt": 10.5,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Harvest",
+          "x": 117,
+          "y": 72.48972222222221,
+          "right": 130.06459583333333,
+          "bottom": 76.19388888888888,
+          "font_pt": 10.5,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Muted months may need protection, suitable varieties or milder conditions.",
+          "x": 117,
+          "y": 79.48972222222221,
+          "right": 174,
+          "bottom": 93.9359722222222,
+          "font_pt": 10.5,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Each row refers to a task. Starting methods can vary, depending on the variety, and whether you have access to a greenhouse or a windowsill for starting seedlings off in a protected environment.",
+          "x": 20,
+          "y": 96.48972222222221,
+          "right": 174,
+          "bottom": 110.9359722222222,
+          "font_pt": 10.5,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "What the colours tell you",
+          "x": 17,
+          "y": 117.48972222222221,
+          "right": 177,
+          "bottom": 123.49047222222221,
+          "font_pt": 15.75,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Each colour identifies one growing group. The number shows its place in our four-group rotation example. Names and numbers accompany the colours so you can follow the plan without matching shades by eye.",
+          "x": 17,
+          "y": 124.99047222222221,
+          "right": 177,
+          "bottom": 134.0568611111111,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Peas & Beans",
+          "x": 21,
+          "y": 138.0568611111111,
+          "right": 81,
+          "bottom": 142.14908333333332,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 86.38875,
+          "y": 141.70477777777776,
+          "right": 88.61125,
+          "bottom": 145.40894444444444,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Brassicas",
+          "x": 103,
+          "y": 138.0568611111111,
+          "right": 163,
+          "bottom": 142.14908333333332,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 168.38875,
+          "y": 141.70477777777776,
+          "right": 170.61124999999998,
+          "bottom": 145.40894444444444,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Potato & Tomato Family",
+          "x": 21,
+          "y": 153.75686111111108,
+          "right": 81,
+          "bottom": 157.8490833333333,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 86.38875,
+          "y": 157.40477777777775,
+          "right": 88.61125,
+          "bottom": 161.10894444444443,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Cucumbers, Squash & Sweetcorn",
+          "x": 103,
+          "y": 153.75686111111108,
+          "right": 163,
+          "bottom": 157.8490833333333,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 168.38875,
+          "y": 157.40477777777775,
+          "right": 170.61124999999998,
+          "bottom": 161.10894444444443,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Roots & Onions",
+          "x": 21,
+          "y": 169.4568611111111,
+          "right": 81,
+          "bottom": 173.54908333333333,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 86.38875,
+          "y": 173.10477777777777,
+          "right": 88.61125,
+          "bottom": 176.80894444444445,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Salads & Leafy Crops",
+          "x": 103,
+          "y": 169.4568611111111,
+          "right": 163,
+          "bottom": 173.54908333333333,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 168.38875,
+          "y": 173.10477777777777,
+          "right": 170.61124999999998,
+          "bottom": 176.80894444444445,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Perennials & Mushrooms",
+          "x": 21,
+          "y": 185.15686111111108,
+          "right": 81,
+          "bottom": 189.24908333333332,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Outside the annual cycle",
+          "x": 21,
+          "y": 191.65686111111108,
+          "right": 54.128655555555554,
+          "bottom": 194.6554722222222,
+          "font_pt": 8.5,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Seven growing groups do not mean seven beds. Two colours share rotation group 3 and two share group 4. The Perennials & Mushrooms group has its own colour and sits outside the annual cycle. The full crop list is on the next page.",
+          "x": 17,
+          "y": 200.85686111111107,
+          "right": 177,
+          "bottom": 213.87436111111109,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Group membership: the book’s shared crop records. Rotation example: RHS; combined-family approach: Garden Organic.",
+          "x": 17,
+          "y": 222,
+          "right": 177,
+          "bottom": 225.13972222222222,
+          "font_pt": 7.04,
+          "font_name": "Body",
+          "role": "source"
+        },
+        {
+          "text": "APPENDIX",
+          "x": 17,
+          "y": 230,
+          "right": 30.24461833333333,
+          "bottom": 232.59291666666667,
+          "font_pt": 7.35,
+          "font_name": "Bold",
+          "role": "footer"
+        },
+        {
+          "text": "165",
+          "x": 172.33275,
+          "y": 230,
+          "right": 177.0,
+          "bottom": 232.59291666666667,
+          "font_pt": 7.35,
+          "font_name": "Bold",
+          "role": "footer"
+        }
+      ]
+    },
+    {
+      "folio": 166,
+      "kind": "Appendix",
+      "pdf": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Appendix-166.pdf",
+      "sha256": "8fb5e2c83a2e5328b8c8daf496ab8f97858bbc7a3f73da3cf18d8c4e9cf98656",
+      "content_bottom_mm": 207.01,
+      "font_pt_min_body": 8.5,
+      "violations": [],
+      "displayed_fonts": [
+        [
+          "/AAAAAA+LilitaOne",
+          true
+        ],
+        [
+          "/AAAAAA+NunitoSans12pt-Bold",
+          true
+        ],
+        [
+          "/AAAAAA+NunitoSans12ptExtraLight12pt-Regular",
+          true
+        ]
+      ],
+      "images": [],
+      "rotation_map": [],
+      "matrix": null,
+      "calendar_cells": [],
+      "group_rows": [
+        {
+          "id": "peas-beans",
+          "label": "Peas & Beans",
+          "rotation_group": 1,
+          "guides": [
+            "Bean, Broad",
+            "Bean, French",
+            "Bean, Runner",
+            "Pea"
+          ],
+          "x": 8,
+          "y": 52.23458333333333,
+          "bottom": 61.873749999999994
+        },
+        {
+          "id": "brassicas",
+          "label": "Brassicas",
+          "rotation_group": 2,
+          "guides": [
+            "Broccoli",
+            "Brussels Sprouts",
+            "Cabbage",
+            "Cauliflower",
+            "Kale",
+            "Kohl Rabi",
+            "Oriental Leaves",
+            "Radish",
+            "Swede",
+            "Turnip"
+          ],
+          "x": 8,
+          "y": 65.27374999999999,
+          "bottom": 84.79124999999999
+        },
+        {
+          "id": "potato-tomato",
+          "label": "Potato & Tomato Family",
+          "rotation_group": 3,
+          "guides": [
+            "Aubergine",
+            "Capsicum",
+            "Potato",
+            "Tomato, Greenhouse",
+            "Tomato, Outdoor"
+          ],
+          "x": 8,
+          "y": 88.19125,
+          "bottom": 97.83041666666666
+        },
+        {
+          "id": "cucurbits-sweetcorn",
+          "label": "Cucumbers, Squash & Sweetcorn",
+          "rotation_group": 3,
+          "guides": [
+            "Courgettes and Marrows",
+            "Cucumber, Greenhouse",
+            "Cucumber, Outdoor",
+            "Squashes and Pumpkins",
+            "Sweet Corn"
+          ],
+          "x": 8,
+          "y": 101.23041666666667,
+          "bottom": 125.08708333333333
+        },
+        {
+          "id": "roots-onions",
+          "label": "Roots & Onions",
+          "rotation_group": 4,
+          "guides": [
+            "Beetroot",
+            "Carrot",
+            "Celeriac",
+            "Garlic",
+            "Leek",
+            "Onions and Shallots",
+            "Parsnip",
+            "Salsify & Scorzonera"
+          ],
+          "x": 8,
+          "y": 128.48708333333332,
+          "bottom": 138.12625
+        },
+        {
+          "id": "salads-leaves",
+          "label": "Salads & Leafy Crops",
+          "rotation_group": 4,
+          "guides": [
+            "Beet, Leaf",
+            "Celery",
+            "Chicory",
+            "Endive",
+            "Florence Fennel",
+            "Lettuce",
+            "Spinach"
+          ],
+          "x": 8,
+          "y": 141.52625,
+          "bottom": 161.04375000000002
+        },
+        {
+          "id": "perennials-mushrooms",
+          "label": "Perennials & Mushrooms",
+          "rotation_group": null,
+          "guides": [
+            "Artichoke, Globe",
+            "Artichoke, Jerusalem",
+            "Asparagus",
+            "Mushroom",
+            "Rhubarb"
+          ],
+          "x": 8,
+          "y": 164.44375000000002,
+          "bottom": 183.96125000000004
+        }
+      ],
+      "blocks": [
+        {
+          "text": "APPENDIX - GUIDE COLOURS & ROTATION",
+          "x": 8,
+          "y": 12,
+          "right": 63.21589583333332,
+          "bottom": 14.645833333333332,
+          "font_pt": 7.5,
+          "font_name": "Bold",
+          "role": "running"
+        },
+        {
+          "text": "Appendix",
+          "x": 8,
+          "y": 19,
+          "right": 54.6391625,
+          "bottom": 30.112499999999997,
+          "font_pt": 31.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Your growing groups",
+          "x": 56.6391625,
+          "y": 21.6,
+          "right": 127.56072499999999,
+          "bottom": 29.5375,
+          "font_pt": 22.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Find your crop below and carry its rotation number into your plan. These are practical growing groups: some are single botanical families, while others bring several families together. A shared group does not mean identical feeding or cultivation.",
+          "x": 8,
+          "y": 34,
+          "right": 168,
+          "bottom": 48.23458333333333,
+          "font_pt": 10.12,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Peas & Beans",
+          "x": 12,
+          "y": 52.23458333333333,
+          "right": 38.8605,
+          "bottom": 56.46791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Rotation group 1",
+          "x": 144.35895,
+          "y": 53.23458333333333,
+          "right": 168.0,
+          "bottom": 56.23319444444444,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Broad beans; French beans; runner beans; peas.",
+          "x": 12,
+          "y": 57.53458333333333,
+          "right": 168,
+          "bottom": 61.873749999999994,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Brassicas",
+          "x": 12,
+          "y": 65.27374999999999,
+          "right": 30.4785,
+          "bottom": 69.50708333333333,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Rotation group 2",
+          "x": 144.35895,
+          "y": 66.27374999999999,
+          "right": 168.0,
+          "bottom": 69.27236111111111,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Broccoli; Brussels sprouts; cabbage; cauliflower; kale; kohlrabi; Oriental Leaves; radish; swede; turnip.",
+          "x": 12,
+          "y": 70.57374999999999,
+          "right": 168,
+          "bottom": 74.91291666666666,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Oriental Leaves: most are brassicas, but shungiku belongs to the daisy family. Put shungiku in rotation group 4 with the salad crops.",
+          "x": 12,
+          "y": 76.11291666666666,
+          "right": 168,
+          "bottom": 84.79124999999999,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Potato & Tomato Family",
+          "x": 12,
+          "y": 88.19125,
+          "right": 59.92979999999999,
+          "bottom": 92.42458333333333,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Rotation group 3",
+          "x": 144.35895,
+          "y": 89.19125,
+          "right": 168.0,
+          "bottom": 92.18986111111111,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Aubergines; capsicums; potatoes; greenhouse tomatoes; outdoor tomatoes.",
+          "x": 12,
+          "y": 93.49125,
+          "right": 168,
+          "bottom": 97.83041666666666,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Cucumbers, Squash & Sweetcorn",
+          "x": 12,
+          "y": 101.23041666666667,
+          "right": 77.1891,
+          "bottom": 105.46375,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Rotation group 3",
+          "x": 144.35895,
+          "y": 102.23041666666667,
+          "right": 168.0,
+          "bottom": 105.22902777777779,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Courgettes and marrows; greenhouse cucumbers; outdoor cucumbers; squashes and pumpkins; sweetcorn.",
+          "x": 12,
+          "y": 106.53041666666667,
+          "right": 168,
+          "bottom": 115.20875,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Sweetcorn is a grass. Its place alongside cucumbers and squash is a practical arrangement, not a family relationship.",
+          "x": 12,
+          "y": 116.40875,
+          "right": 168,
+          "bottom": 125.08708333333333,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Roots & Onions",
+          "x": 12,
+          "y": 128.48708333333332,
+          "right": 42.69166666666666,
+          "bottom": 132.72041666666664,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Rotation group 4",
+          "x": 144.35895,
+          "y": 129.48708333333332,
+          "right": 168.0,
+          "bottom": 132.48569444444442,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Beetroot; carrots; celeriac; garlic; leeks; onions and shallots; parsnips; salsify and scorzonera.",
+          "x": 12,
+          "y": 133.78708333333333,
+          "right": 168,
+          "bottom": 138.12625,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Salads & Leafy Crops",
+          "x": 12,
+          "y": 141.52625,
+          "right": 54.096266666666665,
+          "bottom": 145.75958333333332,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Rotation group 4",
+          "x": 144.35895,
+          "y": 142.52625,
+          "right": 168.0,
+          "bottom": 145.5248611111111,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Leaf beet (chard); celery; chicory; endive; Florence fennel; lettuce; spinach.",
+          "x": 12,
+          "y": 146.82625000000002,
+          "right": 168,
+          "bottom": 151.1654166666667,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "True spinach and perpetual spinach (leaf beet) are relatives. New Zealand spinach is a different family, but all use rotation group 4 in this plan.",
+          "x": 12,
+          "y": 152.36541666666668,
+          "right": 168,
+          "bottom": 161.04375000000002,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Perennials & Mushrooms",
+          "x": 12,
+          "y": 164.44375000000002,
+          "right": 61.115133333333326,
+          "bottom": 168.67708333333334,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Outside the annual cycle",
+          "x": 133.6748986111111,
+          "y": 165.44375000000002,
+          "right": 168.0,
+          "bottom": 168.44236111111113,
+          "font_pt": 8.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Globe artichokes; Jerusalem artichokes; asparagus; mushrooms; rhubarb.",
+          "x": 12,
+          "y": 169.74375000000003,
+          "right": 168,
+          "bottom": 174.0829166666667,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Give the perennial crops a lasting place. Mushrooms use their own prepared growing medium and cultivation routine.",
+          "x": 12,
+          "y": 175.2829166666667,
+          "right": 168,
+          "bottom": 183.96125000000004,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Relatives can have different page colours",
+          "x": 8,
+          "y": 187.36125000000004,
+          "right": 168,
+          "bottom": 192.79050000000004,
+          "font_pt": 14.25,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Within rotation group 4, carrots, parsnips, celeriac, celery and Florence fennel are relatives; so are beetroot, leaf beet and true spinach. Lettuce, chicory, endive, salsify and scorzonera are another family. Changing between relatives is not a family break, even when their guide colours differ.",
+          "x": 8,
+          "y": 193.99050000000003,
+          "right": 168,
+          "bottom": 207.00800000000004,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Group membership: the book’s shared crop records. Rotation example: RHS; combined-family approach: Garden Organic.",
+          "x": 8,
+          "y": 222,
+          "right": 168,
+          "bottom": 225.13972222222222,
+          "font_pt": 7.04,
+          "font_name": "Body",
+          "role": "source"
+        },
+        {
+          "text": "APPENDIX",
+          "x": 8,
+          "y": 230,
+          "right": 21.24461833333333,
+          "bottom": 232.59291666666667,
+          "font_pt": 7.35,
+          "font_name": "Bold",
+          "role": "footer"
+        },
+        {
+          "text": "166",
+          "x": 163.33275,
+          "y": 230,
+          "right": 168.0,
+          "bottom": 232.59291666666667,
+          "font_pt": 7.35,
+          "font_name": "Bold",
+          "role": "footer"
+        }
+      ]
+    },
+    {
+      "folio": 167,
+      "kind": "Appendix",
+      "pdf": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Appendix-167.pdf",
+      "sha256": "731233e770eb388aa789d227891da137179e72c0cd22519d6cdd60d36383d405",
+      "content_bottom_mm": 216.21,
+      "font_pt_min_body": 9.45,
+      "violations": [],
+      "displayed_fonts": [
+        [
+          "/AAAAAA+LilitaOne",
+          true
+        ],
+        [
+          "/AAAAAA+NunitoSans12pt-Bold",
+          true
+        ],
+        [
+          "/AAAAAA+NunitoSans12ptExtraLight12pt-Regular",
+          true
+        ]
+      ],
+      "images": [],
+      "rotation_map": [],
+      "matrix": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          1,
+          2
+        ],
+        [
+          4,
+          1,
+          2,
+          3
+        ]
+      ],
+      "calendar_cells": [],
+      "group_rows": [],
+      "blocks": [
+        {
+          "text": "APPENDIX - GUIDE COLOURS & ROTATION",
+          "x": 17,
+          "y": 12,
+          "right": 72.21589583333332,
+          "bottom": 14.645833333333332,
+          "font_pt": 7.5,
+          "font_name": "Bold",
+          "role": "running"
+        },
+        {
+          "text": "Appendix",
+          "x": 17,
+          "y": 19,
+          "right": 63.6391625,
+          "bottom": 30.112499999999997,
+          "font_pt": 31.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Planning the rotation",
+          "x": 65.6391625,
+          "y": 21.6,
+          "right": 137.322725,
+          "bottom": 29.5375,
+          "font_pt": 22.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Start with a sketch of your ground and last season’s crops. The example below has four beds, with a different rotation group in each. Follow one bed down the table to see how its crops change over four years.",
+          "x": 17,
+          "y": 34,
+          "right": 177,
+          "bottom": 48.23458333333333,
+          "font_pt": 10.12,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Year",
+          "x": 21.501229375,
+          "y": 52.23458333333333,
+          "right": 28.498770625,
+          "bottom": 55.568333333333335,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Bed A",
+          "x": 46.2594075,
+          "y": 52.23458333333333,
+          "right": 55.740592500000005,
+          "bottom": 55.568333333333335,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Bed B",
+          "x": 82.35275250000001,
+          "y": 52.23458333333333,
+          "right": 91.6472475,
+          "bottom": 55.568333333333335,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Bed C",
+          "x": 118.367754375,
+          "y": 52.23458333333333,
+          "right": 127.632245625,
+          "bottom": 55.568333333333335,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Bed D",
+          "x": 154.22940375,
+          "y": 52.23458333333333,
+          "right": 163.77059624999998,
+          "bottom": 55.568333333333335,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 23.88875,
+          "y": 59.834583333333335,
+          "right": 26.111250000000002,
+          "bottom": 63.53875,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 49.73,
+          "y": 59.48458333333333,
+          "right": 52.269999999999996,
+          "bottom": 63.71791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 85.73,
+          "y": 59.48458333333333,
+          "right": 88.27000000000001,
+          "bottom": 63.71791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 121.73,
+          "y": 59.48458333333333,
+          "right": 124.27000000000001,
+          "bottom": 63.71791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 157.73,
+          "y": 59.48458333333333,
+          "right": 160.26999999999998,
+          "bottom": 63.71791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 23.88875,
+          "y": 67.33458333333333,
+          "right": 26.111250000000002,
+          "bottom": 71.03875,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 49.73,
+          "y": 66.98458333333333,
+          "right": 52.269999999999996,
+          "bottom": 71.21791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 85.73,
+          "y": 66.98458333333333,
+          "right": 88.27000000000001,
+          "bottom": 71.21791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 121.73,
+          "y": 66.98458333333333,
+          "right": 124.27000000000001,
+          "bottom": 71.21791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 157.73,
+          "y": 66.98458333333333,
+          "right": 160.26999999999998,
+          "bottom": 71.21791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 23.88875,
+          "y": 74.83458333333333,
+          "right": 26.111250000000002,
+          "bottom": 78.53875,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 49.73,
+          "y": 74.48458333333333,
+          "right": 52.269999999999996,
+          "bottom": 78.71791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 85.73,
+          "y": 74.48458333333333,
+          "right": 88.27000000000001,
+          "bottom": 78.71791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 121.73,
+          "y": 74.48458333333333,
+          "right": 124.27000000000001,
+          "bottom": 78.71791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 157.73,
+          "y": 74.48458333333333,
+          "right": 160.26999999999998,
+          "bottom": 78.71791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 23.88875,
+          "y": 82.33458333333333,
+          "right": 26.111250000000002,
+          "bottom": 86.03875,
+          "font_pt": 10.5,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 49.73,
+          "y": 81.98458333333333,
+          "right": 52.269999999999996,
+          "bottom": 86.21791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 85.73,
+          "y": 81.98458333333333,
+          "right": 88.27000000000001,
+          "bottom": 86.21791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 121.73,
+          "y": 81.98458333333333,
+          "right": 124.27000000000001,
+          "bottom": 86.21791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 157.73,
+          "y": 81.98458333333333,
+          "right": 160.26999999999998,
+          "bottom": 86.21791666666667,
+          "font_pt": 12,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "The numbers are rotation groups, not years. Each column is the same piece of ground. In Year 5, repeat Year 1; there are three intervening growing seasons before the group returns.",
+          "x": 17,
+          "y": 89.73458333333333,
+          "right": 177,
+          "bottom": 98.41291666666666,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "1",
+          "x": 17,
+          "y": 100.41291666666666,
+          "right": 19.00025,
+          "bottom": 103.74666666666666,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Peas & Beans",
+          "x": 26,
+          "y": 100.41291666666666,
+          "right": 47.152643749999996,
+          "bottom": 103.74666666666666,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "2",
+          "x": 97,
+          "y": 100.41291666666666,
+          "right": 99.00025,
+          "bottom": 103.74666666666666,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Brassicas",
+          "x": 106,
+          "y": 100.41291666666666,
+          "right": 120.55181875,
+          "bottom": 103.74666666666666,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "3",
+          "x": 17,
+          "y": 105.21291666666666,
+          "right": 19.00025,
+          "bottom": 108.54666666666665,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Potato & Tomato Family",
+          "x": 26,
+          "y": 105.21291666666666,
+          "right": 63.7447175,
+          "bottom": 108.54666666666665,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "+",
+          "x": 66.74471750000001,
+          "y": 105.21291666666666,
+          "right": 68.7449675,
+          "bottom": 108.54666666666665,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Cucumbers, Squash & Sweetcorn",
+          "x": 75.74471750000001,
+          "y": 105.21291666666666,
+          "right": 127.08113375,
+          "bottom": 108.54666666666665,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "4",
+          "x": 17,
+          "y": 110.01291666666665,
+          "right": 19.00025,
+          "bottom": 113.34666666666665,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Roots & Onions",
+          "x": 26,
+          "y": 110.01291666666665,
+          "right": 50.169687499999995,
+          "bottom": 113.34666666666665,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "+",
+          "x": 53.169687499999995,
+          "y": 110.01291666666665,
+          "right": 55.169937499999996,
+          "bottom": 113.34666666666665,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "Salads & Leafy Crops",
+          "x": 62.169687499999995,
+          "y": 110.01291666666665,
+          "right": 95.32049749999999,
+          "bottom": 113.34666666666665,
+          "font_pt": 9.45,
+          "font_name": "Bold",
+          "role": "body"
+        },
+        {
+          "text": "1. Choose your crops",
+          "x": 17,
+          "y": 116.81291666666667,
+          "right": 177,
+          "bottom": 121.95641666666667,
+          "font_pt": 13.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Use the complete list on page 166. Set aside permanent space for perennials, and plan mushroom growing separately.",
+          "x": 17,
+          "y": 122.75641666666667,
+          "right": 177,
+          "bottom": 131.43475,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "2. Match the ground to the plan",
+          "x": 17,
+          "y": 132.43475,
+          "right": 177,
+          "bottom": 137.57825,
+          "font_pt": 13.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Allocate beds or patches for the quantities you actually want. Check their recent crop history before choosing the first group; the labels A–D are simply names for pieces of ground.",
+          "x": 17,
+          "y": 138.37825,
+          "right": 177,
+          "bottom": 147.05658333333335,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "3. Record changes as they happen",
+          "x": 17,
+          "y": 148.05658333333335,
+          "right": 177,
+          "bottom": 153.20008333333334,
+          "font_pt": 13.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Note every follow-on crop as well as the main one. If broad beans are followed by kale, record both families and take both into account next time. Follow sowing and clearing dates rather than changing crops on New Year’s Day.",
+          "x": 17,
+          "y": 154.00008333333335,
+          "right": 177,
+          "bottom": 167.01758333333336,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Greenhouses and containers",
+          "x": 17.0,
+          "y": 168.01758333333336,
+          "right": 92.5,
+          "bottom": 173.16108333333335,
+          "font_pt": 13.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "The same crop relationships apply under cover; greenhouse crops can stay under cover. Keep records for border soil. Where rotation is impractical, containers with fresh compost offer another option, especially after root trouble. Keep tools and growing areas clean. Moving a container does not change what has grown in its compost.",
+          "x": 17.0,
+          "y": 174.16108333333335,
+          "right": 92.5,
+          "bottom": 204.53525000000002,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Adapt the plan to your garden",
+          "x": 101.5,
+          "y": 168.01758333333336,
+          "right": 177.0,
+          "bottom": 173.16108333333335,
+          "font_pt": 13.5,
+          "font_name": "Display",
+          "role": "heading"
+        },
+        {
+          "text": "Small patches, unequal beds and follow-on crops may need a flexible sequence. Keep the family history visible and avoid repeatedly returning relatives to the same ground. The four-year example is a useful starting point, not a guarantee against persistent soil disease.",
+          "x": 101.5,
+          "y": 174.16108333333335,
+          "right": 177.0,
+          "bottom": 200.19608333333335,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "For the basic explanation and the broad bean–kale example, see Rotation & planning, pages 142–143. For an existing disease problem, use the relevant Vegetable Troubles advice.",
+          "x": 17,
+          "y": 207.53525000000002,
+          "right": 177,
+          "bottom": 216.21358333333336,
+          "font_pt": 9.45,
+          "font_name": "Body",
+          "role": "body"
+        },
+        {
+          "text": "Group membership: the book’s shared crop records. Rotation example: RHS; combined-family approach: Garden Organic.",
+          "x": 17,
+          "y": 222,
+          "right": 177,
+          "bottom": 225.13972222222222,
+          "font_pt": 7.04,
+          "font_name": "Body",
+          "role": "source"
+        },
+        {
+          "text": "APPENDIX",
+          "x": 17,
+          "y": 230,
+          "right": 30.24461833333333,
+          "bottom": 232.59291666666667,
+          "font_pt": 7.35,
+          "font_name": "Bold",
+          "role": "footer"
+        },
+        {
+          "text": "167",
+          "x": 172.33275,
+          "y": 230,
+          "right": 177.0,
+          "bottom": 232.59291666666667,
+          "font_pt": 7.35,
+          "font_name": "Bold",
+          "role": "footer"
+        }
+      ]
+    }
+  ],
+  "bundles": [
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Vegetable-Guru-Rotation-and-Planning.pdf",
+      "sha256": "2d211edb400492b58f58d1b720ffe8540e2571ef623d120b72c33ffc950020fc",
+      "pages": 2
+    },
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Vegetable-Guru-Appendix-Groups-and-Rotation.pdf",
+      "sha256": "b098e891943d720018108e66f1d3093f7d811ed75213222e719e2ecc89ea029e",
+      "pages": 3
+    },
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Vegetable-Guru-Growing-Groups-Five-Page-Review.pdf",
+      "sha256": "80b8426b69db422efea2f7083241deffc34522afb8171dec648d3e29720b6f21",
+      "pages": 5
+    }
+  ],
+  "calendar_cell_count": 48,
+  "membership_count": 44
+}

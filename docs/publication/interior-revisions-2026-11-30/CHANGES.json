@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-30",
+  "status": "STAGED_CHANGES_WITH_FOCUSED_PROOFS_AWAITING_FULL_REFRESH_REQUEST",
+  "author_instruction": "Keep the seven categories; restore all 44 guides to one A–Z sequence and remove the Annual crops / Perennials & mushrooms navigation subsections. Review old/new category colours before restoring coordinated tinted backgrounds. No book rebuild until John requests a refresh.",
+  "changes": [
+    {
+      "id": "01-restore-unified-alphabetical-guides",
+      "status": "author-requested; source changes prepared; not rendered",
+      "order_source": "assembly/GUIDE-ORDER.json",
+      "contents_source": "assembly/navigation/CONTENTS.json",
+      "render_sources": [
+        "assembly/navigation/build-native-contents.swift",
+        "assembly/navigation/build.py"
+      ],
+      "reference_plan": "REFERENCE-PLAN.json"
+    },
+    {
+      "id": "02-category-colour-review",
+      "status": "colours accepted for next requested refresh; no live installation",
+      "source": "colour-review/build.py",
+      "review": "colour-review/REVIEW.json",
+      "scope": "Preserve original colour review and existing book PDFs; create representative Troubles proof only.",
+      "selection": "colour-review/SELECTION.json",
+      "staged_palette": "colour-review/STAGED-PALETTES.json",
+      "troubles_proof": "troubles-colour-proof/DELIVERY.json"
+    },
+    {
+      "id": "03-restore-rotation-planning",
+      "status": "author-requested restoration; two-page proof ready for review",
+      "source": "rotation-planning/copy.json",
+      "builder": "rotation-planning/build.py",
+      "checks": "rotation-planning/CHECKS.json",
+      "proof": "output/pdf/rotation-planning-restoration-2026-11-30/Vegetable-Guru-Rotation-Planning-Review.pdf",
+      "folios": [
+        142,
+        143
+      ],
+      "page_count_change": 0,
+      "scope": "Restore earlier content except updated category examples and replacement four-block extension/mapping; no Appendix edit or complete-book refresh.",
+      "wording_revision": 2,
+      "agreed_final_sentence": "The table shows one practical way to fit the six rotating groups into four blocks."
+    },
+    {
+      "id": "04-simplify-appendix",
+      "status": "author-requested; one-page proof ready for review; page removal staged",
+      "source": "appendix-summary/copy.json",
+      "builder": "appendix-summary/build.py",
+      "checks": "appendix-summary/CHECKS.json",
+      "integration": "appendix-summary/INTEGRATION.json",
+      "proof": "output/pdf/appendix-summary-2026-11-30/Vegetable-Guru-Appendix-Review.pdf",
+      "replace_folios": [
+        165
+      ],
+      "remove_candidate_folios": [
+        166,
+        167
+      ],
+      "page_count_change": -2,
+      "scope": "Retain the growing-calendar key; seven group summaries on soil/feeding/common growing needs; one reference to Rotation & planning142–143; no repeated mapping or full-book rebuild.",
+      "revision": 2,
+      "copy_revision": "appendix-summary/COPY-REVISION.json"
+    }
+  ],
+  "categories_retained": true,
+  "category_data_mutated": false,
+  "new_pdf_rendered": true,
+  "next_refresh_requires_user_request": true,
+  "broader_rotation_simplification": "30-Nov rotation restoration and one-page Appendix summary are both staged; complete-book refresh still requires John’s request.",
+  "new_pdf_rendered_scope": "Separate colour, Troubles, Rotation & planning and one-page Appendix proofs only; complete books unchanged.",
+  "full_book_rebuilt": false,
+  "latest_integration": {
+    "status": "complete",
+    "date": "2026-11-30",
+    "receipt": "../interior-refresh-2026-11-30/DELIVERY.json",
+    "pages": 170,
+    "appendix": [
+      165
+    ],
+    "index": [
+      166,
+      169
+    ]
+  }
+}

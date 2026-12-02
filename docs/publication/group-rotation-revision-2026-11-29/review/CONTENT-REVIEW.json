@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-29",
+  "reviewer": "Independent AI consistency reviewer",
+  "status": "Explanation components pass independent content, diagram, layout and bounded approved-photo comparison; in-guide shungiku exception confirmed by root on the rebased guide override",
+  "scope": "Implementation of John's authorised seven growing groups and four rotation groups; not reapproval of the chosen scheme or new prose",
+  "inspected": [
+    "hackriculture-data/growing_rotation.json",
+    "hackriculture-data/vegetable_groups.json",
+    "explanation/copy.json, first complete draft",
+    "Previous 170-page candidate: Oriental Leaves 68\u201369, Rotation & planning 142\u2013143, Greenhouses 163",
+    "Canonical tomato_greenhouse, cucumber_greenhouse, oriental_leaves, spinach and artichoke_jerusalem records through readRecord",
+    "John's manuscript lines 870\u2013925",
+    "Existing grouping-research EVIDENCE.json"
+  ],
+  "findings": [
+    {
+      "id": "mapping",
+      "status": "pass_on_reading",
+      "detail": "The seven groups cover the intended 44 guide identities, with both tomato and both cucumber guides retained. Related annual families remain in the same rotation group. Shared grouping tests are owned by the data agent and were not redundantly rerun."
+    },
+    {
+      "id": "mixed_guides",
+      "status": "pass_in_explanation_copy",
+      "detail": "Shungiku is explicitly assigned to rotation group 4 despite most Oriental Leaves being brassicas in group 2. New Zealand spinach is distinguished botanically while all spinach selections remain group 4. Sweetcorn is explicitly a grass; the shared growing group is practical."
+    },
+    {
+      "id": "oriental_guide_exception",
+      "status": "resolved_root_verified",
+      "detail": "Root inspected finalfolio60 and then its dot-corrected rebased override. Native9pt note reads: Rotation groups: brassica leaves 2; shungiku 4. See Appendix. It fits clear of hero/title/introduction; original text and four image streams retained, Appendix link targets166. OverrideSHA256 cc7c3a8aae829eb21510f07e265cbf02bba0b5304b6c7b771885aa7f544dd5a7."
+    },
+    {
+      "id": "succession",
+      "status": "pass_in_explanation_copy",
+      "detail": "The broad-bean/kale example retains existing advice and explicitly records both families within one calendar year. The copy does not treat a second harvest as another rotation year."
+    },
+    {
+      "id": "four_year_example",
+      "status": "pass_rendered",
+      "detail": "Both rendered matrices advance each bed through 1, 2, 3, 4 then repeat; photo examples are correctly labelled groups 1, 2 and 4. Unsupported caption arrows were replaced by clear words."
+    },
+    {
+      "id": "greenhouse_action",
+      "status": "resolved",
+      "detail": "Final copy gives the supported containers-with-fresh-compost option directly, keeps border records and explains that moving a container does not change its compost history."
+    },
+    {
+      "id": "limits_and_flexibility",
+      "status": "pass_in_explanation_copy",
+      "detail": "Perennials and mushroom cultivation remain outside the annual cycle. Unequal beds, crop clearing dates, site histories and persistent disease are acknowledged without claiming the four-year example cures infected soil. John's flexible small-patch approach is retained."
+    },
+    {
+      "id": "final_page_fit",
+      "status": "pass_after_revision",
+      "detail": "First Appendix167 render overflowed; corrected167 uses a compact legend and fits all text above the source and footer.143 now has a clear gap between its orange panel and Appendix reference.142 shows all seven swatches."
+    },
+    {
+      "id": "approved_photo_appearance",
+      "status": "resolved_by_source_restoration",
+      "detail": "Bounded comparison of final143 with the previous candidate confirms restored close crop-focused broad-bean and winter-kale photographs.142 pea/cabbage/carrot photographs were also compared with the previous candidate and retain their approved visible compositions. No photograph regrading or new artwork was requested by this review."
+    }
+  ],
+  "canonical_or_builder_edits": false,
+  "author_approval_claimed": false,
+  "visual_review": {
+    "initial": [
+      "Spread142\u2013143",
+      "Appendix165",
+      "Spread166\u2013167"
+    ],
+    "corrected": [
+      "Spread142\u2013143",
+      "Appendix167",
+      "Final Rotation143 after approved-photo restoration"
+    ],
+    "coverage": "All five explanation pages and their actual facing spreads. Rechecked only changed142/143/167 after correction, then bounded142\u2013143 photograph comparison.",
+    "source_comparisons": [
+      "Previous-candidate142 rendered for comparison",
+      "Previous-candidate143 provided by root"
+    ]
+  },
+  "reviewed_components": [
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Vegetable-Guru-Rotation-and-Planning.pdf",
+      "sha256": "2d211edb400492b58f58d1b720ffe8540e2571ef623d120b72c33ffc950020fc",
+      "pages": 2
+    },
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Vegetable-Guru-Appendix-Groups-and-Rotation.pdf",
+      "sha256": "b098e891943d720018108e66f1d3093f7d811ed75213222e719e2ecc89ea029e",
+      "pages": 3
+    },
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Vegetable-Guru-Growing-Groups-Five-Page-Review.pdf",
+      "sha256": "80b8426b69db422efea2f7083241deffc34522afb8171dec648d3e29720b6f21",
+      "pages": 5
+    }
+  ],
+  "reviewed_page_hashes": [
+    {
+      "folio": 142,
+      "sha256": "0599036d612d0e539a919867f6a89225c6b1ae1cee08b84cb1afb81ed6e1023e"
+    },
+    {
+      "folio": 143,
+      "sha256": "911cb83770a696c5798a781a4ab7499f970456a3a713c4841a15954d585161b9"
+    },
+    {
+      "folio": 165,
+      "sha256": "ce5dc879564d7ba30b2e12a75ae58c4cc74b7e447b6212ffc5d960ac24013339"
+    },
+    {
+      "folio": 166,
+      "sha256": "8fb5e2c83a2e5328b8c8daf496ab8f97858bbc7a3f73da3cf18d8c4e9cf98656"
+    },
+    {
+      "folio": 167,
+      "sha256": "731233e770eb388aa789d227891da137179e72c0cd22519d6cdd60d36383d405"
+    }
+  ]
+}

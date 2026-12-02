@@ -1,0 +1,139 @@
+{
+  "checked_on": "2026-12-01",
+  "supplier": "Mixam UK PrintLink",
+  "source_url": "https://mixam.co.uk/publisher-hub/build",
+  "access": "Authenticated browser after John logged in manually",
+  "evidence_method": "Visible selected configuration controls and settled Price per copy output; observed after asynchronous recalculation completed. No Create Product action.",
+  "currency": "GBP",
+  "scope": "Paperback POD quote investigation, not an order or an approval to change book size/files",
+  "book_baseline": {
+    "interior_pages": 170,
+    "trim_mm": [
+      185,
+      240
+    ],
+    "interior_gsm": 150,
+    "cover_gsm": 250,
+    "bookvault_print_gbp": 6.37
+  },
+  "quotes": [
+    {
+      "id": "reading-standard",
+      "category": "Paperback Reading Books",
+      "price_per_copy_gbp": 11.5,
+      "interior_pages": 172,
+      "trim_mm": [
+        189,
+        246
+      ],
+      "size_name": "Crown Quarto",
+      "interior": "90gsm silk coated, full colour",
+      "cover": "240gsm silk, colour outside, matt lamination",
+      "binding": "Perfect (PUR)",
+      "press": "Canon ColorStream 6700",
+      "supplier_quality_label": "Standard Quality Inkjet Printing"
+    },
+    {
+      "id": "photo-130",
+      "category": "Paperback Photo Books",
+      "price_per_copy_gbp": 14.0,
+      "interior_pages": 172,
+      "trim_mm": [
+        178,
+        254
+      ],
+      "size_name": "Executive",
+      "interior": "130gsm silk coated, full colour",
+      "cover": "250gsm silk, colour outside only, matt lamination",
+      "binding": "Perfect (PUR)",
+      "press": "Canon ProStream 1000",
+      "supplier_quality_label": "High Quality Inkjet Printing"
+    },
+    {
+      "id": "illustrated-170",
+      "category": "Paperback Cookbooks and Paperback Photo Books",
+      "price_per_copy_gbp": 15.0,
+      "interior_pages": 172,
+      "trim_mm": [
+        178,
+        254
+      ],
+      "size_name": "Executive",
+      "interior": "170gsm silk coated, full colour",
+      "cover": "250gsm silk, colour outside only, matt lamination",
+      "binding": "Perfect (PUR)",
+      "press": "Canon ProStream 1000",
+      "supplier_quality_label": "High Quality Inkjet Printing",
+      "cross_check": "Same settled £15.00 displayed in both Cookbook and Photo Book routes."
+    }
+  ],
+  "limitations": [
+    "Price per copy is the displayed production figure; delivery was not quoted and checkout/tax breakdown was not reached.",
+    "Exact 185 × 240mm was not offered in the checked POD size menus; custom trim was not offered.",
+    "Page slider steps by four, so 172 is the nearest count retaining all 170 current pages. Two blank pages would be needed; none were added to publication files.",
+    "Current 150gsm coated interior was not offered. Reading Books coated option was 90gsm silk; illustrated routes offered 130, 170 or 200gsm.",
+    "No 300gsm/350gsm cover or anti-scuff laminate was offered in the checked paperback POD routes. This is not a claim about every bespoke Mixam service.",
+    "Return-policy conflict from the earlier public research remains unresolved; no supplier enquiry sent."
+  ],
+  "cover_options_observed": {
+    "reading_books": {
+      "coated_gsm": [
+        240
+      ],
+      "lamination": [
+        "Matt",
+        "Gloss"
+      ]
+    },
+    "cookbooks": {
+      "coated_gsm": [
+        200,
+        250
+      ],
+      "uncoated_gsm": [
+        200,
+        250
+      ],
+      "coated_finishes": [
+        "None",
+        "Matt Lamination",
+        "Gloss Lamination"
+      ],
+      "uncoated_lamination": "Unavailable; confirmed by disabled controls and site alert"
+    },
+    "photo_books": {
+      "coated_gsm": [
+        200,
+        250
+      ],
+      "coated_finishes": [
+        "None",
+        "Matt Lamination",
+        "Gloss Lamination"
+      ]
+    }
+  },
+  "profile_saved": {
+    "reason": "Required to unlock Build & Publish after successful login",
+    "author_type": [
+      "Independent Author"
+    ],
+    "planned_products": [
+      "Reading Books"
+    ],
+    "sales_channels": [
+      "PrintLink shareable link"
+    ],
+    "purchase_notification_email": false,
+    "optional_preferences": "Left unset"
+  },
+  "actions_not_taken": [
+    "No payment/payout setup",
+    "No book product created or published",
+    "No file upload or adaptation",
+    "No order/payment",
+    "No supplier message"
+  ],
+  "conclusion": "Online POD pricing is now obtained, but the heavier-cover lead is not supported by the checked configurators. Reading Books uses a lighter cover than Bookvault; the illustrated routes offer the same nominal maximum 250gsm. Prices are higher and the quoted formats require both a trim change and two extra interior pages.",
+  "remaining_possible_enquiry": "Ask Mixam whether any bespoke 300/350gsm paperback option can be fulfilled through PrintLink, plus written returns terms, only if John wishes to pursue it."
+}

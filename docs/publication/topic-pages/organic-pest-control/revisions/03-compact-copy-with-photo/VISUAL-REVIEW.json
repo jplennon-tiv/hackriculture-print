@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-29",
+  "revision": 3,
+  "status": "Assistant visual checks complete; not author approval",
+  "reviewed": [
+    "Both complete PDF page renders",
+    "Restored uncropped 1920 x 1080 photo and original caption at original 56 x 31.5 mm placement",
+    "Normal body and introduction fonts retained",
+    "No clipped text, overlaps or footer collision",
+    "Aphid/fencing copy identical to revision 2"
+  ],
+  "limitations": [
+    "Single-page trial; final folio/parity and facing spread remain for assembly"
+  ],
+  "editions": [
+    {
+      "units": "imperial",
+      "sha256": "7269572a84fec7b418c72b964cfcc33d54806fac924837c186e8bbbcb79863b0",
+      "pages": 1
+    },
+    {
+      "units": "metric",
+      "sha256": "67a5fe65eb30796708d03570a864b0b3d62bea236b07e90b63a0dcdc2da94635",
+      "pages": 1
+    }
+  ]
+}

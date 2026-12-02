@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "description": "Approved additional pages awaiting the next coordinated full-book assembly. Existing accepted edition files remain the baseline.",
+  "additions": [
+    {
+      "id": "technique:organic-pest-control",
+      "title": "Organic pest control",
+      "integration_record": "docs/publication/topic-pages/organic-pest-control/INTEGRATION.json",
+      "approval": "docs/publication/topic-pages/organic-pest-control/APPROVAL.json",
+      "insert_after": "technique:watering",
+      "insert_before": "technique:greenhouse-choose",
+      "physical_pages": 1
+    }
+  ]
+}

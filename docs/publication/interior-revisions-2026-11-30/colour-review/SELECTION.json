@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-30",
+  "author_instruction": "Thanks. I prefer colour 8 for Roots & Onions, and 9 for Perennials & Mushrooms. Potato & Tomato family I would prefer in colour 5 than its current 3.",
+  "followup": "Please show me how these new palettes will affect the Troubles pages.",
+  "status": "author accepted colours for next refresh after reviewing Troubles proof; no live installation",
+  "selections": [
+    {
+      "id": "peas-beans",
+      "group": "Peas & Beans",
+      "option": 1,
+      "status": "accepted-for-next-refresh"
+    },
+    {
+      "id": "brassicas",
+      "group": "Brassicas",
+      "option": 2,
+      "status": "accepted-for-next-refresh"
+    },
+    {
+      "id": "potato-tomato",
+      "group": "Potato & Tomato Family",
+      "option": 5,
+      "status": "accepted-for-next-refresh"
+    },
+    {
+      "id": "cucurbits-sweetcorn",
+      "group": "Cucumbers, Squash & Sweetcorn",
+      "option": 4,
+      "status": "accepted-for-next-refresh"
+    },
+    {
+      "id": "roots-onions",
+      "group": "Roots & Onions",
+      "option": 8,
+      "status": "accepted-for-next-refresh"
+    },
+    {
+      "id": "salads-leaves",
+      "group": "Salads & Leafy Crops",
+      "option": 6,
+      "status": "accepted-for-next-refresh"
+    },
+    {
+      "id": "perennials-mushrooms",
+      "group": "Perennials & Mushrooms",
+      "option": 9,
+      "status": "accepted-for-next-refresh"
+    }
+  ],
+  "palette": "STAGED-PALETTES.json",
+  "reference_review_sha256": "0ed2362db35d2be478cc74ecdb1366654ffa11f59c06883069b5e2870d3efa8f",
+  "live_palette_changed": false,
+  "full_book_rebuilt": false,
+  "notes": [
+    "All canonical category ids/labels retained.",
+    "Options 5, 8 and 9 copied with forest body ink; former option identities are not category assignments.",
+    "Perennials & Mushrooms has no dedicated Troubles section.",
+    "The original STAGED-PALETTES notes are preserved as dated provenance; this acceptance supersedes their earlier proposed/selected status without changing any colour token."
+  ],
+  "focused_proof": "../troubles-colour-proof/DELIVERY.json",
+  "acceptance": {
+    "date": "2026-11-30",
+    "quote": "These colours look good - thanks. Next are detail changes under my instruction - is it ok now to change the Effort Level back down to Extra High?",
+    "scope": "Accept the staged colour treatment for the next requested refresh; no full rebuild authorised.",
+    "proof_sha256": "78232947b75e5e40ab89f47736877f09a5b588910727753120faecaec4c88a1b"
+  }
+}

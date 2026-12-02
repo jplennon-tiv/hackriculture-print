@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "status": "FAILED_AT_SERVICE_DISCOVERY",
+  "local_files_ready": true,
+  "helper": "library_upload.py (fresh prepared-upload helper bundle)",
+  "attempts": 1,
+  "batch_order": [
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Vegetable-Guru-Growing-Groups-Five-Page-Review.pdf",
+      "bytes": 34136282,
+      "sha256": "80b8426b69db422efea2f7083241deffc34522afb8171dec648d3e29720b6f21"
+    },
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/Vegetable-Guru-Interior-Seven-Groups-2026-11-29-Browsing.pdf",
+      "bytes": 78095271,
+      "sha256": "5affa03dcf9af8309dbcac8db8cfe53085e50bfd2be91f0577b7d647f4bfcc87"
+    },
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/Vegetable-Guru-Interior-Seven-Groups-2026-11-29.pdf",
+      "bytes": 209272192,
+      "sha256": "ff4d90cf9b883231a8e49a84f2207a630cb130628a0a0bb7e8d4ebdf9d109a5b"
+    }
+  ],
+  "exit_code": 1,
+  "error": "library upload failed: hosted apps tools/list request failed: DNS",
+  "library_ids_returned": [],
+  "fallback_upload_attempted": false,
+  "next_step": "Use local project files; a future online delivery can retry after connection recovery. No old online item represents this candidate."
+}

@@ -1,0 +1,221 @@
+{
+  "status": "Staged changes and focused proofs ready; complete-book refresh not requested",
+  "review_candidate_to_restored_guide_folios": {
+    "86": 8,
+    "87": 9,
+    "88": 10,
+    "89": 11,
+    "90": 12,
+    "91": 13,
+    "8": 14,
+    "9": 15,
+    "10": 16,
+    "11": 17,
+    "12": 18,
+    "13": 19,
+    "14": 20,
+    "15": 21,
+    "16": 22,
+    "17": 23,
+    "18": 24,
+    "19": 25,
+    "20": 26,
+    "21": 27,
+    "22": 28,
+    "23": 29,
+    "24": 30,
+    "25": 31,
+    "26": 32,
+    "27": 33,
+    "28": 34,
+    "29": 35,
+    "30": 36,
+    "31": 37,
+    "32": 38,
+    "33": 39,
+    "34": 40,
+    "35": 41,
+    "36": 42,
+    "37": 43,
+    "38": 44,
+    "39": 45,
+    "40": 46,
+    "41": 47,
+    "42": 48,
+    "43": 49,
+    "44": 50,
+    "45": 51,
+    "46": 52,
+    "47": 53,
+    "48": 54,
+    "49": 55,
+    "50": 56,
+    "51": 57,
+    "52": 58,
+    "53": 59,
+    "54": 60,
+    "55": 61,
+    "56": 62,
+    "57": 63,
+    "92": 64,
+    "93": 65,
+    "58": 66,
+    "59": 67,
+    "60": 68,
+    "61": 69,
+    "62": 70,
+    "63": 71,
+    "64": 72,
+    "65": 73,
+    "66": 74,
+    "67": 75,
+    "68": 76,
+    "69": 77,
+    "94": 78,
+    "95": 79,
+    "70": 80,
+    "71": 81,
+    "72": 82,
+    "73": 83,
+    "74": 84,
+    "75": 85,
+    "76": 86,
+    "77": 87,
+    "78": 88,
+    "79": 89,
+    "80": 90,
+    "81": 91,
+    "82": 92,
+    "83": 93,
+    "84": 94,
+    "85": 95
+  },
+  "guide_pairs": 44,
+  "guide_span": [
+    8,
+    95
+  ],
+  "guide_section_page_count_change": 0,
+  "remove_navigation_subsections": [
+    "Annual crops",
+    "Annual crops continued",
+    "Perennials & mushrooms"
+  ],
+  "retain_category": "Perennials & Mushrooms",
+  "printed_reference_updates": [
+    {
+      "location": "Rotation & planning",
+      "crop": "Kale",
+      "review": [
+        50,
+        51
+      ],
+      "restored": [
+        56,
+        57
+      ]
+    },
+    {
+      "location": "Greenhouse no-dig beds and seasons",
+      "crop": "Lettuce",
+      "review": [
+        56,
+        57
+      ],
+      "restored": [
+        62,
+        63
+      ]
+    },
+    {
+      "location": "Greenhouse no-dig beds and seasons",
+      "crop": "Oriental Leaves",
+      "review": [
+        60,
+        61
+      ],
+      "restored": [
+        68,
+        69
+      ]
+    }
+  ],
+  "index": "Remap all crop references and bold main ranges with this guide map. Remove the obsolete86–95 subsection reference; retain the Perennials & mushrooms category/index reference to its explanation wherever that explanation lands.",
+  "bookmarks": "One Vegetable Guides parent with all44 guides in A–Z order; no annual/perennial subsection bookmarks.",
+  "links": "Remap every guide source/destination and regenerate contents/divider/index link rectangles at refresh. Oriental Leaves note travels with its guide to68.",
+  "scope": "30-Nov A–Z, palette, rotation and one-page Appendix changes staged. Combine them only when John requests a complete refresh.",
+  "future_builder_adaptations": [
+    "Derive new build-body.py without group[subsection] provenance and without the obsolete Greenhouse baseline-to-split-order replacements.",
+    "When using the original313-entry A–Z index source, apply oldFolios→newFolios (identity here). reviewCandidateFolios→newFolios is only for29Nov candidate sources.",
+    "Replace the old perennials subsection range86–95 with only the retained category-explanation reference; no separate guide section remains.",
+    "At refresh, update remaining explanation Kale references/link destinations to56–57; use Lettuce62–63 and Oriental68–69; move Oriental note link source to68.",
+    "Update future assembler metadata/assertions/reports and changed-review bookmarks to one44-guide A–Z run. Do not mutate or blindly rerun frozen29Nov scripts.",
+    "Replace candidate165 with the one-page Appendix proof and omit166–167. Rebuild index166–169, finalblank170 and all links/bookmarks; use appendix-summary/INTEGRATION.json."
+  ],
+  "reuse_at_refresh": "The frozen29Nov palette component already contains all88 guide pages in original A–Z order with restored folios. Reuse those pages directly plus the existing Oriental Leaves override at68; no body repainting or guide-footer replacement is needed for this rollback.",
+  "rotation_component": {
+    "source": "rotation-planning/copy.json",
+    "builder": "rotation-planning/build.py",
+    "proof": "output/pdf/rotation-planning-restoration-2026-11-30/Vegetable-Guru-Rotation-Planning-Review.pdf",
+    "replace_folios": [
+      142,
+      143
+    ],
+    "append_pages": false,
+    "page_count_change": 0,
+    "kale_reference_already_restored": [
+      56,
+      57
+    ],
+    "appendix_reference_omitted": true,
+    "status": "review proof; use latest approved revision at next requested refresh"
+  },
+  "appendix_component": {
+    "date": "2026-11-30",
+    "status": "staged for next explicitly requested full-book refresh",
+    "review_pdf": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/appendix-summary-2026-11-30/Vegetable-Guru-Appendix-Review.pdf",
+    "review_pdf_sha256": "083603911504f6c884aab66c5bcef55c41dc6e8c5b818a5c4a61e99ab782e3ca",
+    "replace_candidate_folios": [
+      165
+    ],
+    "remove_candidate_folios": [
+      166,
+      167
+    ],
+    "retained_calendar_folio": 165,
+    "rotation_reference": [
+      142,
+      143
+    ],
+    "current_full_candidate_pages": 172,
+    "provisional_next_candidate_pages": 170,
+    "index_folio_mapping": {
+      "168": 166,
+      "169": 167,
+      "170": 168,
+      "171": 169
+    },
+    "final_blank_mapping": {
+      "172": 170
+    },
+    "parity_changes": false,
+    "full_book_rebuilt": false,
+    "no_category_or_rotation_mapping_change": true,
+    "source": "appendix-summary/copy.json",
+    "integration": "appendix-summary/INTEGRATION.json",
+    "revision": 2
+  },
+  "latest_integration": {
+    "status": "complete",
+    "date": "2026-11-30",
+    "receipt": "../interior-refresh-2026-11-30/DELIVERY.json",
+    "pages": 170,
+    "appendix": [
+      165
+    ],
+    "index": [
+      166,
+      169
+    ]
+  }
+}

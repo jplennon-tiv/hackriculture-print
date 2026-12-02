@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-29",
+  "status": "Assistant visual checks complete; not author approval",
+  "reference_pages": [
+    164,
+    168
+  ],
+  "reviewed": [
+    "Both entire final PDF pages at reading size",
+    "Fencing detail at larger size; final full-page labels checked",
+    "Normal native body sizes retained",
+    "No clipped text, image distortion or footer collision",
+    "Native number/unit pairs kept together"
+  ],
+  "limitations": [
+    "Single-page trial only",
+    "Final page number, parity, facing spread and contents/index not assembled",
+    "Video still can be replaced after content/layout review"
+  ],
+  "editions": [
+    {
+      "units": "imperial",
+      "sha256": "a922366db66d2997c7058ac6a38d91d0ac2e5745ad18ebb60fae9c95b71ecff7",
+      "pages": 1
+    },
+    {
+      "units": "metric",
+      "sha256": "8bacb0392414eda8baac1cec44fbe70ce00d2edb72b2fbfbdfe5d8c02cb0d3f8",
+      "pages": 1
+    }
+  ]
+}

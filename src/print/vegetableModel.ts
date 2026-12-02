@@ -242,7 +242,7 @@ export function vegetableModel(sourceVeg:Vegetable,key:string,system:UnitSystem,
     const keyRisksCount = 4;
 
     // ── Category colour palette ───────────────────────────────────────────────
-    const category=(veg as Vegetable & {category?:string}).category??'Other';
+    const category=(veg as Vegetable & {category?:string}).category??'Unassigned';
     const palette = familyPalette(category);
 
     const diff = difficultyInfo(veg.difficulty, palette.deep);

@@ -1,0 +1,488 @@
+{
+  "date": "2026-11-30",
+  "status": "REVIEW_ONLY_NO_SELECTION_APPLIED",
+  "old_palettes": [
+    {
+      "id": "roots",
+      "group": "Root Crops",
+      "name": "Harvest orange",
+      "accent": "#ff781f",
+      "deep": "#a44007",
+      "soft": "#ffe1b7",
+      "wash": "#fff0dc",
+      "note": "Closest to the approved carrot reference and cover C.",
+      "ink": "#173e2c",
+      "dark": "#064d32",
+      "paper": "#fff8e9"
+    },
+    {
+      "id": "brassicas",
+      "group": "Brassicas",
+      "name": "Cabbage green",
+      "accent": "#56834a",
+      "deep": "#386337",
+      "soft": "#dce6cc",
+      "wash": "#eff2e4",
+      "note": "A substantial leaf green, distinct from the lighter pea palette.",
+      "ink": "#263d28",
+      "dark": "#284b2e",
+      "paper": "#fff8e9"
+    },
+    {
+      "id": "legumes",
+      "group": "Peas & Beans",
+      "name": "Pea green",
+      "accent": "#819539",
+      "deep": "#586d2d",
+      "soft": "#e3e9be",
+      "wash": "#f0f2dd",
+      "note": "Fresher yellow-green, drawn from the pea pod on cover C.",
+      "ink": "#323d25",
+      "dark": "#3e502b",
+      "paper": "#fff8e9"
+    },
+    {
+      "id": "salads",
+      "group": "Salads & Leaves",
+      "name": "Fresh jade",
+      "accent": "#488663",
+      "deep": "#2e694e",
+      "soft": "#d9e7d5",
+      "wash": "#edf3e7",
+      "note": "Soft leaf-green paper removes the yellow-cream contrast. Coordinated sage and deep leafy greens stay unchanged for a fair comparison.",
+      "ink": "#273d31",
+      "dark": "#28513d",
+      "paper": "#f4f7ed"
+    },
+    {
+      "id": "onions",
+      "group": "Onion Family",
+      "name": "Onion plum",
+      "accent": "#955b77",
+      "deep": "#754359",
+      "soft": "#e8dce3",
+      "wash": "#f3ebee",
+      "note": "Pale rose-white paper under warm plum and aubergine. Switch to cream to judge the background alone.",
+      "ink": "#3f303b",
+      "dark": "#503546",
+      "paper": "#faf3f6"
+    },
+    {
+      "id": "fruiting",
+      "group": "Fruiting Crops",
+      "name": "Tomato coral",
+      "accent": "#cb6147",
+      "deep": "#a34332",
+      "soft": "#f2dacc",
+      "wash": "#faede2",
+      "note": "Warmer and brighter than the old red, with peach-coral supporting fields.",
+      "ink": "#482f28",
+      "dark": "#61382d",
+      "paper": "#fff8e9"
+    },
+    {
+      "id": "stalks",
+      "group": "Stalks & Shoots",
+      "name": "Garden teal",
+      "accent": "#4b8b83",
+      "deep": "#316c65",
+      "soft": "#d9e8df",
+      "wash": "#edf3e9",
+      "note": "Very pale green-grey paper supports the muted green-teal palette without a yellow-cream clash.",
+      "ink": "#2a3d37",
+      "dark": "#30554b",
+      "paper": "#f1f6f2"
+    },
+    {
+      "id": "other",
+      "group": "Other",
+      "name": "Warm earth",
+      "accent": "#ad8454",
+      "deep": "#795834",
+      "soft": "#e9ddc7",
+      "wash": "#f3eddf",
+      "note": "A warm mushroom/soil neutral; the current group contains Mushroom.",
+      "ink": "#3f3528",
+      "dark": "#564732",
+      "paper": "#fff8e9"
+    }
+  ],
+  "current_palettes": [
+    {
+      "id": "peas-beans",
+      "group": "Peas & Beans",
+      "name": "Pea olive",
+      "accent": "#819539",
+      "deep": "#586d2d",
+      "soft": "#e3e9be",
+      "wash": "#f0f2dd",
+      "ink": "#173e2c",
+      "dark": "#064d32",
+      "paper": "#fff8e9",
+      "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+    },
+    {
+      "id": "brassicas",
+      "group": "Brassicas",
+      "name": "Cabbage green",
+      "accent": "#56834a",
+      "deep": "#386337",
+      "soft": "#dce6cc",
+      "wash": "#eff2e4",
+      "ink": "#173e2c",
+      "dark": "#064d32",
+      "paper": "#fff8e9",
+      "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+    },
+    {
+      "id": "potato-tomato",
+      "group": "Potato & Tomato Family",
+      "name": "Tomato coral",
+      "accent": "#cb6147",
+      "deep": "#a34332",
+      "soft": "#f2dacc",
+      "wash": "#faede2",
+      "ink": "#173e2c",
+      "dark": "#064d32",
+      "paper": "#fff8e9",
+      "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+    },
+    {
+      "id": "cucurbits-sweetcorn",
+      "group": "Cucumbers, Squash & Sweetcorn",
+      "name": "Squash ochre",
+      "accent": "#bd8b25",
+      "deep": "#8a620f",
+      "soft": "#efdfb2",
+      "wash": "#f8efd6",
+      "ink": "#173e2c",
+      "dark": "#064d32",
+      "paper": "#fff8e9",
+      "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+    },
+    {
+      "id": "roots-onions",
+      "group": "Roots & Onions",
+      "name": "Harvest orange",
+      "accent": "#ff781f",
+      "deep": "#a44007",
+      "soft": "#ffe1b7",
+      "wash": "#fff0dc",
+      "ink": "#173e2c",
+      "dark": "#064d32",
+      "paper": "#fff8e9",
+      "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+    },
+    {
+      "id": "salads-leaves",
+      "group": "Salads & Leafy Crops",
+      "name": "Leaf teal",
+      "accent": "#3f8981",
+      "deep": "#236b68",
+      "soft": "#d5e8df",
+      "wash": "#eaf3ec",
+      "ink": "#173e2c",
+      "dark": "#064d32",
+      "paper": "#fff8e9",
+      "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+    },
+    {
+      "id": "perennials-mushrooms",
+      "group": "Perennials & Mushrooms",
+      "name": "Garden slate",
+      "accent": "#7189a5",
+      "deep": "#4b607d",
+      "soft": "#dce3ec",
+      "wash": "#edf0f5",
+      "ink": "#173e2c",
+      "dark": "#064d32",
+      "paper": "#fff8e9",
+      "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+    }
+  ],
+  "options": [
+    {
+      "number": 1,
+      "theme": {
+        "id": "peas-beans",
+        "group": "Peas & Beans",
+        "name": "Pea olive",
+        "accent": "#819539",
+        "deep": "#586d2d",
+        "soft": "#e3e9be",
+        "wash": "#f0f2dd",
+        "ink": "#173e2c",
+        "dark": "#064d32",
+        "paper": "#f2f5e3",
+        "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+      },
+      "label": "Pale olive",
+      "scope": "Existing new accent/panel colours; only the page paper changes."
+    },
+    {
+      "number": 2,
+      "theme": {
+        "id": "brassicas",
+        "group": "Brassicas",
+        "name": "Cabbage green",
+        "accent": "#56834a",
+        "deep": "#386337",
+        "soft": "#dce6cc",
+        "wash": "#eff2e4",
+        "ink": "#173e2c",
+        "dark": "#064d32",
+        "paper": "#edf3e8",
+        "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+      },
+      "label": "Pale leaf green",
+      "scope": "Existing new accent/panel colours; only the page paper changes."
+    },
+    {
+      "number": 3,
+      "theme": {
+        "id": "potato-tomato",
+        "group": "Potato & Tomato Family",
+        "name": "Tomato coral",
+        "accent": "#cb6147",
+        "deep": "#a34332",
+        "soft": "#f2dacc",
+        "wash": "#faede2",
+        "ink": "#173e2c",
+        "dark": "#064d32",
+        "paper": "#fbefe8",
+        "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+      },
+      "label": "Soft peach",
+      "scope": "Existing new accent/panel colours; only the page paper changes."
+    },
+    {
+      "number": 4,
+      "theme": {
+        "id": "cucurbits-sweetcorn",
+        "group": "Cucumbers, Squash & Sweetcorn",
+        "name": "Squash ochre",
+        "accent": "#bd8b25",
+        "deep": "#8a620f",
+        "soft": "#efdfb2",
+        "wash": "#f8efd6",
+        "ink": "#173e2c",
+        "dark": "#064d32",
+        "paper": "#fcf4df",
+        "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+      },
+      "label": "Pale straw",
+      "scope": "Existing new accent/panel colours; only the page paper changes."
+    },
+    {
+      "number": 5,
+      "theme": {
+        "id": "roots-onions",
+        "group": "Roots & Onions",
+        "name": "Harvest orange",
+        "accent": "#ff781f",
+        "deep": "#a44007",
+        "soft": "#ffe1b7",
+        "wash": "#fff0dc",
+        "ink": "#173e2c",
+        "dark": "#064d32",
+        "paper": "#fff2e3",
+        "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+      },
+      "label": "Pale apricot",
+      "scope": "Existing new accent/panel colours; only the page paper changes."
+    },
+    {
+      "number": 6,
+      "theme": {
+        "id": "salads-leaves",
+        "group": "Salads & Leafy Crops",
+        "name": "Leaf teal",
+        "accent": "#3f8981",
+        "deep": "#236b68",
+        "soft": "#d5e8df",
+        "wash": "#eaf3ec",
+        "ink": "#173e2c",
+        "dark": "#064d32",
+        "paper": "#f1f6f2",
+        "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+      },
+      "label": "Cool green-grey",
+      "scope": "Existing new accent/panel colours; only the page paper changes."
+    },
+    {
+      "number": 7,
+      "theme": {
+        "id": "perennials-mushrooms",
+        "group": "Perennials & Mushrooms",
+        "name": "Garden slate",
+        "accent": "#7189a5",
+        "deep": "#4b607d",
+        "soft": "#dce3ec",
+        "wash": "#edf0f5",
+        "ink": "#173e2c",
+        "dark": "#064d32",
+        "paper": "#f0f3f7",
+        "note": "29 November 2026 working seven-group palette; page styling awaiting author review."
+      },
+      "label": "Blue-grey",
+      "scope": "Existing new accent/panel colours; only the page paper changes."
+    },
+    {
+      "number": 8,
+      "theme": {
+        "id": "onions",
+        "group": "Roots & Onions",
+        "name": "Onion plum",
+        "accent": "#955b77",
+        "deep": "#754359",
+        "soft": "#e8dce3",
+        "wash": "#f3ebee",
+        "note": "Pale rose-white paper under warm plum and aubergine. Switch to cream to judge the background alone.",
+        "ink": "#173e2c",
+        "dark": "#503546",
+        "paper": "#faf3f6"
+      },
+      "label": "Onion plum with forest text",
+      "scope": "Alternative to 5: old onion heading/panel palette and rose-white paper, with forest body text."
+    },
+    {
+      "number": 9,
+      "theme": {
+        "id": "other",
+        "group": "Perennials & Mushrooms",
+        "name": "Warm earth",
+        "accent": "#ad8454",
+        "deep": "#795834",
+        "soft": "#e9ddc7",
+        "wash": "#f3eddf",
+        "note": "A warm mushroom/soil neutral; the current group contains Mushroom.",
+        "ink": "#173e2c",
+        "dark": "#564732",
+        "paper": "#f6f0e7"
+      },
+      "label": "Alternative to 7: warm earth",
+      "scope": "Alternative heading/panel palette and oatmeal paper."
+    }
+  ],
+  "actual_page_pairs": [
+    {
+      "crop": "Garlic",
+      "old_folio": 54,
+      "new_folio": 48,
+      "old": "Onion Family • plum with rose-white paper",
+      "new": "Roots & Onions • orange with cream paper",
+      "note": "The orange headings now sit beside the retained plum calendar.",
+      "old_paper_rgb": "#f6f0f2",
+      "new_paper_rgb": "#fff8e9"
+    },
+    {
+      "crop": "Lettuce",
+      "old_folio": 62,
+      "new_folio": 56,
+      "old": "Salads & Leaves • jade with pale sage paper",
+      "new": "Salads & Leafy Crops • teal with cream paper",
+      "note": "The earlier green-tinted page has become cream.",
+      "old_paper_rgb": "#f0f4e8",
+      "new_paper_rgb": "#fff8e9"
+    },
+    {
+      "crop": "Asparagus",
+      "old_folio": 12,
+      "new_folio": 90,
+      "old": "Stalks & Shoots • teal with green-grey paper",
+      "new": "Perennials & Mushrooms • slate with cream paper",
+      "note": "The category and paper changed; the original teal calendar remains.",
+      "old_paper_rgb": "#ebf3ee",
+      "new_paper_rgb": "#fff8e9"
+    }
+  ],
+  "protected_inputs": {
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/group-rotation-revision-2026-11-29/palette/PRIOR-PALETTES.json": "e4c1dbb5d9d77a0060d518d4c751ec23f7282e6b89ea2d05ebe2c451812bc4df",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/src/print/familyThemes.json": "34b9742c6cfa5f2276b4547c53db08e43c94eaedd495d2049b4b03b8d86b77a7",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/interior-refresh-2026-11-29/Vegetable-Guru-Interior-Refresh-2026-11-29.pdf": "b7406140e4ad2e4032704c6a42186c5f96f105bb8a12fdbf7cf46c1e88d3bd8d",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/Vegetable-Guru-Interior-Seven-Groups-2026-11-29.pdf": "ff4d90cf9b883231a8e49a84f2207a630cb130628a0a0bb7e8d4ebdf9d109a5b"
+  },
+  "checks": {
+    "pages": 5,
+    "source_files_unchanged": true,
+    "book_rebuilt": false,
+    "live_palette_modified": false,
+    "option_contrast": [
+      {
+        "option": 1,
+        "body_on_paper": 10.75324733740044,
+        "heading_on_paper": 5.204427553341302,
+        "body_on_panel": 9.458962539850038,
+        "heading_on_panel": 9.458962539850038
+      },
+      {
+        "option": 2,
+        "body_on_paper": 10.549347266901455,
+        "heading_on_paper": 6.178872523443888,
+        "body_on_panel": 9.214047442048653,
+        "heading_on_panel": 9.214047442048653
+      },
+      {
+        "option": 3,
+        "body_on_paper": 10.56484511097439,
+        "heading_on_paper": 5.464607074465057,
+        "body_on_panel": 8.897423699177045,
+        "heading_on_panel": 8.897423699177045
+      },
+      {
+        "option": 4,
+        "body_on_paper": 10.86635732455277,
+        "heading_on_paper": 4.992640043983334,
+        "body_on_panel": 9.00648412339396,
+        "heading_on_panel": 9.00648412339396
+      },
+      {
+        "option": 5,
+        "body_on_paper": 10.81933694878473,
+        "heading_on_paper": 5.7503682675366985,
+        "body_on_panel": 9.481995013722035,
+        "heading_on_panel": 9.481995013722035
+      },
+      {
+        "option": 6,
+        "body_on_paper": 10.900251696620991,
+        "heading_on_paper": 5.691205752019611,
+        "body_on_panel": 9.329626628470093,
+        "heading_on_panel": 9.329626628470093
+      },
+      {
+        "option": 7,
+        "body_on_paper": 10.70939995398537,
+        "heading_on_paper": 5.772874333958294,
+        "body_on_panel": 9.218705819007326,
+        "heading_on_panel": 9.218705819007326
+      },
+      {
+        "option": 8,
+        "body_on_paper": 10.906595843463817,
+        "heading_on_paper": 7.107756396332145,
+        "body_on_panel": 8.95515493478646,
+        "heading_on_panel": 8.95515493478646
+      },
+      {
+        "option": 9,
+        "body_on_paper": 10.521038866306538,
+        "heading_on_paper": 5.68872213892777,
+        "body_on_panel": 8.872492653856092,
+        "heading_on_panel": 8.872492653856092
+      }
+    ],
+    "panel_caption_ink": "Common forest ink used in option panels. The unchanged ochre deep colour has 4.14:1 contrast on its soft panel; review smaller text when implementing a selected palette.",
+    "visual_review": "Passed: all five pages inspected for clipping, placement, labels and before/after accuracy; final option-board wording refinements checked."
+  },
+  "pdf": {
+    "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/colour-review-2026-11-30/Vegetable-Guru-Category-Colour-Review.pdf",
+    "sha256": "7ed56b100c834f0d003815709f6c7e34d261bbf801bcbb4b3a1b51ae8e6f8b1e",
+    "bytes": 2350879
+  },
+  "preview_paths": [
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/colour-review-2026-11-30/01-old-and-new-palettes.png",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/colour-review-2026-11-30/02-tinted-paper-options.png",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/colour-review-2026-11-30/03-actual-page-comparison.png"
+  ]
+}

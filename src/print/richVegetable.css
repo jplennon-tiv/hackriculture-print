@@ -55,6 +55,7 @@ body:has(.rich-print){margin:0;padding:0;background:white}
 .rich-print .measurements{border-color:var(--accent)}
 .rich-print .pests{margin:12px 0 0}
 .rich-print .pests thead{background:var(--deep)}
+.rich-print .pests tbody tr{border-bottom-color:color-mix(in srgb,var(--deep) 22%,var(--paper))}
 .rich-print .pests tbody tr:nth-child(even){background:var(--wash)}
 .rich-print .back>.tips{margin:12px 0 0;background:var(--soft);grid-template-columns:85px repeat(3,1fr);padding:10px 13px;gap:10px}
 .rich-print .back>.tips:has(>div:nth-of-type(4)){grid-template-columns:85px repeat(2,1fr)}

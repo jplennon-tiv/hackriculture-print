@@ -50,7 +50,7 @@ type Palette = {
     tableHeader: string;
 };
 const palettes = palettesJson as Record<string, Palette>;
-const DEFAULT_PALETTE: Palette = palettes["Root Crops"];
+const DEFAULT_PALETTE: Palette = palettes["Roots & Onions"];
 
 const QF_ICONS: Record<string, string> = {
     Sow: quickFactIconPath("sow"),

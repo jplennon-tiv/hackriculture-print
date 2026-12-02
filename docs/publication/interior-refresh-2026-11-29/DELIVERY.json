@@ -1,0 +1,61 @@
+{
+  "status": "complete candidate for author review; not promoted",
+  "date": "2026-11-29",
+  "edition": "Traditional measurements",
+  "pages": 170,
+  "deliverables": [
+    {
+      "role": "source-quality review candidate",
+      "path": "output/pdf/interior-refresh-2026-11-29/Vegetable-Guru-Interior-Refresh-2026-11-29.pdf",
+      "sha256": "b7406140e4ad2e4032704c6a42186c5f96f105bb8a12fdbf7cf46c1e88d3bd8d",
+      "bytes": 163778011
+    },
+    {
+      "role": "smaller browsing copy",
+      "path": "output/pdf/interior-refresh-2026-11-29/Vegetable-Guru-Interior-Refresh-2026-11-29-Browsing.pdf",
+      "sha256": "7357a9097c80cda7d758daeebf000fd7e3a597d4db333d2ae8ef5cb87b6f87a0",
+      "bytes": 57038741
+    }
+  ],
+  "pageMap": {
+    "troubles": "98\u2013138",
+    "techniquesDivider": 139,
+    "rotationAndPlanning": "142\u2013143",
+    "organicPestControl": 161,
+    "greenhouses": "162\u2013164",
+    "appendixDraft": 165,
+    "index": "166\u2013169",
+    "finalBlank": 170
+  },
+  "checks": {
+    "nativeTextMatchesSourcePages": 170,
+    "nativeImageStreamsMatchSourcePages": 170,
+    "independentBoundLayers": 33,
+    "liveLinks": 629,
+    "bookmarks": 88,
+    "indexEntries": 313,
+    "indexSeeReferences": 36,
+    "boldMainGuideRanges": 44,
+    "troubleEntries": 218,
+    "fixParagraphs": 215,
+    "mirroredMarginFlips": [
+      162,
+      163,
+      164
+    ],
+    "visualReview": "VISUAL-REVIEW.json"
+  },
+  "limitations": [
+    "Appendix page 165 remains a draft awaiting John\u2019s review.",
+    "The current 174-page official file and ordered Bookvault interior/cover are unchanged.",
+    "DPI/resolution uplift and colour/brightness assessment remain deferred until the physical proof is inspected, before another print upload.",
+    "Browsing copy resamples images only; use source-quality candidate for detailed artwork review.",
+    "No canonical data mutation, Git commit/push, paid generation, supplier upload or order."
+  ],
+  "handoverChangesNeeded": [
+    "Record both candidate PDF paths, hashes and current approval status.",
+    "Record the final 170-page candidate map and explicit Appendix draft status.",
+    "Keep approved pending-material receipts linked; do not mark full-book promotion complete until separately authorised.",
+    "Retain the existing deferred DPI and colour/brightness review task."
+  ]
+}

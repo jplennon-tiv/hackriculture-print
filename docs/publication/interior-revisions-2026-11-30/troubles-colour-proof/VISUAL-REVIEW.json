@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-30",
+  "status": "PASSED_FOCUSED_REVIEW",
+  "pdfSHA256": "78232947b75e5e40ab89f47736877f09a5b588910727753120faecaec4c88a1b",
+  "folios": [
+    98,
+    102,
+    104,
+    112,
+    113,
+    119,
+    121,
+    132
+  ],
+  "builderVisualReview": {
+    "initialContactSheets": "All8 pages inspected. Header strips on112/132 and card top bands were corrected.",
+    "correctedFullPageInspection": [
+      112,
+      119,
+      132
+    ],
+    "findings": "Broad mismatched fill fragments resolved. Native text, original diagnostic art, FIX alignment and Page x of y sticker geometry retained."
+  },
+  "independentReviewer": {
+    "agent": "/root/print_palette",
+    "finalHashVerified": true,
+    "fullProofPassed": true,
+    "boundedRereview": [
+      112,
+      119,
+      132
+    ],
+    "message": "Oval strips and featured-card top bands resolved. Overall8-page proof passes tint consistency, category labels/stickers, FIX alignment and visible diagnostic-art preservation. No remaining broad tint mismatch."
+  },
+  "rootReview": {
+    "correctedFullPageInspection": [
+      112,
+      119,
+      132
+    ],
+    "acceptedAsFocusedReviewSamples": true
+  },
+  "pixelChecks": "RENDER-COLOUR-CHECKS.json",
+  "preservationChecks": "PRESERVATION-CHECKS.json",
+  "remainingLimitations": [
+    "Conservative fine outline/antialias remnants remain at some image, panel and separator boundaries.",
+    "Screen review does not establish final printed colour."
+  ],
+  "authorApprovalOfRenderedProof": false,
+  "noFullInteriorRebuild": true
+}

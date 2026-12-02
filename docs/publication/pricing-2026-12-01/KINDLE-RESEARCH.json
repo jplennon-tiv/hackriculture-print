@@ -1,0 +1,122 @@
+{
+  "checked_date": "2026-12-01",
+  "currency": "GBP",
+  "market": "UK",
+  "scope": "Pricing research, not ebook production or publication",
+  "recommendation_not_approved": 6.99,
+  "alternative": 7.99,
+  "rationale": "£6.99 matches three close established-author gardening Kindle offers and is £9 below the approved £15.99 paperback. £7.99 is a defensible higher-return alternative, but demand/price elasticity is unknown.",
+  "comparators": [
+    {
+      "title": "Grow Your Groceries",
+      "author": "Simon Akeroyd",
+      "price_GBP": 6.99,
+      "url": "https://www.amazon.co.uk/dp/B0D7HDK2RG",
+      "basis": "Kindle format selected on product page; £6.99 purchase price. Public detail page file size 208.9 MB is NOT used as a KDP chargeable-file proxy or to infer this trade publisher’s royalty contract."
+    },
+    {
+      "title": "Grow Together",
+      "author": "Charles Dowding",
+      "price_GBP": 6.99,
+      "url": "https://www.amazon.co.uk/dp/B0G67VDLWH",
+      "basis": "Live Kindle search result: £6.99; £14.99 expressly labelled Print List Price, not an ebook RRP."
+    },
+    {
+      "title": "The Self-Sufficiency Garden",
+      "author": "Huw Richards and Sam Cooper",
+      "price_GBP": 6.99,
+      "url": "https://www.amazon.co.uk/dp/B0CHM95DFD",
+      "basis": "Live Kindle search result: £6.99; £16.99 expressly labelled Print List Price."
+    },
+    {
+      "title": "Grow Your Own Vegetables in Pots and Containers",
+      "author": "Paul Peacock",
+      "price_GBP": 4.99,
+      "url": "https://www.amazon.co.uk/dp/B01F6K1TLM",
+      "basis": "Live Kindle search result purchase price; £12.99 is the Print List Price."
+    },
+    {
+      "title": "The Polytunnel Book",
+      "author": "Joyce Russell",
+      "price_GBP": 10.99,
+      "url": "https://www.amazon.co.uk/dp/B00CITCJFK",
+      "basis": "Live Kindle search result explicitly says £10.99 to buy; £0.00 membership display is excluded."
+    }
+  ],
+  "comparison_limit": "Small purposive comparison; these are current Kindle purchase prices, not independently established undiscounted ebook RRPs. No temporary deal labels were observed on these five offers, but promotion duration and publisher ebook list prices are unverified. Print List Price labels and subscription-inclusive £0 prices are excluded. Three closest comparators are DK titles; this is not an independent market census.",
+  "additional_low_price_observed": {
+    "title": "RHS Greener Gardening: Containers",
+    "price_GBP": 2.99,
+    "url": "https://www.amazon.co.uk/dp/B0CCKXQVQ5",
+    "note": "Observed Kindle purchase price. Not used as the main regular-price anchor: no enduring publisher ebook RRP or promotion duration verified."
+  },
+  "KDP_rules": {
+    "UK_70_percent_band_GBP": [
+      1.77,
+      12.99
+    ],
+    "delivery_rate_GBP_per_MB": 0.1,
+    "delivery_35_percent": 0,
+    "UK_ebook_VAT_percent": 0,
+    "formula70": ".70 × (UK sale/list price excluding VAT − delivery charge), for eligible UK sales at the assumed price",
+    "formula35": ".35 × UK sale/list price excluding VAT",
+    "paperback_price_relation": "70% option requires ebook list price at least 20% below physical-edition list prices on Amazon. At £15.99 paperback this is £12.792 before currency rounding; £6.99 and £7.99 are comfortably below.",
+    "other_conditions": "Relevant rights and territorial/content requirements still apply. KDP Select is not required for eligible UK 70% sales. No Select choice was made.",
+    "rounding": "Amazon determines chargeable size, rounds up to KB and rounds monetary amounts. Scenario sizes are whole MB, not measured files."
+  },
+  "models": [
+    {
+      "price_GBP": 6.99,
+      "royalty35_no_delivery": 2.45,
+      "royalty70_at_chargeable_MB": {
+        "10": 4.19,
+        "20": 3.49,
+        "30": 2.79,
+        "40": 2.09,
+        "50": 1.39
+      },
+      "crossover_chargeable_MB": 34.95
+    },
+    {
+      "price_GBP": 7.99,
+      "royalty35_no_delivery": 2.8,
+      "royalty70_at_chargeable_MB": {
+        "10": 4.89,
+        "20": 4.19,
+        "30": 3.49,
+        "40": 2.79,
+        "50": 2.09
+      },
+      "crossover_chargeable_MB": 39.95
+    },
+    {
+      "price_GBP": 8.99,
+      "royalty35_no_delivery": 3.15,
+      "royalty70_at_chargeable_MB": {
+        "10": 5.59,
+        "20": 4.89,
+        "30": 4.19,
+        "40": 3.49,
+        "50": 2.79
+      },
+      "crossover_chargeable_MB": 44.95
+    }
+  ],
+  "delivery_file_status": "Partial optimisation tests on 31 baseline pages estimate an approximately 90–110 MB PDF preserving the current design; this is a preparation proxy, not a measured Kindle file or chargeable delivery size. See KINDLE-SIZE-ESTIMATE.html. A 10–20 MB target is not established. No current-book Kindle manuscript, KPF or EPUB found in the targeted publication/output paths. No current-book KDP delivery estimate was obtained. Existing large print PDFs and a competitor’s retail file-size field do not establish our chargeable Kindle size.",
+  "recommended_next_step": "Choose a provisional UK Kindle list price, then prepare a Kindle-specific file, check legibility and navigation on target devices, and use KDP’s final pricing grid to compare 35% and 70% before publication. A 10–20 MB scenario is illustrative, not a promise of achievable size. Do not sacrifice useful images or legibility to meet it.",
+  "not_changed": [
+    "Bookvault or KDP account/listing",
+    "Existing insulation titles or earlier Practical Gardener draft",
+    "Kindle manuscript",
+    "Book PDFs or cover artwork",
+    "ISBN allocation",
+    "KDP Select enrolment"
+  ],
+  "sources": {
+    "Amazon digital pricing rules": "https://kdp.amazon.com/en_US/help/topic/G200634500",
+    "Amazon royalty examples": "https://kdp.amazon.com/en_US/help/topic/G200644210",
+    "Current price bands": "https://kdp.amazon.com/en_US/help/topic/G200634560",
+    "Final-file delivery estimate": "https://kdp.amazon.com/en_US/help/topic/G201499400"
+  },
+  "size_research": "KINDLE-SIZE-ESTIMATE.html"
+}

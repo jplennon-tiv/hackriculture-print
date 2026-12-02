@@ -10,6 +10,11 @@ coverage/
 /archives/
 *.tsbuildinfo
 
+# Python runtime caches (existing tracked caches need a separate index cleanup)
+__pycache__/
+*.pyc
+*.pyo
+
 # Local environment files
 .env
 .env.*

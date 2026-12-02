@@ -1,0 +1,76 @@
+{
+  "checked_date": "2026-12-01",
+  "user_request": "Can you check if amazon can print at our chosen size?",
+  "book": "The Vegetable Guru",
+  "requested": {
+    "binding": "paperback",
+    "trim_mm": [
+      185,
+      240
+    ],
+    "interior_pages": 170,
+    "reading_direction": "left-to-right",
+    "paper": "white"
+  },
+  "verification": {
+    "method": "Live KDP cover calculator in Chrome; entered custom trim in millimetres and calculated each colour option successfully. Download Template became available.",
+    "url": "https://kdp.amazon.com/cover-calculator",
+    "scope": "Calculator compatibility and published size rules; no manuscript upload or print preflight performed."
+  },
+  "results": [
+    {
+      "interior": "standard colour",
+      "accepted": true,
+      "displayed_front_cover_mm": [
+        184.91,
+        240.03
+      ],
+      "displayed_full_cover_mm": [
+        385.9,
+        246.38
+      ],
+      "displayed_spine_mm": 9.72
+    },
+    {
+      "interior": "premium colour",
+      "accepted": true,
+      "displayed_front_cover_mm": [
+        184.91,
+        240.03
+      ],
+      "displayed_full_cover_mm": [
+        386.31,
+        246.38
+      ],
+      "displayed_spine_mm": 10.13
+    }
+  ],
+  "rounding_note": "Inputs remain 185 and 240 mm, but calculated front cover corresponds to 7.28 x 9.45 inches (184.912 x 240.03 mm). Difference from requested trim is under 0.1 mm in either dimension. Do not describe the output as mathematically exact 185 x 240 mm.",
+  "production_notes": [
+    "Paperback custom-trim range is 101.6–215.9 mm wide and 152.4–296.9 mm high; this book counts as a large trim for pricing.",
+    "KDP hardcover uses a fixed size list and does not offer this custom trim.",
+    "Prepare supplier-specific interior bleed/export and a cover using the selected paper and final page count. Existing Bookvault PDFs are not validated for direct KDP upload.",
+    "Final upload validation and a physical proof remain necessary; no layout redesign appears necessary solely for this small rounding difference."
+  ],
+  "sources": [
+    {
+      "title": "KDP Print Options",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G201834180"
+    },
+    {
+      "title": "KDP Paperback Submission Guidelines",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G201857950"
+    },
+    {
+      "title": "KDP Cover Calculator",
+      "url": "https://kdp.amazon.com/cover-calculator"
+    }
+  ],
+  "actions_not_taken": [
+    "No account settings changed",
+    "No title created",
+    "No manuscript uploaded",
+    "No publication or order",
+    "No approved book files changed"
+  ]
+}

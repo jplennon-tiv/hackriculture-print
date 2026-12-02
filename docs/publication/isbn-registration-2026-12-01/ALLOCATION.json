@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-01",
+  "publisher": "Hackriculture",
+  "agency": "Nielsen UK ISBN Agency",
+  "publisherPrefix": "978-1-0656527",
+  "purchaseStatus": "completed; ten numbers displayed on the authenticated order confirmation",
+  "source": "Nielsen ISBN Store order-completed page, inspected in browser. Session-bearing URL deliberately omitted.",
+  "isbnCount": 10,
+  "entries": [
+    {
+      "isbn": "978-1-0656527-0-0",
+      "isbn13": "9781065652700",
+      "status": "reserved",
+      "reservation": {
+        "title": "The Vegetable Guru",
+        "subtitle": "Your at-a-glance growing companion",
+        "author": "John Lennon",
+        "format": "Paperback",
+        "edition": "Traditional measurements",
+        "trimMm": {
+          "width": 185,
+          "height": 240
+        },
+        "nielsenTitleRecordSubmitted": false,
+        "printedInReleasedBook": false
+      }
+    },
+    {
+      "isbn": "978-1-0656527-1-7",
+      "isbn13": "9781065652717",
+      "status": "available"
+    },
+    {
+      "isbn": "978-1-0656527-2-4",
+      "isbn13": "9781065652724",
+      "status": "available"
+    },
+    {
+      "isbn": "978-1-0656527-3-1",
+      "isbn13": "9781065652731",
+      "status": "available"
+    },
+    {
+      "isbn": "978-1-0656527-4-8",
+      "isbn13": "9781065652748",
+      "status": "available"
+    },
+    {
+      "isbn": "978-1-0656527-5-5",
+      "isbn13": "9781065652755",
+      "status": "available"
+    },
+    {
+      "isbn": "978-1-0656527-6-2",
+      "isbn13": "9781065652762",
+      "status": "available"
+    },
+    {
+      "isbn": "978-1-0656527-7-9",
+      "isbn13": "9781065652779",
+      "status": "available"
+    },
+    {
+      "isbn": "978-1-0656527-8-6",
+      "isbn13": "9781065652786",
+      "status": "available"
+    },
+    {
+      "isbn": "978-1-0656527-9-3",
+      "isbn13": "9781065652793",
+      "status": "available"
+    }
+  ],
+  "checks": {
+    "uniqueNumbers": true,
+    "allIsbn13CheckDigitsValid": true,
+    "exactHyphenationFromNielsen": true
+  },
+  "remainingWork": [
+    "Await Nielsen Title Editor account credentials, then submit the book metadata. Registration application submitted on 2026-12-01; confirmation says 5–10 working days.",
+    "Choose publication date and final retail metadata.",
+    "Insert the reserved ISBN and matching barcode in separately prepared publication files.",
+    "Allocate a different ISBN to any separately published metric edition or other format."
+  ],
+  "bookFilesChanged": false,
+  "canonicalGardeningRecordsChanged": false
+}

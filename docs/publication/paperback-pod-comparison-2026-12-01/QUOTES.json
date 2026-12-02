@@ -1,0 +1,300 @@
+{
+  "checked_on": "2026-12-01",
+  "currency": "GBP",
+  "status": "Research only; no supplier or format selected",
+  "title": "The Vegetable Guru",
+  "basis": {
+    "interior_pages": 170,
+    "trim_mm": [
+      185,
+      240
+    ],
+    "interior": "Full colour",
+    "binding": "Perfect-bound paperback",
+    "cover_finish": "Matt",
+    "quantity": 1,
+    "working_retail_price": 17.5,
+    "retail_price_status": "Provisional, not approved"
+  },
+  "comparison_limits": [
+    "Manufacturing prices exclude delivery, selling/fulfilment fees and any applicable taxes unless explicitly included.",
+    "Different colour processes and papers are not equivalent products. A proof is required to compare image reproduction, feel and durability.",
+    "GSM measures mass per area, not thickness or bending stiffness; no measured caliper or durability test was obtained.",
+    "Public quote/configuration observations are research records, not binding supplier quotations or evidence of an order."
+  ],
+  "suppliers": [
+    {
+      "name": "Bookvault baseline",
+      "print_gbp": {
+        "standard_colour": 6.37
+      },
+      "trim_mm": [
+        185,
+        240
+      ],
+      "pages": 170,
+      "interior": "150gsm coated, standard inkjet",
+      "cover": "250gsm flexible card, matt laminate; no standard heavier-cover upgrade verified",
+      "shipping_reference_gbp": 4.57,
+      "print_plus_shipping_reference_gbp": 10.94,
+      "sales_route": "Previous Bookvault comparison; this task does not re-verify its retail returns service.",
+      "evidence": "Previously saved live quote on 1 December 2026",
+      "local_record": "../bookvault-binding-quotes-2026-12-01/QUOTES.json",
+      "sources": [
+        "https://quote.bookvault.app/",
+        "https://help.bookvault.app/cover-board-vs-self-cover",
+        "https://help.bookvault.app/how-to-create-a-perfect-bound-book-with-bookvault"
+      ]
+    },
+    {
+      "name": "Amazon KDP",
+      "print_gbp": {
+        "standard_colour": 5.44,
+        "premium_colour": 11.02
+      },
+      "trim_mm": [
+        185,
+        240
+      ],
+      "pages": 170,
+      "pricing_method": "Official Amazon.co.uk large-trim formulas: 0.85 + 170 × 0.027 standard; 0.85 + 170 × 0.0598 premium.",
+      "interior": "Standard: 74–90gsm white. Premium: 88–105gsm white; stock varies by location.",
+      "cover": "220gsm white, matt or gloss; no heavier stock option",
+      "uk_printing": "UK and international network; no guarantee of factory for an individual order",
+      "sales_route": "Amazon.co.uk retail: Amazon handles checkout, dispatch and customer returns under its policy.",
+      "economics_at_working_retail": {
+        "standard_royalty_gbp": 5.06,
+        "premium_minimum_retail_approx_gbp": 18.37,
+        "basis": "60% royalty less printing at this price tier; manufacturing cost deducted by KDP."
+      },
+      "evidence": "Current official rate and specification pages; calculated, not an order quote",
+      "sources": [
+        "https://kdp.amazon.com/en_US/help/topic/G201834340",
+        "https://kdp.amazon.com/en_US/help/topic/G201834180",
+        "https://kdp.amazon.com/en_US/help/topic/G201834330",
+        "https://digprjsurvey.amazon.co.uk/csad/help/node/GKM69DUUYKQWKWX7",
+        "https://www.aboutamazon.co.uk/innovation-timeline"
+      ]
+    },
+    {
+      "name": "IngramSpark",
+      "print_gbp": {
+        "standard_colour_70": 7.41,
+        "premium_colour": 12.24
+      },
+      "trim_inches_entered": [
+        7.283,
+        9.449
+      ],
+      "trim_note": "Rounded conversion of 185 × 240mm",
+      "pages": 170,
+      "interior": "70lb white (104gsm), both quoted colour options",
+      "cover": "Matt or gloss laminated; cover weight/caliper not verified and no heavier-stock selection seen",
+      "uk_printing": "UK manufacturing facility, with international network",
+      "quote_configuration": "Public Publisher Compensation Calculator: custom trim, UK market, CustomPerfect paperback, matte, duplex No, 170 pages, 70lb white.",
+      "retail_distribution": {
+        "route": "Retailers handle customer billing, dispatch and returns. Ingram supplies the retailers.",
+        "working_retail_gbp": 17.5,
+        "wholesale_discount_percent": 35,
+        "market_access_fee_percent": 1.875,
+        "observed_standard_net_gbp": 3.64,
+        "observed_premium_net_gbp": -1.2,
+        "returns_risk": "If made returnable to the trade, returned copies can be charged back to the publisher at wholesale value; this is distinct from consumer customer service."
+      },
+      "share_and_sell": {
+        "uk_available": true,
+        "fulfilment_per_copy_gbp": 3.0,
+        "standard_print_plus_fulfilment_gbp": 10.41,
+        "premium_print_plus_fulfilment_gbp": 15.24,
+        "illustrative_standard_margin_gbp": 7.09,
+        "illustrative_premium_margin_gbp": 2.26,
+        "shipping": "Extra, paid by customer",
+        "returns": "Published terms exclude ordinary returns; supplier handles defective/damaged order claims.",
+        "eligibility": "Active published titles on/after publication date, including non-distributed titles",
+        "payment_timing": "90 days after month end"
+      },
+      "production_reference": "Economy paperback manufacturing normally 3–5 business days, before shipping; not a delivery guarantee.",
+      "evidence": "Live calculator readings, corroborated by official rate card effective 1 February 2026",
+      "sources": [
+        "https://myaccount.ingramspark.com/Portal/Tools/PubCompCalculator",
+        "https://www.ingramspark.com/hubfs/Rate%20Card_IngramSpark_2026.pdf",
+        "https://help.ingramspark.com/hc/en-us/articles/41657495062029-Changes-in-Print-Cost-Market-Access-Fee-and-More",
+        "https://www.ingramspark.com/plan-your-book/print/trim-sizes",
+        "https://www.ingramspark.com/how-it-works/distribute",
+        "https://www.ingramspark.com/ecommerce-faq-publisher",
+        "https://www.ingramspark.com/ecommerce-terms-of-sale",
+        "https://www.ingramspark.com/hubfs/downloads/user-guide.pdf"
+      ]
+    },
+    {
+      "name": "Lulu",
+      "print_gbp": {
+        "standard_colour": 10.46,
+        "premium_colour": 29.72
+      },
+      "trim_mm": [
+        189,
+        246
+      ],
+      "trim_name": "Crown Quarto",
+      "trim_note": "Nearest available size; exact 185 × 240mm unavailable in calculator. Files require adaptation.",
+      "pages": 170,
+      "interior": "80lb white coated, both quoted colour options",
+      "cover": "100lb laminated cover stock; approximately 270gsm using US cover-stock conversion, not a verified UK caliper. No heavier upgrade seen.",
+      "uk_printing": "UK print network; normally routed to a suitable nearby printer, but factory cannot be selected",
+      "sales_route": "Lulu Bookstore handles checkout, dispatch and defect claims. Lulu Direct instead leaves customer service with the seller.",
+      "returns": "Published policy excludes ordinary returns; damaged/defective books dealt with by replacement or applicable refund.",
+      "retail_distribution_eligibility": {
+        "standard_quoted_configuration": true,
+        "premium_quoted_configuration": false
+      },
+      "standard_shipping_reference": {
+        "service": "UK Mail Trackable",
+        "shipping_gbp": 4.04,
+        "print_plus_shipping_gbp": 14.5,
+        "estimated_delivery_business_days": [
+          6,
+          9
+        ],
+        "scope": "Calculator print-order estimate, before taxes/applicable fees; not the customer retail total"
+      },
+      "production_reference": "Normally 3–5 business days before shipping.",
+      "economics_at_working_retail": {
+        "bookstore_standard_author_revenue_gbp": 5.63,
+        "basis": "Calculator at £17.50; author retains 80% of gross margin after printing."
+      },
+      "evidence": "Live public calculator, standard and premium colour at same paper, trim, page count and binding",
+      "sources": [
+        "https://www.lulu.com/pricing",
+        "https://help.lulu.com/en/support/solutions/articles/64000255473",
+        "https://help.lulu.com/en/support/solutions/articles/64000255307-shipping-faq",
+        "https://www.lulu.com/terms-and-conditions",
+        "https://help.luludirect.lulu.com/en/support/solutions/articles/64000265500-lulu-direct-seller-responsibilities-and-customer-support",
+        "https://help.lulu.com/en/support/solutions/articles/64000255458-how-do-i-set-a-retail-price-for-my-print-book"
+      ]
+    },
+    {
+      "name": "Mixam PrintLink",
+      "print_gbp": {
+        "reading_standard_90gsm": 11.5,
+        "photo_high_quality_130gsm": 14.0,
+        "illustrated_high_quality_170gsm": 15.0
+      },
+      "quote_status": "Live authenticated POD quotes obtained on 1 December 2026; see MIXAM-POD-QUOTES.json.",
+      "cover_lead": "Checked POD routes do not offer 300/350gsm: Reading Books has 240gsm; Cookbook and Photo Book perfect-bound routes offer 200/250gsm. The heavier ordinary-printing options cannot be selected here.",
+      "sales_route": "PrintLink advertises customer checkout/payment, print and dispatch.",
+      "returns": "Official buyer-experience page says no returns; FAQ describes qualifying returns/refunds handled by Mixam. Criteria and ordinary change-of-mind eligibility need written confirmation.",
+      "ordinary_print_reference_not_pod": {
+        "price_gbp": 55.0,
+        "quantity": 1,
+        "trim_mm": [
+          185,
+          240
+        ],
+        "pages": 172,
+        "interior": "150gsm silk, full colour",
+        "cover": "350gsm silk, matt, outside printed only",
+        "exclusions": "Delivery",
+        "warning": "Ordinary print calculator, NOT PrintLink POD pricing. Page selector required 172 pages, two more than the current interior."
+      },
+      "outstanding": [
+        "Written clarification of ordinary customer returns and publisher charges.",
+        "Only if pursuing further: enquire whether a bespoke 300/350gsm cover can be supplied through PrintLink."
+      ],
+      "sources": [
+        "https://mixam.co.uk/print-on-demand",
+        "https://mixam.co.uk/paperbackbooks",
+        "https://mixam.co.uk/support/the-buyer-experience",
+        "https://mixam.co.uk/frequently-asked-questions",
+        "https://mixam.co.uk/support/paper"
+      ],
+      "pod_quote_detail": "MIXAM-POD-QUOTES.json",
+      "pod_quotes": [
+        {
+          "id": "reading-standard",
+          "category": "Paperback Reading Books",
+          "price_per_copy_gbp": 11.5,
+          "interior_pages": 172,
+          "trim_mm": [
+            189,
+            246
+          ],
+          "size_name": "Crown Quarto",
+          "interior": "90gsm silk coated, full colour",
+          "cover": "240gsm silk, colour outside, matt lamination",
+          "binding": "Perfect (PUR)",
+          "press": "Canon ColorStream 6700",
+          "supplier_quality_label": "Standard Quality Inkjet Printing"
+        },
+        {
+          "id": "photo-130",
+          "category": "Paperback Photo Books",
+          "price_per_copy_gbp": 14.0,
+          "interior_pages": 172,
+          "trim_mm": [
+            178,
+            254
+          ],
+          "size_name": "Executive",
+          "interior": "130gsm silk coated, full colour",
+          "cover": "250gsm silk, colour outside only, matt lamination",
+          "binding": "Perfect (PUR)",
+          "press": "Canon ProStream 1000",
+          "supplier_quality_label": "High Quality Inkjet Printing"
+        },
+        {
+          "id": "illustrated-170",
+          "category": "Paperback Cookbooks and Paperback Photo Books",
+          "price_per_copy_gbp": 15.0,
+          "interior_pages": 172,
+          "trim_mm": [
+            178,
+            254
+          ],
+          "size_name": "Executive",
+          "interior": "170gsm silk coated, full colour",
+          "cover": "250gsm silk, colour outside only, matt lamination",
+          "binding": "Perfect (PUR)",
+          "press": "Canon ProStream 1000",
+          "supplier_quality_label": "High Quality Inkjet Printing",
+          "cross_check": "Same settled £15.00 displayed in both Cookbook and Photo Book routes."
+        }
+      ],
+      "profile_action": "Saved required Independent Author / Reading Books / PrintLink profile after John logged in; optional preferences and email notifications left unset. No book product, payment setup or publication created."
+    }
+  ],
+  "recommendation": "Focus on Bookvault and KDP as John’s chosen shortlist. His satisfactory experience of existing KDP covers/binding outweighs any inference of inferior quality from nominal cover weight alone. Consider a matched physical gloss-versus-matt comparison if requested; no finish-specific stiffness advantage has been established.",
+  "next_evidence_needed": [
+    "Physical assessment of the second Bookvault proof when it arrives.",
+    "If John requests further proofs: compare current-book samples from Bookvault and KDP, including a gloss finish if selected; no order authorised by the discussion."
+  ],
+  "actions_not_taken": [
+    "No supplier contact, payment/payout setup, book product creation, file adaptation/upload, publication, order or payment.",
+    "No book PDF or canonical gardening/book content edited."
+  ],
+  "actions_taken": [
+    "Follow-up after John logged into Mixam: saved the minimum publisher profile required for quote access and obtained three settled POD price configurations; see MIXAM-POD-QUOTES.json."
+  ],
+  "user_shortlist": {
+    "date": "2026-12-01",
+    "suppliers": [
+      "Bookvault",
+      "Amazon KDP"
+    ],
+    "reason": "John has published KDP paperbacks already and finds their cover quality as good as Bookvault’s, with acceptable binding.",
+    "finish_decision": "No new finish selected; considering whether gloss could explain perceived rigidity.",
+    "first_proof": {
+      "order_reference": "BV3012332",
+      "lamination": "Matt",
+      "cover_record": "Cover Board, as labelled in original wizard",
+      "stock_weight_note": "Bookvault defines standard Cover Board as 250gsm; original setup record names the stock without a numeric weight.",
+      "source": "../bookvault-setup-2026-10-19/README.md"
+    },
+    "second_proof": {
+      "lamination": "matt",
+      "cover_gsm": 250,
+      "arrival": "Not yet received, per John on 1 December",
+      "source": "../bookvault-second-proof-2026-11-22/ORDER-CONFIRMATION.json"
+    }
+  }
+}

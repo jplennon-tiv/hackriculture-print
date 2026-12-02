@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "preExistingPrintTestFailures": {
+    "pagination": {
+      "stored": "298c3f240069b742521aeee1b16614953aafe4ba90a3a2656e809dacc168e8aa",
+      "beforeRename": "4e9ac601688f0dce9914b78a1b41e90bb96fb1e32c4325aa617cb3478105b901",
+      "alreadyStale": true
+    },
+    "mushroom": {
+      "beforeRenameWarning": "Vegetable saved layout: layout source changed; automatic fitting used."
+    }
+  },
+  "checks": {
+    "sharedIntegrity": "Passed",
+    "growingRotation": "Passed",
+    "rotationTests": "7 passed",
+    "bookCopy": "Passed",
+    "printBuildAndTypeScript": "Passed (existing large-chunk warning)",
+    "printTests": "41 passed; 2 failures reproduced from preceding data",
+    "websiteBuild": "Passed; 52 routes",
+    "websiteTypeScript": "Passed",
+    "websiteProjectionAndCalendarTests": "16 passed"
+  },
+  "pdfRebuilt": false
+}

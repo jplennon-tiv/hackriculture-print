@@ -1,0 +1,446 @@
+{
+  "date": "2026-11-29",
+  "actor": "AI:Codex, verified category-only saved-layout dependency rebase for John-authorised regrouping; body inputs, choices, output checksum, status and locks preserved",
+  "beforeRevision": "55369045b9eb1452f4061b7897a451c617ef9348926ffb8fa83a165ed5475101",
+  "result": {
+    "changed": 26,
+    "revision": "77f65031a7cc06fee397b2961549d9d09f63767a221b89be8ca39474c874d3d9"
+  },
+  "backup": "/Users/johnlennon/Documents/web_site/hackriculture-data/backups/admin/2026-11-29T22-34-10.518Z-044f1143-5dc2-42c3-a5ac-68c5b48aa0c5",
+  "proofs": [
+    {
+      "key": "artichoke_jerusalem",
+      "preMigrationSha256": "6a673271f1bff4797ddc739253c89020bdf4397afaf799bee3842ef59f6e7213",
+      "beforeSha256": "7d0d48c4d3140a1fea44c552aaebd98f16053db367acadb989c7e8b86659e54b",
+      "afterSha256": "cd8d58705151b3226b76214223f12e9bcc800757e7aba3c67e74cc8ac163db55",
+      "oldCategoryDependency": "fnv1a64:111a886b987dcb30",
+      "newCategoryDependency": "fnv1a64:e9c7812f0f53a261",
+      "outputChecksum": "fnv1a64:4467d23ce101b9c8",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "artichoke_globe",
+      "preMigrationSha256": "fd6438edc41e607186ad7187c2ee8007e19267e2ed81c6ea77b74407db869e16",
+      "beforeSha256": "fb29d435bb4ed097c9f739278f44e5398cec9d63a595e3fe6211ac149762eab2",
+      "afterSha256": "14533e41bf7ab148e68feb8daf78cdff84ff9d53ce82ca35a8dbbe880e789d12",
+      "oldCategoryDependency": "fnv1a64:3ccfaacd43108bc5",
+      "newCategoryDependency": "fnv1a64:e9c7812f0f53a261",
+      "outputChecksum": "fnv1a64:6084e48777dc2a12",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "aubergine",
+      "preMigrationSha256": "5787056be4bb2dab20589ea22d315c589a028eb99b96ce2c29d24f7d27562f10",
+      "beforeSha256": "904ead15f973ab8172e2f91c78940ff2d4348c75cc7545f2bfa706e677c6b1d3",
+      "afterSha256": "26ec7aa512f7fa26a108f47a8ef69b570bab708aafe8e3f1c140c43300829397",
+      "oldCategoryDependency": "fnv1a64:9ca8dadf0dc14c92",
+      "newCategoryDependency": "fnv1a64:e8df99e882881c00",
+      "outputChecksum": "fnv1a64:b19d15efa027fbc2",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "beet_leaf",
+      "preMigrationSha256": "350ddb30fe52c1f6909cc8ff2889a6c87c4ece65dc9316b8d69bf1dbea430fe1",
+      "beforeSha256": "bba7bdb2f7afdb2635039e218c4f9677f2816259eb7c0d48d1909540b19994c5",
+      "afterSha256": "179b76f1a93afdabcafa9693d2f9686879fee93b0ebd5a1bbc5b2e0deec0d1cb",
+      "oldCategoryDependency": "fnv1a64:4f436e56e346ddfb",
+      "newCategoryDependency": "fnv1a64:7c770227b96765cd",
+      "outputChecksum": "fnv1a64:53160b77fa35e06e",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "beetroot",
+      "preMigrationSha256": "1f459597e8eb102abaccc198738ba76dd7a78582adb1d6097838ba43c52815fe",
+      "beforeSha256": "aa3d540bae909de72c12c66202b61be3bc5e91972a10201d1c12f623e69b9398",
+      "afterSha256": "cfd00b795097835f4613f6708899be5f85a0d8d39599494aa1406e02f4ae8bb2",
+      "oldCategoryDependency": "fnv1a64:111a886b987dcb30",
+      "newCategoryDependency": "fnv1a64:e568795c9976b124",
+      "outputChecksum": "fnv1a64:d3d163c5583a1642",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "capsicum",
+      "preMigrationSha256": "fbc1498eb048d8dee91b7adcf7c899b169012cdc683ee27fa904c8b46f1152fd",
+      "beforeSha256": "2287774aef02a432a1e968a050b412a511838972d80ea0b5c5af683583fe1199",
+      "afterSha256": "f26df63fc889a082a97e75544d3d33a5554752f54d4ebd181382fcf479a94534",
+      "oldCategoryDependency": "fnv1a64:9ca8dadf0dc14c92",
+      "newCategoryDependency": "fnv1a64:e8df99e882881c00",
+      "outputChecksum": "fnv1a64:4d3de038ee458ed4",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "carrot",
+      "preMigrationSha256": "d463ee4d59258663f16500bfc61ac89bf238fda2dc76c4798ee815d539452c31",
+      "beforeSha256": "c2818445727aaa0e314467d7201d8966d765f0437d0362880c1a8139eee9e3e1",
+      "afterSha256": "780d12f56b67dc8ec368b120ae16c2b15152a588a72225f068e5227bd1aa36c4",
+      "oldCategoryDependency": "fnv1a64:111a886b987dcb30",
+      "newCategoryDependency": "fnv1a64:e568795c9976b124",
+      "outputChecksum": "fnv1a64:dcc8966e74fc8763",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "chicory",
+      "preMigrationSha256": "21b80933f0f243e35a41ffc9ade64e5493dcc79687b63fc0636ec9d831edcd4d",
+      "beforeSha256": "1df6701bf4c4dd19acdc426f89329c3e9f88614cd095fda202ea4aef67282bdf",
+      "afterSha256": "19d770999d36ad4bbf1fe5f22d281d5a35d6de7645f58e46f5e63005d40e336a",
+      "oldCategoryDependency": "fnv1a64:4f436e56e346ddfb",
+      "newCategoryDependency": "fnv1a64:7c770227b96765cd",
+      "outputChecksum": "fnv1a64:bde5630c57e9c6b1",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "cucumber_greenhouse",
+      "preMigrationSha256": "175f698420bfa5b9cd62ece1ceda2e34e5a3b97b1379ad8ec1756d7a56e0c4a9",
+      "beforeSha256": "edbb7a492f53468dabc375b195a5b9d44215a10f3165bf7362f18ea3fca849dd",
+      "afterSha256": "a83b6cc9619915eeab79c1123a5bf711d143a4c4db93fe6fac6efccb1e31ef9d",
+      "oldCategoryDependency": "fnv1a64:9ca8dadf0dc14c92",
+      "newCategoryDependency": "fnv1a64:34413adef100daf3",
+      "outputChecksum": "fnv1a64:9d92ee62bf821ce6",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "cucumber_outdoor",
+      "preMigrationSha256": "a2b43916b7d9ae162f3f0f3cfd2b9d2ec6a1495f34d6883adafc9e64350ba603",
+      "beforeSha256": "5a17874b8f62c0e5a1bf55cc0e904d777c4466a1c1c68f4ce79e50e24d497e49",
+      "afterSha256": "26121985e3f20bb1eda344154fbdf60752f433346e41ee40fbad69c3488a92f5",
+      "oldCategoryDependency": "fnv1a64:9ca8dadf0dc14c92",
+      "newCategoryDependency": "fnv1a64:34413adef100daf3",
+      "outputChecksum": "fnv1a64:f42c76b153c5dd3b",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "endive",
+      "preMigrationSha256": "66b88888c6345526307c3c2127c6ba7b028721c0e05f42f77561c7ccbc1e3e1b",
+      "beforeSha256": "31bac97e2a2f477c722766d8be4aabb7e0c3f8de26c2fe8ca720e17a20f0ec82",
+      "afterSha256": "7d08993cc790c8b78bb15539e9bbadbae1c7d7b5095febb400ad933978078e80",
+      "oldCategoryDependency": "fnv1a64:4f436e56e346ddfb",
+      "newCategoryDependency": "fnv1a64:7c770227b96765cd",
+      "outputChecksum": "fnv1a64:8253f0b491ee8d21",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "kohl_rabi",
+      "preMigrationSha256": "b999fd9c3ca9614ccf70971feb51718e1c243b98ad3c765496143f1e6c512582",
+      "beforeSha256": "6c4cbdd35c51cb6337ea2546ee4f6aa2f5d40fb79cc4404bb8e2a6010a89e170",
+      "afterSha256": "21521ec9c004caeead1e883ee7ad2d6cbf38ab9dcf41ecb63cf9010e597f772b",
+      "oldCategoryDependency": "fnv1a64:111a886b987dcb30",
+      "newCategoryDependency": "fnv1a64:760c7dd89821a9f8",
+      "outputChecksum": "fnv1a64:6ba3751b97dd5fcb",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "leek",
+      "preMigrationSha256": "a71c4e44a07ee8cd23c433fe40b7b038064c7a0ea841cde48138ba7c80c2c7da",
+      "beforeSha256": "7e81b2894d865fdda361d0240669899fc7b6dfcc09034cb25d6e3d211a441b62",
+      "afterSha256": "ef0bc21a77f265131a2b9d6c667bdda0e15e925160825a409250e0f48866a02a",
+      "oldCategoryDependency": "fnv1a64:8c7af4ef0287bfdc",
+      "newCategoryDependency": "fnv1a64:e568795c9976b124",
+      "outputChecksum": "fnv1a64:ded98ad0c135b2a5",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "lettuce",
+      "preMigrationSha256": "c78b6ea77b04c2c158ec316d76233d2ff7bb2570617b0d80c4193d0a26903a6e",
+      "beforeSha256": "367d944b500587d474d1a8dd2817ad7a9bc177b8d1429265fdc0e7acb72e682c",
+      "afterSha256": "01b7e63f58ffee528f1fcdf4fc56647e53881b3f1e5610d956f4c377e26a7778",
+      "oldCategoryDependency": "fnv1a64:4f436e56e346ddfb",
+      "newCategoryDependency": "fnv1a64:7c770227b96765cd",
+      "outputChecksum": "fnv1a64:16f7dacff1955abf",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "marrow_courgette",
+      "preMigrationSha256": "3b44976b8e64e53d293d3baa9a713485c196f54c95e4db8c9ef6068597a25f96",
+      "beforeSha256": "75c0209086d570ed561dcd2b736b6dcf6281154f9a1e15e91e8f6e25f296bb75",
+      "afterSha256": "5d817613fb39cf94495d3a07be1c124062ec53af877a8347d252fe181fb95825",
+      "oldCategoryDependency": "fnv1a64:9ca8dadf0dc14c92",
+      "newCategoryDependency": "fnv1a64:34413adef100daf3",
+      "outputChecksum": "fnv1a64:54c0b7d35904b742",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "squash_pumpkin",
+      "preMigrationSha256": "872e2be7acc4428791fd47866427fb90c0f5a16a29b8046ed68720a860f1720a",
+      "beforeSha256": "fdac89083315d6ace922e10868d63b3b6cebfd8aa2bbc6b046bb6fbcd43fc509",
+      "afterSha256": "153db66408f92d4056b7ab66cc54ddbfa3f7de135e0a40176ff2bdbdf6210017",
+      "oldCategoryDependency": "fnv1a64:9ca8dadf0dc14c92",
+      "newCategoryDependency": "fnv1a64:34413adef100daf3",
+      "outputChecksum": "fnv1a64:1aafdee03630e8a0",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "onion_shallot",
+      "preMigrationSha256": "b8533599f5a3be14d63009de62ce21f4c3ddfbd63c554ab2c1438c38e78c352a",
+      "beforeSha256": "d8bb31be43aac17adac8779b065e76626e6ba0c7d92eec1d7cda70663a3856ed",
+      "afterSha256": "17b2eb654e65324403b63fc51b0b5117e83846cf0d30b24c0aef950bfe261626",
+      "oldCategoryDependency": "fnv1a64:8c7af4ef0287bfdc",
+      "newCategoryDependency": "fnv1a64:e568795c9976b124",
+      "outputChecksum": "fnv1a64:eee125db9c2ce75a",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "oriental_leaves",
+      "preMigrationSha256": "5940ee506726a36d6b4fe884e02248488cccb19bfa3af1648215e270f4e2c67d",
+      "beforeSha256": "61f83db215b43dc559c8bfc64fa534790b33fac345808ea29c7066c8a882e8df",
+      "afterSha256": "29741453658f8144a4e1699f05e89729dd4bcc3303ef48d80af30bad57c33852",
+      "oldCategoryDependency": "fnv1a64:4f436e56e346ddfb",
+      "newCategoryDependency": "fnv1a64:760c7dd89821a9f8",
+      "outputChecksum": "fnv1a64:d5a4f1514ee62ba4",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "potato",
+      "preMigrationSha256": "b1bb1957c5615376c6e01f13185b9279a328e5388325640617df3320f28ae741",
+      "beforeSha256": "8f94a999f06d1b20c406bd4cc0350d848394235360aa2d85700d7ab883dc2be6",
+      "afterSha256": "f3eb6c2b645596a2b262dbad5fe418c44a63cc363b0e95fa92a74a2b5d5ed016",
+      "oldCategoryDependency": "fnv1a64:111a886b987dcb30",
+      "newCategoryDependency": "fnv1a64:e8df99e882881c00",
+      "outputChecksum": "fnv1a64:148fb607c9398435",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "radish",
+      "preMigrationSha256": "a46cc27f536d6a3c1e84edadc8cf07e7b9a273fcb0c96b8dba48a7864ca22f3d",
+      "beforeSha256": "716ba08cb37b33dff33a9062fe6dfd5d03adb7b36aa488f643f5ad09363757bf",
+      "afterSha256": "d76dd0cbd9a734f3808d55d55014ace027ebc6b3f2b051e455d7c2063c3e7478",
+      "oldCategoryDependency": "fnv1a64:111a886b987dcb30",
+      "newCategoryDependency": "fnv1a64:760c7dd89821a9f8",
+      "outputChecksum": "fnv1a64:a16ad528860c7002",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "rhubarb",
+      "preMigrationSha256": "c79cb24ca4286b34df7d1e0eb7f7ff4d31c8752be479eaee3cb9bbbcf587de5b",
+      "beforeSha256": "560e4c88faedfdcf1fda5fef49243c3750ae062d440ba4f300d4f60347820a22",
+      "afterSha256": "5ab72cd18a1405668622864ee1beb74160d789f6c969c1b909880bfaf2753028",
+      "oldCategoryDependency": "fnv1a64:3ccfaacd43108bc5",
+      "newCategoryDependency": "fnv1a64:e9c7812f0f53a261",
+      "outputChecksum": "fnv1a64:dae83cbda5957422",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "salsify_scorzonera",
+      "preMigrationSha256": "7274a4f98ce87f4140d8e090eac174f89edecc212fdf45ba197fbc17330bb639",
+      "beforeSha256": "0c6668ef41b7a22c6a57d91daa54f7b253187e6374783adc1fb8d44189733234",
+      "afterSha256": "bce8ca96895e37d9897b9939ae69c0ccade37a39d03c2d8b609096918960be44",
+      "oldCategoryDependency": "fnv1a64:111a886b987dcb30",
+      "newCategoryDependency": "fnv1a64:e568795c9976b124",
+      "outputChecksum": "fnv1a64:94788c7759182ebd",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "spinach",
+      "preMigrationSha256": "69b702b42c6046d97d6fbfd625212a5d762723a76b4b9b0873c3a479974a100d",
+      "beforeSha256": "0d0e872ee752cd405432e1851cc5de7229c2b74a94a08bcca84c6f05046676d3",
+      "afterSha256": "8286154f42e5c5ffbbad6c30c9be485dd4a1bf498646651a09b659cf400695c9",
+      "oldCategoryDependency": "fnv1a64:4f436e56e346ddfb",
+      "newCategoryDependency": "fnv1a64:7c770227b96765cd",
+      "outputChecksum": "fnv1a64:cb7f7f648502ae01",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "swede",
+      "preMigrationSha256": "03428567331ae345f56acfed2208313b5f79065c21224691daef2d52cb14f77f",
+      "beforeSha256": "22cab66da45a8a5b4980bffa846a01e45d41fc56f395b0ff907f7095dea166ca",
+      "afterSha256": "9070ceac1b8b7ef917c7632820cf2e5357c50edaca773bec423cd94e1138886d",
+      "oldCategoryDependency": "fnv1a64:111a886b987dcb30",
+      "newCategoryDependency": "fnv1a64:760c7dd89821a9f8",
+      "outputChecksum": "fnv1a64:76ffc4c8641a545e",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "tomato_outdoor",
+      "preMigrationSha256": "d2855c8c52bce13533193ee2eabb6994d0dae8e86c260dee21ed395d0b83dfd6",
+      "beforeSha256": "c7f9cbecda9ee31d270007ad27ba6999bd1a86f08df715a5cdc1d2e54495755d",
+      "afterSha256": "cd1f122f8b2080eb4989195b060b6b70c0aa5163f9de709aa4d712c45d3efd3c",
+      "oldCategoryDependency": "fnv1a64:9ca8dadf0dc14c92",
+      "newCategoryDependency": "fnv1a64:e8df99e882881c00",
+      "outputChecksum": "fnv1a64:003902974189fe3d",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    },
+    {
+      "key": "turnip",
+      "preMigrationSha256": "201b325deabfa247d5d54720dc5f7ca63612e4bb08356ac8ac14aec6853b21c5",
+      "beforeSha256": "7b6b28a289b4553bffd89b79dd6f1fdc741a8c8090a25b26641ebbad09e17433",
+      "afterSha256": "3f747f796b48d67738f125c7316a61574bd71ea42b3ed795a9159a595327662c",
+      "oldCategoryDependency": "fnv1a64:111a886b987dcb30",
+      "newCategoryDependency": "fnv1a64:760c7dd89821a9f8",
+      "outputChecksum": "fnv1a64:f11f76f892a161e1",
+      "rendererRevision": "richer-a-v2-editorial-fill",
+      "status": "approved",
+      "locked": false,
+      "allOtherInputsIdentical": true,
+      "resolvedBodyLayoutIdentical": true
+    }
+  ],
+  "preExistingStaleUnchanged": [
+    {
+      "key": "asparagus",
+      "preExistingSourceMismatches": [
+        "looking_after_the_crop"
+      ],
+      "warning": "Vegetable saved layout: layout source changed; automatic fitting used."
+    },
+    {
+      "key": "celeriac",
+      "preExistingSourceMismatches": [
+        "introduction"
+      ],
+      "warning": "Vegetable saved layout: layout source changed; automatic fitting used."
+    },
+    {
+      "key": "celery",
+      "preExistingSourceMismatches": [
+        "soil_facts",
+        "sowing_and_planting"
+      ],
+      "warning": "Vegetable saved layout: layout source changed; automatic fitting used."
+    },
+    {
+      "key": "florence_fennel",
+      "preExistingSourceMismatches": [
+        "yield"
+      ],
+      "warning": "Vegetable saved layout: layout source changed; automatic fitting used."
+    },
+    {
+      "key": "garlic",
+      "preExistingSourceMismatches": [
+        "yield"
+      ],
+      "warning": "Vegetable saved layout: layout source changed; automatic fitting used."
+    },
+    {
+      "key": "mushroom",
+      "preExistingSourceMismatches": [
+        "introduction"
+      ],
+      "warning": "Vegetable saved layout: layout source changed; automatic fitting used."
+    },
+    {
+      "key": "parsnip",
+      "preExistingSourceMismatches": [
+        "introduction"
+      ],
+      "warning": "Vegetable saved layout: layout source changed; automatic fitting used."
+    },
+    {
+      "key": "sweet_corn",
+      "preExistingSourceMismatches": [
+        "troubles"
+      ],
+      "warning": "Vegetable saved layout: layout source changed; automatic fitting used."
+    },
+    {
+      "key": "tomato_greenhouse",
+      "preExistingSourceMismatches": [
+        "looking_after_the_crop"
+      ],
+      "warning": "Vegetable saved layout: layout source changed; automatic fitting used."
+    }
+  ],
+  "scope": "Only ai_print_layout.dependencies.category and its writer-owned audit leaf changed. No source advice, body-layout values, output checksums, approval states/dates, locks, renderer revisions or unrelated dependencies changed. The ordinary AI guard remained enabled.",
+  "exactPriorBytesVerified": true,
+  "reviewStatus": "Existing body choices retained; new category typography and colours remain part of the review candidate, not newly approved output.",
+  "verificationRecovery": "The first post-save in-memory comparison aliased its temporary objects and failed after the writer had completed. The checker was corrected to clone comparison objects; this independent disk reread verifies all26 records and reconstructs the exact pre-save revision from backups. No second save was submitted."
+}

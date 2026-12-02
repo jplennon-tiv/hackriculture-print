@@ -163,6 +163,13 @@ changing a data structure or write route.
   checkpoints. Never reset, clean, commit or push unrelated changes incidentally.
   Keep the latest shared-data rollback and unresolved transactions; never prune
   approved references, runtime inputs or unresolved work as disposable proofs.
+- Keep new full-book and combined-section PDF deliveries in ignored `output/`.
+  Do not duplicate large generated PDFs into tracked approval folders. Preserve
+  the accepted file in a durable archive, with its exact checksum, recovery path
+  and approval/source manifest in Git. Verify that archive before removing any
+  existing tracked reference. Original artwork and layered masters are sources,
+  not disposable exports; moving them to LFS or rewriting published history is
+  a separate migration. See the 29 November Git-size review in the handover.
 - Admin saves and browser-rendered PDF generation need Vite via `start.command`
   on loopback. Offline PDF checking/assembly does not. Inspect process ownership;
   do not assume a server is running or stop a user-owned server. Never put

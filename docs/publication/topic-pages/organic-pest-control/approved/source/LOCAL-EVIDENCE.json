@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-29",
+  "method": "readCollection through shared reader; no writes",
+  "records": [
+    {
+      "path": "hackriculture-data/troubles/brassica_troubles/brassica_troubles.json",
+      "sha256": "3f704f6271211ce2abe9c48d9d03cabba987c1c4596dcf2baa3406824aabb9ed",
+      "pointer": "conditions.slugs_and_snails",
+      "text": {
+        "name": "Slugs and Snails",
+        "description": "Slugs and snails attack young plants and can damage older brassicas, especially in damp weather. They may hide among loose leaves, under old yellowing foliage and inside open or blown sprouts.",
+        "treatment": "Inspect after dark or in damp weather and hand-remove slugs and snails around vulnerable crops. Check under loose outer leaves and nearby hiding places.",
+        "prevention": "Raise sturdy transplants. Keep dense damp debris and yellowing leaves away from vulnerable seedlings, while retaining wildlife habitat elsewhere for natural predators."
+      }
+    },
+    {
+      "path": "hackriculture-data/troubles/cucurbit_troubles/cucurbit_troubles.json",
+      "sha256": "77cb035c96d1d954c371b3772383d8d3994cb70f1f64a768bf6435673aa2c432",
+      "pointer": "conditions.slugs_and_snails",
+      "text": {
+        "name": "Slugs and Snails",
+        "description": "Slugs and snails scrape and eat the soft outer layers of marrows, cucumbers and other cucurbit fruit, and they can also damage young cucumber plants. Woodlice may add to the damage where seedlings are slow in cold conditions or fruit rests on damp soil.",
+        "treatment": "Inspect in damp weather or after dark and hand-remove slugs and snails around vulnerable plants and fruit.",
+        "prevention": "Keep damp debris away from vulnerable seedlings, avoid planting into cold conditions, and support fruit on a clean tile or board. Retain wildlife habitat elsewhere for natural predators."
+      }
+    },
+    {
+      "path": "hackriculture-data/troubles/potato_troubles/potato_troubles.json",
+      "sha256": "c6b5828783afbecbb486fbb0df70130011d1d26d63073329cb9c7b9dcdcc1c3e",
+      "pointer": "conditions.slugs",
+      "text": {
+        "name": "Slugs",
+        "description": "Slugs tunnel into tubers, often becoming troublesome in August and on maincrop potatoes, heavy soils, damp beds, black polythene, strawy mulch or places where tubers are left too long.",
+        "treatment": "Lift crops before damage becomes severe. Use only sound tissue from lightly damaged tubers promptly and discard rotting tubers.",
+        "prevention": "Avoid susceptible varieties and slug-harbouring mulch where slugs are a major problem. Well-rotted compost or manure as mulch can give cleaner crops than straw. Lift as soon as tubers are mature."
+      }
+    },
+    {
+      "path": "hackriculture-data/troubles/tomato_troubles/tomato_troubles.json",
+      "sha256": "037990e7a9f22876ce46db2d51149717c0ed3dbff66d077566aa2d69c20d6d00",
+      "pointer": "conditions.aphids",
+      "text": {
+        "name": "Aphids",
+        "description": "Aphids may build up on tomatoes, especially in spring, and suck plant sap. Compost-grown, correctly watered tomatoes often stay vigorous and outgrow light attacks, but some seasons are worse than others.",
+        "treatment": "Tolerate small colonies on vigorous plants. Squash damaging colonies by hand and encourage natural predators; use suitable biological controls under cover only with supplier advice.",
+        "prevention": "Keep plants growing steadily with balanced compost fertility and avoid stress."
+      }
+    },
+    {
+      "path": "hackriculture-data/troubles/bean_and_pea_troubles/bean_and_pea_troubles.json",
+      "sha256": "6cffc5b12f2bf15bff725603f7b6ad93a7a504c85c97ec57f5a1412e351243dd",
+      "pointer": "conditions.pea_aphid",
+      "text": {
+        "name": "Pea Aphid",
+        "description": "Not often a serious pest, but in a hot, damp summer large colonies can severely damage peas. Growth is stunted and flowers are damaged.",
+        "treatment": "Tolerate small colonies. Check tender growth frequently, squash damaging colonies by hand and encourage natural predators.",
+        "prevention": "Encourage aphid predators and monitor new growth. Complete prevention outdoors is rarely practical."
+      }
+    }
+  ],
+  "manuscript": {
+    "path": "hackriculture-resources/local/john-hackriculture-draft/hackriculture-draft.txt",
+    "sha256": "1149101bb0a9858086aa8cde12137d019d45c0269f2a80e7e531facc27b2a1f7"
+  },
+  "videos": [
+    {
+      "id": "yt-q_N8O8W2mbg",
+      "title": "Slugs & Snails | 5 Humane Control Methods",
+      "source_json_sha256": "1064c4a4596b2f7e70d38e392490a7475b563e68cd3bf4cf691cde4e1d46a84a",
+      "youtube_url": "https://www.youtube.com/watch?v=q_N8O8W2mbg",
+      "review_status": "existing_reading_copy; see source notes for review limits",
+      "media_sha256": "df9c32c7e62f9810db6976188b811b9b099f66ab5881922297ce3c027d1f21f0",
+      "media_file": "Slugs & Snails   5 Humane Control Methods.mp4"
+    },
+    {
+      "id": "yt-HsJpkyJS3Vo",
+      "title": "Why Your Slug Control Fails (and How to Fix It)",
+      "source_json_sha256": "279e2b2da0d2523b02f18be07a0ea8941f66b6ccc27f23b13494788517eaf570",
+      "youtube_url": "https://www.youtube.com/watch?v=HsJpkyJS3Vo",
+      "review_status": "existing_reading_copy; see source notes for review limits",
+      "media_sha256": "2992c0811cbdb37a2c7dc788338d9fe776ea0e3c7cc2c8d26c3c3f1ee9606d90",
+      "media_file": "Why Your Slug Control Fails (and How to Fix It).mp4"
+    },
+    {
+      "id": "local-2e6ffd386b661cd8e36f",
+      "title": "101 Gardening Tips | Tip 2: Nature Is Not Your Enemy",
+      "source_json_sha256": "3465e1f36a458ff075974c8fc9223cb2785bf96d500e574c072acd3bd88162ed",
+      "youtube_url": null,
+      "review_status": "machine_only_unreviewed",
+      "media_sha256": "2e6ffd386b661cd8e36f5042482a015bedd3f14689dfb32c4730eabe230f2805",
+      "media_file": "101 Gardening Tips   Tip 2 Nature Is Not Your Enemy.mp4"
+    },
+    {
+      "id": "local-3af96d94e3dcafa15394",
+      "title": "Why Slug Control Doesn't Work (and What To Do)",
+      "source_json_sha256": "6999739e78438b839f6d26c1976c81adda33e0237d0361be1b78faa28b547f2f",
+      "youtube_url": null,
+      "review_status": "machine_only_unreviewed",
+      "media_sha256": "3af96d94e3dcafa15394eed95506652480ed2a5d3d3c438ec9587d7b90f06436",
+      "media_file": "Why Slug Control Doesn't Work (and What To Do).mp4"
+    },
+    {
+      "id": "local-da114a2e3178942e031f",
+      "title": "Overwhelmed With Slugs? Try Changing Plant Varieties.",
+      "source_json_sha256": "f00e6dd8b43523dbc9f479c969766d20cb52f10f5cd2d8d3aebd70c86cb29e12",
+      "youtube_url": null,
+      "review_status": "machine_only_unreviewed",
+      "media_sha256": "da114a2e3178942e031fcee4858ac10b26ee678da78cb04ff24468b755ee790e",
+      "media_file": "Overwhelmed With Slugs Try Changing Plant Varieties..mp4"
+    },
+    {
+      "id": "local-582604768d654aecfd48",
+      "title": "Ultimate Slug Defence | Juice Carton + Grease",
+      "source_json_sha256": "3581cf1e4037cb483f9f7021eb7f72eac1aa9a543d1e6cb87857970911372c2f",
+      "youtube_url": null,
+      "review_status": "machine_only_unreviewed",
+      "media_sha256": "582604768d654aecfd48cf60a9403b1eebe2edb6cd8263a6aa037b300d80932c",
+      "media_file": "Ultimate Slug Defence   Juice Carton + Grease.mp4"
+    }
+  ],
+  "photo": {
+    "path": "assets/short-grass-230s.jpg",
+    "sha256": "ad0cee61e148dcb75f1df76c883534de11acca0e54dc52512de5f45e9948995b",
+    "source_id": "yt-q_N8O8W2mbg",
+    "time_seconds": 230,
+    "source_video": "/Volumes/five_backup/Youtube Direct Downloads/Hackriculture/Slugs & Snails   5 Humane Control Methods.mp4",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "placed_mm": [
+      56,
+      31.5
+    ],
+    "ppi": 870.8571428571428,
+    "edits": "Unretouched full video frame; placed proportionally"
+  },
+  "official_interior_sha256": "99f0f0e9e2416d24fc1208089f6f044314e7929e0fadf640be0a248e9bc1f7d8"
+}

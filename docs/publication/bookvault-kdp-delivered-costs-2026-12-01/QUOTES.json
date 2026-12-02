@@ -1,0 +1,279 @@
+{
+  "checked_date": "2026-12-01",
+  "book": "The Vegetable Guru",
+  "request": "Compare full cost of one gloss paperback printed and shipped to UK and USA, including Amazon percentage share.",
+  "specification": {
+    "pages": 170,
+    "colour_pages": 170,
+    "trim_mm": [
+      185,
+      240
+    ],
+    "cover_finish": "Gloss for this costing exercise only",
+    "bookvault": "Perfect bound, 150gsm coated, 250gsm standard cover board, ordinary inkjet; no toner/bespoke options",
+    "kdp_primary": "Premium colour on white 88–105gsm paper, 220gsm cover, custom trim rounds to 184.91 x 240.03mm",
+    "kdp_secondary": "Standard colour, 74–90gsm white paper; lower-cost alternative, not treated as equivalent quality",
+    "qualification": "Paper and print quality require physical comparison. KDP cannot match the 150gsm coated interior."
+  },
+  "destinations": {
+    "UK": "Representative mainland London SW1A 1AA",
+    "USA": "Representative New York 10001",
+    "note": "Generic quote locations; no personal delivery address supplied or transmitted for this task."
+  },
+  "bookvault_live_quote": {
+    "UK_print_GBP": 6.37,
+    "US_print_USD": 13.27,
+    "UK_to_UK": [
+      {
+        "service": "Delivery Group, lowest quote",
+        "delivery_GBP": 4.57,
+        "total_GBP": 10.94
+      },
+      {
+        "service": "Delivery Group, higher quote",
+        "delivery_GBP": 5.43,
+        "total_GBP": 11.8
+      },
+      {
+        "service": "Royal Mail 2nd Class",
+        "delivery_GBP": 5.05,
+        "total_GBP": 11.42
+      },
+      {
+        "service": "Royal Mail 1st Class",
+        "delivery_GBP": 6.27,
+        "total_GBP": 12.64
+      },
+      {
+        "service": "DPD, lowest quote",
+        "delivery_GBP": 8.08,
+        "total_GBP": 14.45
+      }
+    ],
+    "US_to_US": [
+      {
+        "service": "USPS",
+        "delivery_USD": 7.42,
+        "total_USD": 20.69
+      },
+      {
+        "service": "UPS",
+        "delivery_USD": 14.6,
+        "total_USD": 27.87
+      }
+    ],
+    "UK_to_US": [
+      {
+        "service": "USPS Consolidator",
+        "delivery_GBP": 11.08,
+        "total_GBP": 17.45
+      },
+      {
+        "service": "Fedex",
+        "delivery_GBP": 32.42,
+        "total_GBP": 38.79
+      }
+    ],
+    "quote_status": "Public calculator estimates, not binding order/checkout quotes. Domestic US route displayed for this chosen specification."
+  },
+  "markets": [
+    {
+      "currency": "GBP",
+      "retail_example": 25.0,
+      "retail_status": "Illustration only, not approved or saved with a supplier",
+      "bookvault_direct": {
+        "print": 6.37,
+        "delivery": 4.57,
+        "print_delivery_total": 10.94,
+        "commission_percent": 0,
+        "margin_if_shipping_absorbed_before_shop_payment_fees": 14.06,
+        "customer_total_if_shipping_passed_on_before_tax": 29.57,
+        "scope": "Manufacture and fulfilment; own store/payment fees and customer-service responsibilities remain separate"
+      },
+      "kdp": {
+        "retail_share_percent": 40,
+        "retail_share_amount": 10.0,
+        "premium_print": 11.02,
+        "premium_total_deductions": 21.02,
+        "premium_royalty": 3.98,
+        "standard_print": 5.44,
+        "standard_total_deductions": 15.44,
+        "standard_royalty": 9.56,
+        "shipping_deducted_from_author_royalty": 0,
+        "customer_delivery": "0 for eligible Prime retail orders; UK eligible book orders >= GBP10 also qualify for free standard delivery. US non-Prime single USD30 order is below USD35 threshold; checkout rate unquoted."
+      }
+    },
+    {
+      "currency": "USD",
+      "retail_example": 30.0,
+      "retail_status": "Illustration only, not approved or saved with a supplier",
+      "bookvault_direct": {
+        "print": 13.27,
+        "delivery": 7.42,
+        "print_delivery_total": 20.69,
+        "commission_percent": 0,
+        "margin_if_shipping_absorbed_before_shop_payment_fees": 9.31,
+        "customer_total_if_shipping_passed_on_before_tax": 37.42,
+        "scope": "Manufacture and fulfilment; own store/payment fees and customer-service responsibilities remain separate"
+      },
+      "kdp": {
+        "retail_share_percent": 40,
+        "retail_share_amount": 12.0,
+        "premium_print": 14.6,
+        "premium_total_deductions": 26.6,
+        "premium_royalty": 3.4,
+        "standard_print": 7.83,
+        "standard_total_deductions": 19.83,
+        "standard_royalty": 10.17,
+        "shipping_deducted_from_author_royalty": 0,
+        "customer_delivery": "0 for eligible Prime retail orders; UK eligible book orders >= GBP10 also qualify for free standard delivery. US non-Prime single USD30 order is below USD35 threshold; checkout rate unquoted."
+      }
+    }
+  ],
+  "retail_service_caveat": {
+    "direct_fulfilment": "Bookvault zero-commission direct fulfilment is not an equivalent all-in retail service to Amazon. The seller takes the payment through its own shop and retains customer responsibilities. Own payment/platform fees are not known and are excluded from direct-sale margin examples.",
+    "great_british_bookshop": {
+      "normal_fee_percent": 10,
+      "promotional_fee_max_percent": 20,
+      "observed_GBP25_example": {
+        "distribution_fee": 1.25,
+        "retailer_fee": 1.25,
+        "print": 6.05,
+        "publisher_compensation": 16.45
+      },
+      "delivery": "Customer delivery charge for this unpublished title not verified at bookshop checkout. Do not label the sell-yourself shipping quotes as confirmed bookshop checkout rates.",
+      "US": "Bookshop operates in GBP and may add a percentage for international tax/import exposure before currency conversion. Do not assume its US retail checkout uses the quoted domestic-US fulfilment total or a straight FX conversion.",
+      "comparison_scope": "Relevant Bookvault retail route for checkout/customer order handling; exact end-customer delivered total remains checkout-dependent."
+    }
+  },
+  "delivery_and_tax": {
+    "prime": "Relevant only to eligible normal retail customer orders; no extra author delivery deduction in KDP royalty formula. UK membership should not be assumed to cover US retail orders. Prime subscription treated as existing, not allocated per order.",
+    "author_copies": "Printing plus checkout shipping and applicable tax, no retail commission and no Prime/free shipping. Exact author-copy postage cannot be obtained for this unpublished KDP title without preparing a title/proof order; no figure invented.",
+    "UK": "Printed books zero-rated under Bookvault policy; quote totals remain estimates rather than tax-verified checkout totals.",
+    "US": "Shown before any applicable sales tax. Final tax and any import charges depend on route, seller, destination and checkout. No universal US tax-free total claimed.",
+    "timings": "Bookvault UK Delivery Group economy usually 3–4 working days after dispatch; US USPS Media Mail 2–8 business days after dispatch; production time additional. Amazon delivery promise for this unpublished title not available."
+  },
+  "cost_basis": {
+    "KDP_GBP_premium_formula": "0.85 + 170 * 0.0598 = 11.016, rounded to 11.02",
+    "KDP_USD_premium_formula": "1 + 170 * 0.08 = 14.60",
+    "KDP_GBP_standard_formula": "0.85 + 170 * 0.027 = 5.44",
+    "KDP_USD_standard_formula": "1 + 170 * 0.0402 = 7.834, rounded to 7.83",
+    "KDP_royalty_formula": "0.60 * list_price - printing for list prices at least GBP7.99/USD9.99; below threshold 50% royalty applies",
+    "gloss_surcharge": "KDP explicitly says cover finish does not affect print cost. Live Bookvault gloss quote equals earlier matt baseline.",
+    "previous_GBP17_50": "Earlier provisional retail price is below premium KDP printing-cost minimum (approximately GBP18.37), so cannot support that specification. Example GBP25/USD30 are illustrative only.",
+    "fixed_costs": "New-title setup/plan subscriptions, file adaptation, proof costs, advertising, refunds and publisher income tax are not recurring one-sale print/delivery costs. Existing setup costs are not allocated to a single book. New title setup at Bookvault is plan-dependent; KDP has no setup fee."
+  },
+  "postage_assessment": "Bookvault cheapest quoted delivery is about 71.7% of UK print cost and 55.9% of US print cost. Actual carrier contract cost and packaging/handling allocation are unknown; no evidence establishes cross-subsidy from postage to printing.",
+  "sources": {
+    "Bookvault live quote": "https://quote.bookvault.app/",
+    "KDP print costs": "https://kdp.amazon.com/en_US/help/topic/G201834340",
+    "KDP paperback royalties": "https://kdp.amazon.com/en_US/help/topic/G201834330",
+    "KDP paper and finish options": "https://kdp.amazon.com/en_US/help/topic/G201834180",
+    "UK free delivery": "https://digprjsurvey.amazon.co.uk/csad/help/node/GZXW7X6AKTHNUP6H",
+    "US free delivery": "https://www.aboutamazon.com/news/retail/amazon-free-delivery",
+    "Author copies and Prime": "https://kdp.amazon.com/en_US/help/topic/GVEG4YA9G2T7N6DR",
+    "Bookvault direct fees": "https://help.bookvault.app/fees-commission-selling-direct",
+    "Bookvault retail fees": "https://bookvault.app/sell-books-with-the-great-british-bookshop/",
+    "Bookvault publisher compensation": "https://help.bookvault.app/how-do-i-work-out-my-royalty-/-publisher-compensation-per-book",
+    "Bookshop international currency uplift": "https://help.bookvault.app/why-is-the-price-for-my-book-so-much-higher-in-different-currencies",
+    "Bookvault shipping times": "https://help.bookvault.app/how-long-does-delivery-take",
+    "Bookvault regional printing": "https://help.bookvault.app/bookvault-print-partner-options",
+    "Bookvault VAT": "https://help.bookvault.app/does-bookvault-charge-vat"
+  },
+  "actions_not_taken": [
+    "No account changes",
+    "No saved retail prices",
+    "No finish changes to existing titles",
+    "No title creation, upload, publication or order",
+    "No supplier messages",
+    "No book content or approved PDFs changed"
+  ],
+  "cover_price_16": {
+    "date": "2026-12-01",
+    "request": "Rerun the figures for the same book with a GBP16 cover price.",
+    "status": "Calculation scenario requested by John, not a saved retail listing or final publication price.",
+    "basis": "Same 170-page colour gloss paperback and delivery quotes as previous comparison; manufacturing and shipping costs unchanged.",
+    "US_conversion": {
+      "GBP_USD": 1.3,
+      "status": "Rounded illustrative modelling rate, not a claimed exact live or KDP exchange rate",
+      "GBP_price": 16,
+      "USD_equivalent": 20.8,
+      "source_context": "Public GBP/USD results on 1 December were approximately 1.30; independently set US price remains undecided.",
+      "source_url": "https://www.poundsterlinglive.com/data/currencies/gbp-pairs/GBPUSD-exchange-rate/"
+    },
+    "markets": [
+      {
+        "currency": "GBP",
+        "cover_price": 16.0,
+        "bookvault_direct": {
+          "print": 6.37,
+          "shipping": 4.57,
+          "cost_with_shipping": 10.94,
+          "left_if_shipping_absorbed_before_store_fees": 5.06,
+          "left_if_customer_pays_shipping_before_store_fees": 9.63,
+          "customer_total_with_shipping_added_before_tax": 20.57
+        },
+        "kdp": {
+          "retail_share_percent": 40,
+          "retail_share_amount": 6.4,
+          "premium_print": 11.02,
+          "premium_total_cost_theoretical": 17.42,
+          "premium_shortfall": 1.42,
+          "premium_price_permitted": false,
+          "premium_minimum_approx": 18.37,
+          "standard_print": 5.44,
+          "standard_total_deductions": 11.84,
+          "standard_royalty": 4.16
+        }
+      },
+      {
+        "currency": "USD",
+        "cover_price": 20.8,
+        "bookvault_direct": {
+          "print": 13.27,
+          "shipping": 7.42,
+          "cost_with_shipping": 20.69,
+          "left_if_shipping_absorbed_before_store_fees": 0.11,
+          "left_if_customer_pays_shipping_before_store_fees": 7.53,
+          "customer_total_with_shipping_added_before_tax": 28.22
+        },
+        "kdp": {
+          "retail_share_percent": 40,
+          "retail_share_amount": 8.32,
+          "premium_print": 14.6,
+          "premium_total_cost_theoretical": 22.92,
+          "premium_shortfall": 2.12,
+          "premium_price_permitted": false,
+          "premium_minimum_approx": 24.34,
+          "standard_print": 7.83,
+          "standard_total_deductions": 16.15,
+          "standard_royalty": 4.65
+        }
+      }
+    ],
+    "bookshop_UK": {
+      "cover_price": 16,
+      "normal_fee_percent": 10,
+      "fees": 1.6,
+      "print": 6.05,
+      "publisher_compensation": 8.35,
+      "promotional_20_percent_compensation": 6.75,
+      "delivery": "Bookshop customer checkout postage remains unverified and separate; do not use direct-fulfilment rate as a confirmed bookshop charge."
+    },
+    "UK_print_to_US_if_shipping_absorbed": {
+      "cover_price_GBP": 16,
+      "print_GBP": 6.37,
+      "shipping_GBP": 11.08,
+      "total_GBP": 17.45,
+      "margin_before_selling_fees_GBP": -1.45
+    },
+    "interpretation": "KDP premium is unavailable at GBP16 and at the illustrative USD20.80 equivalent because the royalty calculation cannot cover printing. Negative calculations are diagnostic shortfalls, not permitted loss-making listings. UK standard colour is viable at GBP4.16 royalty; domestic-US Bookvault direct delivery leaves only USD0.11 before store/payment fees if postage is absorbed.",
+    "exclusions": "Same tax, payment/platform fee, setup and checkout limitations as original record. No supplier/account/book changes."
+  },
+  "current_decision_2026_12_01": {
+    "KDP_standard_colour": "Ruled out by John: photographic quality inadequate",
+    "VAT_registered": false,
+    "follow_up": "../amazon-stock-fulfilment-2026-12-01/REVIEW.html",
+    "historical_numbers_retained": true
+  }
+}

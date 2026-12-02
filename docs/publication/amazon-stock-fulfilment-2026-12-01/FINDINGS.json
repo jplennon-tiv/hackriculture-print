@@ -1,0 +1,280 @@
+{
+  "checked_date": "2026-12-01",
+  "book": "The Vegetable Guru",
+  "publisher": "Hackriculture",
+  "current_user_decisions": {
+    "VAT_registered": false,
+    "KDP_standard_colour": "Ruled out by John because photographic quality is inadequate",
+    "retail_price_GBP_for_modelling": 16,
+    "supplier_or_route_selected": false
+  },
+  "specification": {
+    "pages": 170,
+    "trim_mm": [
+      185,
+      240
+    ],
+    "interior": "150gsm coated colour",
+    "cover": "250gsm card, gloss for costing only",
+    "binding": "perfect bound",
+    "estimated_mass_kg": 0.65,
+    "estimated_packed_dimensions_cm": [
+      24,
+      18.5,
+      1.5
+    ],
+    "mass_and_thickness_measured": false,
+    "weight_basis": "85 sheets x .185m x .240m x 150gsm = 566.1g interior; cover, glue and protection extra"
+  },
+  "bookvault_batch_costs": {
+    "quantity": [
+      50,
+      100,
+      250,
+      500
+    ],
+    "unit_GBP": [
+      6.37,
+      6.18,
+      6.05,
+      5.73
+    ],
+    "print_only_outlay_GBP": [
+      318.5,
+      618,
+      1512.5,
+      2865
+    ],
+    "source": "../bookvault-binding-quotes-2026-12-01/QUOTES.json",
+    "gloss_status": "Batch rates carried from earlier matt quote. Gloss matched matt at one copy in delivered-cost quote; same batch pricing is an assumption, not re-quoted here. Requote exact batch/warehouse/preparation before ordering."
+  },
+  "UK_FBA": {
+    "route": "Seller Central Marketplace. Hackriculture owns stock and is seller; Amazon stores/dispatches and handles customer service and returns. Separate from KDP and wholesale purchase by Amazon. FBA offers are Prime-eligible.",
+    "live_calculator": {
+      "market": "GB",
+      "category": "Books",
+      "price": 16,
+      "delivery": 0,
+      "dimensions_cm": [
+        24,
+        18.5,
+        1.5
+      ],
+      "weight_kg": 0.65,
+      "referral": 2.4,
+      "individual_per_item": 0.75,
+      "variable_closing": 1,
+      "digital_services": 0.14,
+      "fulfilment_including_fuel": 2.85,
+      "storage_Jan_Sep": 0.02,
+      "storage_Oct_Dec": 0.04,
+      "note": "All fee observations before VAT on fees. Calculator default 20% Estimated VAT is output VAT on the sale, not the separate fee VAT cost. Default promotional fee discounts excluded from our model."
+    },
+    "closing_fee_conflict": "Rate card generic media footnote says 50p. Specific live Books quote at GBP16 charges GBP1.00; use the live category-specific result.",
+    "large_envelope_tier": {
+      "max_cm": [
+        33,
+        23,
+        4
+      ],
+      "max_g": 960,
+      "nonpeak_ex_tax": 2.72,
+      "peak_ex_tax": 2.79,
+      "peak_dates": "15 October 2026 to 14 January 2027",
+      "fuel_surcharge_percent": 2,
+      "fuel_effective": "2 November 2026",
+      "digital_services_percent": 2,
+      "VAT_on_fees_percent": 20,
+      "books_low_price_threshold_GBP": 10,
+      "eligible_at_16_for_low_price_FBA": false
+    },
+    "fees_formula": "(price * .15 + 1 + base_fulfilment * 1.02) * 1.02 * 1.20; individual plan adds .75 * 1.02 * 1.20; professional adds 30 / monthly_sales. Tiny invoice rounding differences possible.",
+    "professional_monthly_including_VAT": 30,
+    "individual_per_sale_including_digital_and_VAT": 0.918,
+    "storage_rates_ex_VAT_GBP_per_cubic_foot_month": {
+      "Jan_Sep": 0.76,
+      "Oct_Dec": 1.51
+    },
+    "estimate_assumptions": {
+      "inbound_freight_including_any_tax_per_book": 0.5,
+      "self_preparation_materials_including_any_tax_per_book": 0.15,
+      "storage_per_sold_copy_allowance": 0.05,
+      "inbound_and_prep_are_supplier_quotes": false,
+      "stock_held_average_months_about": 1,
+      "labour_costed": false
+    },
+    "price_sensitivity_pro_50_monthly_sales": [
+      {
+        "price_GBP": 16.0,
+        "print_GBP": 6.18,
+        "referral_ex_tax": 2.4,
+        "closing_ex_tax": 1.0,
+        "fulfilment_with_fuel_ex_tax": 2.85,
+        "digital_services_ex_tax": 0.12,
+        "fee_VAT": 1.27,
+        "amazon_variable_including_VAT": 7.64,
+        "plan": "professional",
+        "monthly_sales": 50,
+        "plan_allocation_including_VAT": 0.6,
+        "inbound_and_prep_allowance_GBP": 0.65,
+        "storage_allowance_GBP": 0.05,
+        "contribution_GBP": 0.88,
+        "unrounded_contribution": "0.87514080"
+      },
+      {
+        "price_GBP": 18.0,
+        "print_GBP": 6.18,
+        "referral_ex_tax": 2.7,
+        "closing_ex_tax": 1.0,
+        "fulfilment_with_fuel_ex_tax": 2.85,
+        "digital_services_ex_tax": 0.13,
+        "fee_VAT": 1.34,
+        "amazon_variable_including_VAT": 8.01,
+        "plan": "professional",
+        "monthly_sales": 50,
+        "plan_allocation_including_VAT": 0.6,
+        "inbound_and_prep_allowance_GBP": 0.65,
+        "storage_allowance_GBP": 0.05,
+        "contribution_GBP": 2.51,
+        "unrounded_contribution": "2.50794080"
+      },
+      {
+        "price_GBP": 20.0,
+        "print_GBP": 6.18,
+        "referral_ex_tax": 3.0,
+        "closing_ex_tax": 1.0,
+        "fulfilment_with_fuel_ex_tax": 2.85,
+        "digital_services_ex_tax": 0.14,
+        "fee_VAT": 1.4,
+        "amazon_variable_including_VAT": 8.38,
+        "plan": "professional",
+        "monthly_sales": 50,
+        "plan_allocation_including_VAT": 0.6,
+        "inbound_and_prep_allowance_GBP": 0.65,
+        "storage_allowance_GBP": 0.05,
+        "contribution_GBP": 4.14,
+        "unrounded_contribution": "4.14074080"
+      }
+    ],
+    "individual_at_16": {
+      "price_GBP": 16.0,
+      "print_GBP": 6.18,
+      "referral_ex_tax": 2.4,
+      "closing_ex_tax": 1.0,
+      "fulfilment_with_fuel_ex_tax": 2.85,
+      "digital_services_ex_tax": 0.12,
+      "fee_VAT": 1.27,
+      "amazon_variable_including_VAT": 7.64,
+      "plan": "individual",
+      "monthly_sales": null,
+      "plan_allocation_including_VAT": 0.92,
+      "inbound_and_prep_allowance_GBP": 0.65,
+      "storage_allowance_GBP": 0.05,
+      "contribution_GBP": 0.56,
+      "unrounded_contribution": "0.55714080"
+    },
+    "pro_100_monthly_sales_at_16": {
+      "price_GBP": 16.0,
+      "print_GBP": 6.18,
+      "referral_ex_tax": 2.4,
+      "closing_ex_tax": 1.0,
+      "fulfilment_with_fuel_ex_tax": 2.85,
+      "digital_services_ex_tax": 0.12,
+      "fee_VAT": 1.27,
+      "amazon_variable_including_VAT": 7.64,
+      "plan": "professional",
+      "monthly_sales": 100,
+      "plan_allocation_including_VAT": 0.3,
+      "inbound_and_prep_allowance_GBP": 0.65,
+      "storage_allowance_GBP": 0.05,
+      "contribution_GBP": 1.18,
+      "unrounded_contribution": "1.17514080"
+    },
+    "nonpeak_pro50_at16": {
+      "price_GBP": 16.0,
+      "print_GBP": 6.18,
+      "referral_ex_tax": 2.4,
+      "closing_ex_tax": 1.0,
+      "fulfilment_with_fuel_ex_tax": 2.77,
+      "digital_services_ex_tax": 0.12,
+      "fee_VAT": 1.26,
+      "amazon_variable_including_VAT": 7.56,
+      "plan": "professional",
+      "monthly_sales": 50,
+      "plan_allocation_including_VAT": 0.6,
+      "inbound_and_prep_allowance_GBP": 0.65,
+      "storage_allowance_GBP": 0.05,
+      "contribution_GBP": 0.96,
+      "unrounded_contribution": "0.96253440"
+    },
+    "stock_risk": "All displayed print cost assumes the bought copies eventually sell. Unsold stock, returns/write-offs, longer storage, removal and advertising can remove the small margin. Monthly account fee continues while subscription active. Buying 500 instead of 100 saves 45p printing per copy, not enough alone to justify extra stock."
+  },
+  "US_FBA": {
+    "price_USD": 20.8,
+    "exchange_basis": "Earlier illustrative GBP1=USD1.30, not current FX quote or chosen US price",
+    "print_USD": 13.27,
+    "live_inputs": {
+      "category": "Media - Books, DVD, Music, Software, Video",
+      "dimensions_in": [
+        9.45,
+        7.28,
+        0.59
+      ],
+      "weight_lb": 1.43
+    },
+    "live_calculator_fee_observations_USD": {
+      "referral": 3.12,
+      "closing": 1.8,
+      "FBA": 5.93,
+      "inbound_placement_default_West_minimal_split": 0.44,
+      "storage_Jan_Sep": 0.02
+    },
+    "margin_after_print_referral_closing_FBA_only_USD": -3.32,
+    "limits": "Deliberately incomplete loss floor: excludes seller subscription, inbound freight/prep/placement, storage, UK-established seller digital-services adjustments, applicable fee tax, FX conversion, returns and stock risk. Guest calculator is not tailored to Hackriculture domicile. UK stock pricing and UK Prime promise cannot be applied to US domestic fulfilment."
+  },
+  "bookvault_distribution_alternative": {
+    "formula_35pct": "16 - (16 * .35) - 6.37 = 4.03",
+    "publisher_compensation_model_GBP": 4.03,
+    "basis": "Earlier live calculator showed 35% combined distribution/retailer deduction (5%+30%). Current Bookvault Amazon page recommends at least 35%.",
+    "status": "Indicative publisher-compensation model, not verified final VAT-inclusive settlement. Any separately invoiced service VAT needs confirmation. Do not add FBA fees to this alternative.",
+    "requires_prepaid_batch": false,
+    "seller_may_be": "Bookvault Direct",
+    "Prime_through_Bookvault": false,
+    "listing_or_availability_guaranteed": false,
+    "delivery": "Retail customer delivery quote/promise and returns settlement not verified. Existing one-copy print-order postage is not a verified Amazon checkout charge."
+  },
+  "exclusions": [
+    "Advertising",
+    "Labour",
+    "General business costs and income tax",
+    "Unsold stock and write-offs",
+    "Returns/refund charges",
+    "Long-term storage and removals",
+    "New title/setup or print-file adaptation",
+    "Supplier/warehouse-specific final shipping and preparation quotes"
+  ],
+  "no_actions": {
+    "seller_registration": true,
+    "account_or_listing_changes": true,
+    "orders": true,
+    "uploads_or_publication": true,
+    "book_file_changes": true
+  },
+  "sources": {
+    "Amazon UK pricing": "https://sell.amazon.co.uk/pricing",
+    "UK live revenue calculator": "https://sellercentral-europe.amazon.com/revcalpublic",
+    "Amazon FBA service": "https://sell.amazon.co.uk/fulfilment-by-amazon",
+    "Current UK/EU rate card": "https://m.media-amazon.com/images/G/02/sell/images/261014-FBA-Rate-Card-EN.pdf",
+    "Digital services fee": "https://sellercentral.amazon.co.uk/help/hub/reference/external/GMVQXVHHG8Q8KN7L",
+    "Amazon VAT announcement": "https://sellercentral.amazon.co.uk/seller-forums/discussions/t/fe8e800e-d95c-42ae-a98b-e6e682547f90",
+    "HMRC book VAT": "https://www.gov.uk/how-vat-works/how-much-vat-you-must-charge",
+    "US live revenue calculator": "https://sellercentral.amazon.com/revcalpublic",
+    "US selling fees": "https://sell.amazon.com/pricing/",
+    "Bookvault print calculator": "https://quote.bookvault.app/",
+    "Bookvault Amazon distribution": "https://bookvault.app/sell-books-on-amazon/",
+    "Bookvault compensation": "https://help.bookvault.app/how-do-i-work-out-my-royalty-/-publisher-compensation-per-book",
+    "Bookvault Prime restriction": "https://help.bookvault.app/will-my-customers-get-amazon-prime-delivery",
+    "Bookvault Amazon seller identity": "https://help.bookvault.app/where-will-my-book-get-listed"
+  },
+  "rate_card_local": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/publication-research/Amazon-FBA-Rates-2026-11-02.pdf"
+}

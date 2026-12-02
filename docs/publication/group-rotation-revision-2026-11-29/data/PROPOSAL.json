@@ -1,0 +1,277 @@
+{
+  "date": "2026-11-29",
+  "groups": {
+    "Peas & Beans": [
+      "Bean, Broad",
+      "Bean, French",
+      "Bean, Runner",
+      "Pea"
+    ],
+    "Brassicas": [
+      "Broccoli",
+      "Brussels Sprouts",
+      "Cabbage",
+      "Cauliflower",
+      "Kale",
+      "Kohl Rabi",
+      "Oriental Leaves",
+      "Radish",
+      "Swede",
+      "Turnip"
+    ],
+    "Potato & Tomato Family": [
+      "Aubergine",
+      "Capsicum",
+      "Potato",
+      "Tomato, Greenhouse",
+      "Tomato, Outdoor"
+    ],
+    "Cucumbers, Squash & Sweetcorn": [
+      "Courgettes and Marrows",
+      "Cucumber, Greenhouse",
+      "Cucumber, Outdoor",
+      "Squashes and Pumpkins",
+      "Sweet Corn"
+    ],
+    "Roots & Onions": [
+      "Beetroot",
+      "Carrot",
+      "Celeriac",
+      "Garlic",
+      "Leek",
+      "Onions and Shallots",
+      "Parsnip",
+      "Salsify & Scorzonera"
+    ],
+    "Salads & Leafy Crops": [
+      "Beet, Leaf",
+      "Celery",
+      "Chicory",
+      "Endive",
+      "Florence Fennel",
+      "Lettuce",
+      "Spinach"
+    ],
+    "Perennials & Mushrooms": [
+      "Artichoke, Globe",
+      "Artichoke, Jerusalem",
+      "Asparagus",
+      "Mushroom",
+      "Rhubarb"
+    ]
+  },
+  "rotation": {
+    "version": 1,
+    "scheme": "four-stage-garden-soil-example",
+    "scope": "A practical annual rotation example for garden soil. Permanent crops and mushroom cultivation sit outside this annual cycle; protected crops and containers need their own site or growing-medium planning.",
+    "groups": [
+      {
+        "id": "peas-beans",
+        "label": "Peas & Beans",
+        "rotation_stage": 1,
+        "kind": "annual"
+      },
+      {
+        "id": "brassicas",
+        "label": "Brassicas",
+        "rotation_stage": 2,
+        "kind": "annual"
+      },
+      {
+        "id": "potato-tomato",
+        "label": "Potato & Tomato Family",
+        "rotation_stage": 3,
+        "kind": "annual"
+      },
+      {
+        "id": "cucurbits-sweetcorn",
+        "label": "Cucumbers, Squash & Sweetcorn",
+        "rotation_stage": 3,
+        "kind": "annual"
+      },
+      {
+        "id": "roots-onions",
+        "label": "Roots & Onions",
+        "rotation_stage": 4,
+        "kind": "annual"
+      },
+      {
+        "id": "salads-leaves",
+        "label": "Salads & Leafy Crops",
+        "rotation_stage": 4,
+        "kind": "annual"
+      },
+      {
+        "id": "perennials-mushrooms",
+        "label": "Perennials & Mushrooms",
+        "rotation_stage": null,
+        "kind": "outside-annual-cycle"
+      }
+    ],
+    "stages": [
+      {
+        "number": 1,
+        "group_ids": [
+          "peas-beans"
+        ],
+        "next_stage": 2
+      },
+      {
+        "number": 2,
+        "group_ids": [
+          "brassicas"
+        ],
+        "next_stage": 3
+      },
+      {
+        "number": 3,
+        "group_ids": [
+          "potato-tomato",
+          "cucurbits-sweetcorn"
+        ],
+        "next_stage": 4
+      },
+      {
+        "number": 4,
+        "group_ids": [
+          "roots-onions",
+          "salads-leaves"
+        ],
+        "next_stage": 1
+      }
+    ],
+    "annual_family_memberships": [
+      {
+        "botanical_family": "Fabaceae",
+        "guide_keys": [
+          "bean_broad",
+          "bean_french",
+          "bean_runner",
+          "pea"
+        ]
+      },
+      {
+        "botanical_family": "Brassicaceae",
+        "guide_keys": [
+          "broccoli",
+          "brussels_sprouts",
+          "cabbage",
+          "cauliflower",
+          "kale",
+          "kohl_rabi",
+          "oriental_leaves",
+          "radish",
+          "swede",
+          "turnip"
+        ]
+      },
+      {
+        "botanical_family": "Solanaceae",
+        "guide_keys": [
+          "aubergine",
+          "capsicum",
+          "potato",
+          "tomato_greenhouse",
+          "tomato_outdoor"
+        ]
+      },
+      {
+        "botanical_family": "Cucurbitaceae",
+        "guide_keys": [
+          "cucumber_greenhouse",
+          "cucumber_outdoor",
+          "marrow_courgette",
+          "squash_pumpkin"
+        ]
+      },
+      {
+        "botanical_family": "Poaceae",
+        "guide_keys": [
+          "sweet_corn"
+        ]
+      },
+      {
+        "botanical_family": "Apiaceae",
+        "guide_keys": [
+          "carrot",
+          "celeriac",
+          "celery",
+          "florence_fennel",
+          "parsnip"
+        ]
+      },
+      {
+        "botanical_family": "Amaryllidaceae",
+        "guide_keys": [
+          "garlic",
+          "leek",
+          "onion_shallot"
+        ]
+      },
+      {
+        "botanical_family": "Amaranthaceae",
+        "guide_keys": [
+          "beet_leaf",
+          "beetroot",
+          "spinach"
+        ]
+      },
+      {
+        "botanical_family": "Asteraceae",
+        "guide_keys": [
+          "chicory",
+          "endive",
+          "lettuce",
+          "salsify_scorzonera"
+        ]
+      }
+    ],
+    "mixed_guide_exceptions": [
+      {
+        "id": "oriental-leaves-shungiku",
+        "guide_key": "oriental_leaves",
+        "selection": "Shungiku",
+        "botanical_family": "Asteraceae",
+        "rotation_stage": 4,
+        "note": "Most crops in Oriental Leaves are brassicas and use stage 2. Shungiku is a daisy-family salad crop and uses stage 4 in this example."
+      },
+      {
+        "id": "spinach-new-zealand",
+        "guide_key": "spinach",
+        "selection": "New Zealand spinach",
+        "botanical_family": "Aizoaceae",
+        "rotation_stage": 4,
+        "note": "New Zealand spinach is botanically distinct from true spinach and perpetual spinach (leaf beet). All remain in stage 4 in this practical example."
+      }
+    ],
+    "interpretation_notes": [
+      "The seven growing groups are practical navigation groups, not seven botanical families or seven rotation beds.",
+      "A shared group or stage does not imply identical feeding, soil preparation or cultivation requirements, or a requirement to grow crops beside one another.",
+      "Sweetcorn is a grass; its placement alongside cucumbers and squash is a practical allocation, not a family relationship.",
+      "Follow each piece of ground through stages 1, 2, 3 and 4 in successive years, then repeat. Other beds may begin at different stages.",
+      "This is a planning example; crop quantities, clearing dates and site history can require adjustment. It is not a claim that four years controls every pest or disease."
+    ],
+    "source_references": [
+      {
+        "id": "rhs-crop-rotation",
+        "url": "https://www.rhs.org.uk/vegetables/crop-rotation",
+        "use": "Potato/tomato relationship, four-stage sequence, flexible placements and perennial scope."
+      },
+      {
+        "id": "garden-organic-growing-plants",
+        "url": "https://gardenorganic-assets.s3.eu-west-2.amazonaws.com/documents/SilverGoldS3.pdf",
+        "locator": "Printed page 13",
+        "use": "Example combining potato/cucumber families and carrot/beet/lettuce/onion families; the adopted stage order follows the existing book and RHS, not this diagram."
+      },
+      {
+        "id": "local-grouping-research",
+        "path": "../hackriculture-resources/summaries/vegetable-grouping-review/EVIDENCE.json",
+        "use": "Family relationships, canonical mixed-guide checks and primary-source locators."
+      }
+    ]
+  },
+  "expected_input_sha256": {
+    "vegetable_groups.json": "8bba2a88995dc6963815d5a2a544ee5696a0517e46402147cc7d930e3ea0a75d",
+    "growing_rotation.json": null
+  }
+}

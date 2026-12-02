@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-30",
+  "status": "staged for next explicitly requested full-book refresh",
+  "review_pdf": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/appendix-summary-2026-11-30/Vegetable-Guru-Appendix-Review.pdf",
+  "review_pdf_sha256": "083603911504f6c884aab66c5bcef55c41dc6e8c5b818a5c4a61e99ab782e3ca",
+  "replace_candidate_folios": [
+    165
+  ],
+  "remove_candidate_folios": [
+    166,
+    167
+  ],
+  "retained_calendar_folio": 165,
+  "rotation_reference": [
+    142,
+    143
+  ],
+  "current_full_candidate_pages": 172,
+  "provisional_next_candidate_pages": 170,
+  "index_folio_mapping": {
+    "168": 166,
+    "169": 167,
+    "170": 168,
+    "171": 169
+  },
+  "final_blank_mapping": {
+    "172": 170
+  },
+  "parity_changes": false,
+  "navigation": [
+    "Main contents: retain Appendix 165; change Index 168 to 166. Source staged, not rendered.",
+    "Remove bookmarks for omitted Appendix membership and rotation-detail pages.",
+    "Retain a single Appendix bookmark at165. Index bookmarks move168–171 to166–169.",
+    "Rebuild index layout and page numbers; retarget crop-group key references to165 and rotation-plan references to142–143. Remove obsolete references specifically to the removed membership table.",
+    "Regenerate internal link source positions and destinations. Do not shift guide, Troubles or Techniques folios for this Appendix change.",
+    "Check Appendix, calendar and colour-key cross-references across retained pages; no references to removed tables or a following Appendix page.",
+    "Update future assembly manifests and shared navigation metadata at refresh. Preserve frozen29Nov source manifests."
+  ],
+  "full_book_rebuilt": false,
+  "no_category_or_rotation_mapping_change": true,
+  "revision": 2
+}

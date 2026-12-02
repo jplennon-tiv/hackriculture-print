@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-29",
+  "reviewer": "Independent AI reviewer",
+  "pdf": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/Vegetable-Guru-Interior-Seven-Groups-2026-11-29.pdf",
+  "sha256": "ff4d90cf9b883231a8e49a84f2207a630cb130628a0a0bb7e8d4ebdf9d109a5b",
+  "status": "PASS \u2014 initial folios1\u201395 visual inspection plus bounded final title-accent correction check",
+  "coverage": {
+    "contact_sheet_folios": [
+      1,
+      95
+    ],
+    "contact_sheets": [
+      "contact-001-015.jpg",
+      "contact-016-030.jpg",
+      "contact-031-045.jpg",
+      "contact-046-060.jpg",
+      "contact-061-075.jpg",
+      "contact-076-090.jpg",
+      "contact-091-105.jpg"
+    ],
+    "last_sheet_scope": "Only folios91\u201395 counted;96\u2013105 belong to another reviewer.",
+    "enlarged_folios": [
+      48,
+      52
+    ],
+    "root_enlargement_checks_separate": [
+      60,
+      86,
+      87
+    ],
+    "inspection": "Actual rendered images, not text extraction. Fine body text was not reread line by line; assembly owns glyph/source checks.",
+    "follow_up_final_enlarged_folios": [
+      48,
+      52
+    ],
+    "follow_up_renders": [
+      "renders/final-accent-048.png",
+      "renders/final-accent-052.png"
+    ],
+    "source_preservation": "Assembly owns exact glyph/font/position preservation and full-page rendered delta checks; this reviewer inspected the actual repaired final48/52 renders."
+  },
+  "observations": [
+    "Title, contents, Introduction and Guides opener show no obvious clipping or unintended occlusions at contact-sheet scale.",
+    "Annual guide order runs alphabetically through Turnip, folios8\u201385.",
+    "The five permanent-crop/mushroom guides form the intended86\u201395block: Globe artichoke, Jerusalem artichoke, Asparagus, Mushroom, Rhubarb.",
+    "Guide pairs remain even/odd facing pairs, with consistent mirrored margins visible.",
+    "Seven header/panel palette treatments are evident; botanical illustrations, calendar states and instructional figures remain visible.",
+    "No broad paper patchwork, large paint-over artifacts, missing images or obvious font corruption appeared in1\u201395."
+  ],
+  "findings": [
+    {
+      "id": "title-terminal-dots",
+      "severity": "category-colour inconsistency",
+      "status": "resolved",
+      "confirmed_enlarged_folios": [
+        48,
+        52
+      ],
+      "detail": "Reopened final48 and52 on the independently verified final full-PDF hash. Garlic now has the Roots & Onions orange accent; Kohl Rabi now has the Brassicas green accent. Dot size, placement and adjacent title/hero remain visually intact. Palette agent reports all44 category dots checked against tokens; assembly owns the complete bounded-delta proof."
+    }
+  ],
+  "notes": [
+    "Calendar graphics and panel colours are deliberately retained in this revision, as confirmed by root; explicit headers and keys identify the new groups.",
+    "Root rechecked the rebased Oriental Leaves note and perennial boundary separately.",
+    "This is a technical/editorial review, not author approval."
+  ],
+  "author_approval": false,
+  "previous_review_sha256": "213cb4242fd2f20c74e317f8809004f72fb526ead1f266732a9e14890e057338"
+}

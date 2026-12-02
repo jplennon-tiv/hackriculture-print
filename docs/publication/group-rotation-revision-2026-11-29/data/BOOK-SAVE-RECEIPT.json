@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-29",
+  "actor": "AI:Codex, John-authorised seven-group contents metadata migration, 29 November 2026",
+  "beforeRevision": "81360f23fa61106a6019d32f36b018a5d6b2a78ef726c4387d9ff9c7c45f9b22",
+  "result": {
+    "changed": 1,
+    "revision": "9cc36a88638b1bbee96d79307626b13ad5303692f531a63e0b252b842f3ddfb3",
+    "backup": "backups/admin/2026-11-29T22-12-49.902Z-a71121a4-9575-4018-a628-4ebdfb7eb532"
+  },
+  "beforeSha256": "a43673d6e497b004f1a96ecf7e89dc9da629c5b5e4ab64f5e983ec37950bc9e7",
+  "afterSha256": "4fd0df189a333ab6ada9c73dfb8c0517d582b837f569a042fb7d896072fb72ff",
+  "families": [
+    {
+      "id": "peas-beans",
+      "heading": "Peas & Beans",
+      "entries": 4
+    },
+    {
+      "id": "brassicas",
+      "heading": "Brassicas",
+      "entries": 10
+    },
+    {
+      "id": "potato-tomato",
+      "heading": "Potato & Tomato Family",
+      "entries": 5
+    },
+    {
+      "id": "cucurbits-sweetcorn",
+      "heading": "Cucumbers, Squash & Sweetcorn",
+      "entries": 5
+    },
+    {
+      "id": "roots-onions",
+      "heading": "Roots & Onions",
+      "entries": 8
+    },
+    {
+      "id": "salads-leaves",
+      "heading": "Salads & Leafy Crops",
+      "entries": 7
+    },
+    {
+      "id": "perennials-mushrooms",
+      "heading": "Perennials & Mushrooms",
+      "entries": 5
+    }
+  ],
+  "preservation": "All 44 crop entry objects and manual labels preserved exactly; only family metadata/membership/order changed. All non-family contents fields and the other seven book documents are byte-identical.",
+  "exactPriorBytesVerified": true
+}

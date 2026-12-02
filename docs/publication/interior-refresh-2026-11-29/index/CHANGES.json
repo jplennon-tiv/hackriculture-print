@@ -1,0 +1,2584 @@
+{
+  "retained_entries": 305,
+  "omitted_entries": [
+    {
+      "entry_id": "celery-heart-rot",
+      "term": "Celery heart rot",
+      "source": "trouble:celery_troubles",
+      "condition": "celery_heart_rot",
+      "reason": "Author-approved print omission; canonical condition retained."
+    },
+    {
+      "entry_id": "lettuce-root-maggot",
+      "term": "Lettuce root maggot",
+      "source": "trouble:lettuce_troubles",
+      "condition": "lettuce_root_maggot",
+      "reason": "Author-approved print omission; canonical condition retained."
+    }
+  ],
+  "added_entries": [
+    {
+      "id": "appendix",
+      "term": "Appendix",
+      "folio": 165
+    },
+    {
+      "id": "calendar-reading-the",
+      "term": "Calendar, reading the",
+      "folio": 165
+    },
+    {
+      "id": "colour-groups",
+      "term": "Colour groups",
+      "folio": 165
+    },
+    {
+      "id": "deer",
+      "term": "Deer",
+      "folio": 161
+    },
+    {
+      "id": "fences-against-pests",
+      "term": "Fences, against pests",
+      "folio": 161
+    },
+    {
+      "id": "natural-predators",
+      "term": "Natural predators",
+      "folio": 161
+    },
+    {
+      "id": "organic-pest-control",
+      "term": "Organic pest control",
+      "folio": 161
+    },
+    {
+      "id": "rabbits",
+      "term": "Rabbits",
+      "folio": 161
+    }
+  ],
+  "added_existing_locators": [
+    "Aphids → 161",
+    "Slugs and snails → 161; Snails retains its see-reference"
+  ],
+  "updated_existing_references": [
+    {
+      "id": "acid-soil",
+      "term": "Acid soil",
+      "old_labels": [
+        "150"
+      ],
+      "new_labels": [
+        "144"
+      ]
+    },
+    {
+      "id": "alkaline-soil",
+      "term": "Alkaline soil",
+      "old_labels": [
+        "150"
+      ],
+      "new_labels": [
+        "144"
+      ]
+    },
+    {
+      "id": "allium-leaf-miner",
+      "term": "Allium leaf miner",
+      "old_labels": [
+        "124"
+      ],
+      "new_labels": [
+        "121"
+      ]
+    },
+    {
+      "id": "anthracnose",
+      "term": "Anthracnose",
+      "old_labels": [
+        "100",
+        "118–119"
+      ],
+      "new_labels": [
+        "100",
+        "116–117"
+      ]
+    },
+    {
+      "id": "aphids",
+      "term": "Aphids",
+      "old_labels": [
+        "121",
+        "131",
+        "137"
+      ],
+      "new_labels": [
+        "119",
+        "127",
+        "132"
+      ]
+    },
+    {
+      "id": "aphids-carrot-willow",
+      "term": "Aphids, carrot-willow",
+      "old_labels": [
+        "111"
+      ],
+      "new_labels": [
+        "110"
+      ]
+    },
+    {
+      "id": "aphids-mealy",
+      "term": "Aphids, mealy",
+      "old_labels": [
+        "105"
+      ],
+      "new_labels": [
+        "106"
+      ]
+    },
+    {
+      "id": "aphids-root",
+      "term": "Aphids, root",
+      "old_labels": [
+        "122"
+      ],
+      "new_labels": [
+        "120"
+      ]
+    },
+    {
+      "id": "basal-stem-rot",
+      "term": "Basal stem rot",
+      "old_labels": [
+        "117"
+      ],
+      "new_labels": [
+        "115"
+      ]
+    },
+    {
+      "id": "beans-broad",
+      "term": "Beans, broad",
+      "old_labels": [
+        "16–17",
+        "98–101",
+        "164"
+      ],
+      "new_labels": [
+        "16–17",
+        "98–101",
+        "158"
+      ]
+    },
+    {
+      "id": "beans-french",
+      "term": "Beans, French",
+      "old_labels": [
+        "18–19",
+        "98–101",
+        "164"
+      ],
+      "new_labels": [
+        "18–19",
+        "98–101",
+        "158"
+      ]
+    },
+    {
+      "id": "beans-runner",
+      "term": "Beans, runner",
+      "old_labels": [
+        "20–21",
+        "98–101",
+        "164"
+      ],
+      "new_labels": [
+        "20–21",
+        "98–101",
+        "158"
+      ]
+    },
+    {
+      "id": "bed-layout",
+      "term": "Bed layout",
+      "old_labels": [
+        "152–153"
+      ],
+      "new_labels": [
+        "146–147"
+      ]
+    },
+    {
+      "id": "beds-raised-greenhouse",
+      "term": "Beds, raised greenhouse",
+      "old_labels": [
+        "168"
+      ],
+      "new_labels": [
+        "163"
+      ]
+    },
+    {
+      "id": "beet-leaf",
+      "term": "Beet, leaf",
+      "old_labels": [
+        "22–23",
+        "135–136"
+      ],
+      "new_labels": [
+        "22–23",
+        "131"
+      ]
+    },
+    {
+      "id": "bird-damage",
+      "term": "Bird damage",
+      "old_labels": [
+        "98",
+        "104",
+        "143",
+        "162"
+      ],
+      "new_labels": [
+        "98",
+        "104",
+        "138",
+        "156"
+      ]
+    },
+    {
+      "id": "birds-pulling-sets",
+      "term": "Birds pulling sets",
+      "old_labels": [
+        "125"
+      ],
+      "new_labels": [
+        "122"
+      ]
+    },
+    {
+      "id": "bitterness",
+      "term": "Bitterness",
+      "old_labels": [
+        "116"
+      ],
+      "new_labels": [
+        "114"
+      ]
+    },
+    {
+      "id": "blackleg",
+      "term": "Blackleg",
+      "old_labels": [
+        "103",
+        "131"
+      ],
+      "new_labels": [
+        "103",
+        "127"
+      ]
+    },
+    {
+      "id": "black-rot",
+      "term": "Black rot",
+      "old_labels": [
+        "108",
+        "111",
+        "118",
+        "144"
+      ],
+      "new_labels": [
+        "107",
+        "110",
+        "116",
+        "138"
+      ]
+    },
+    {
+      "id": "blight-potatoes-and-tomatoes",
+      "term": "Blight, potatoes and tomatoes",
+      "old_labels": [
+        "130",
+        "137–138"
+      ],
+      "new_labels": [
+        "126",
+        "132",
+        "134"
+      ]
+    },
+    {
+      "id": "blossom-drop",
+      "term": "Blossom drop",
+      "old_labels": [
+        "138"
+      ],
+      "new_labels": [
+        "134"
+      ]
+    },
+    {
+      "id": "blossom-end-rot",
+      "term": "Blossom end rot",
+      "old_labels": [
+        "138"
+      ],
+      "new_labels": [
+        "134"
+      ]
+    },
+    {
+      "id": "blotch",
+      "term": "Blotch",
+      "old_labels": [
+        "119"
+      ],
+      "new_labels": [
+        "117"
+      ]
+    },
+    {
+      "id": "blotchy-ripening",
+      "term": "Blotchy ripening",
+      "old_labels": [
+        "139"
+      ],
+      "new_labels": [
+        "134"
+      ]
+    },
+    {
+      "id": "blown-brussels-sprouts",
+      "term": "Blown Brussels sprouts",
+      "old_labels": [
+        "105"
+      ],
+      "new_labels": [
+        "104"
+      ]
+    },
+    {
+      "id": "bolting",
+      "term": "Bolting",
+      "old_labels": [
+        "102",
+        "113",
+        "120",
+        "122",
+        "124",
+        "128",
+        "135",
+        "143"
+      ],
+      "new_labels": [
+        "102",
+        "112",
+        "118–119",
+        "121",
+        "124",
+        "131",
+        "137"
+      ]
+    },
+    {
+      "id": "boron-deficiency",
+      "term": "Boron deficiency",
+      "old_labels": [
+        "106",
+        "142"
+      ],
+      "new_labels": [
+        "106",
+        "137"
+      ]
+    },
+    {
+      "id": "bracing",
+      "term": "Bracing",
+      "old_labels": [
+        "165"
+      ],
+      "new_labels": [
+        "159"
+      ]
+    },
+    {
+      "id": "broccoli",
+      "term": "Broccoli",
+      "old_labels": [
+        "26–27",
+        "104–109"
+      ],
+      "new_labels": [
+        "26–27",
+        "104–108"
+      ]
+    },
+    {
+      "id": "brussels-sprouts",
+      "term": "Brussels sprouts",
+      "old_labels": [
+        "28–29",
+        "104–109",
+        "165"
+      ],
+      "new_labels": [
+        "28–29",
+        "104–108",
+        "159"
+      ]
+    },
+    {
+      "id": "buckeye-rot",
+      "term": "Buckeye rot",
+      "old_labels": [
+        "141"
+      ],
+      "new_labels": [
+        "135"
+      ]
+    },
+    {
+      "id": "button-cauliflowers",
+      "term": "Button cauliflowers",
+      "old_labels": [
+        "106"
+      ],
+      "new_labels": [
+        "105"
+      ]
+    },
+    {
+      "id": "cabbage",
+      "term": "Cabbage",
+      "old_labels": [
+        "30–31",
+        "104–109"
+      ],
+      "new_labels": [
+        "30–31",
+        "104–108"
+      ]
+    },
+    {
+      "id": "cabbage-root-fly",
+      "term": "Cabbage root fly",
+      "old_labels": [
+        "105",
+        "129",
+        "143"
+      ],
+      "new_labels": [
+        "105",
+        "125",
+        "138"
+      ]
+    },
+    {
+      "id": "cabbage-stem-flea-beetle",
+      "term": "Cabbage stem flea beetle",
+      "old_labels": [
+        "109"
+      ],
+      "new_labels": [
+        "108"
+      ]
+    },
+    {
+      "id": "capsid-bug",
+      "term": "Capsid bug",
+      "old_labels": [
+        "134"
+      ],
+      "new_labels": [
+        "130"
+      ]
+    },
+    {
+      "id": "cardboard-starting-a-bed",
+      "term": "Cardboard, starting a bed",
+      "old_labels": [
+        "157"
+      ],
+      "new_labels": [
+        "151"
+      ]
+    },
+    {
+      "id": "carrot-fly",
+      "term": "Carrot fly",
+      "old_labels": [
+        "111"
+      ],
+      "new_labels": [
+        "110"
+      ]
+    },
+    {
+      "id": "carrot-motley-dwarf",
+      "term": "Carrot motley dwarf",
+      "old_labels": [
+        "111"
+      ],
+      "new_labels": [
+        "110"
+      ]
+    },
+    {
+      "id": "carrots",
+      "term": "Carrots",
+      "old_labels": [
+        "34–35",
+        "110–112"
+      ],
+      "new_labels": [
+        "34–35",
+        "109–111"
+      ]
+    },
+    {
+      "id": "caterpillars",
+      "term": "Caterpillars",
+      "old_labels": [
+        "143"
+      ],
+      "new_labels": [
+        "138"
+      ]
+    },
+    {
+      "id": "caterpillars-cabbage",
+      "term": "Caterpillars, cabbage",
+      "old_labels": [
+        "104",
+        "128"
+      ],
+      "new_labels": [
+        "104",
+        "124"
+      ]
+    },
+    {
+      "id": "cauliflower",
+      "term": "Cauliflower",
+      "old_labels": [
+        "36–37",
+        "104–109"
+      ],
+      "new_labels": [
+        "36–37",
+        "104–108"
+      ]
+    },
+    {
+      "id": "celeriac",
+      "term": "Celeriac",
+      "old_labels": [
+        "38–39",
+        "113–114"
+      ],
+      "new_labels": [
+        "38–39",
+        "112"
+      ]
+    },
+    {
+      "id": "celery",
+      "term": "Celery",
+      "old_labels": [
+        "40–41",
+        "113–114"
+      ],
+      "new_labels": [
+        "40–41",
+        "112"
+      ]
+    },
+    {
+      "id": "celery-fly-leaf-miner",
+      "term": "Celery fly (leaf miner)",
+      "old_labels": [
+        "113"
+      ],
+      "new_labels": [
+        "112"
+      ]
+    },
+    {
+      "id": "celery-leaf-spot-blight",
+      "term": "Celery leaf spot (blight)",
+      "old_labels": [
+        "113"
+      ],
+      "new_labels": [
+        "112"
+      ]
+    },
+    {
+      "id": "clayburn",
+      "term": "Clayburn",
+      "old_labels": [
+        "112"
+      ],
+      "new_labels": [
+        "111"
+      ]
+    },
+    {
+      "id": "clubroot",
+      "term": "Clubroot",
+      "old_labels": [
+        "104",
+        "150"
+      ],
+      "new_labels": [
+        "104",
+        "144"
+      ]
+    },
+    {
+      "id": "colorado-beetle",
+      "term": "Colorado beetle",
+      "old_labels": [
+        "134"
+      ],
+      "new_labels": [
+        "130"
+      ]
+    },
+    {
+      "id": "comfrey",
+      "term": "Comfrey",
+      "old_labels": [
+        "147"
+      ],
+      "new_labels": [
+        "141"
+      ]
+    },
+    {
+      "id": "common-scab",
+      "term": "Common scab",
+      "old_labels": [
+        "132",
+        "150"
+      ],
+      "new_labels": [
+        "128",
+        "144"
+      ]
+    },
+    {
+      "id": "compost-bins",
+      "term": "Compost, bins",
+      "old_labels": [
+        "154"
+      ],
+      "new_labels": [
+        "148"
+      ]
+    },
+    {
+      "id": "compost-ingredients-and-moisture",
+      "term": "Compost, ingredients and moisture",
+      "old_labels": [
+        "155"
+      ],
+      "new_labels": [
+        "149"
+      ]
+    },
+    {
+      "id": "compost-making-and-using",
+      "term": "Compost, making and using",
+      "old_labels": [
+        "154–155"
+      ],
+      "new_labels": [
+        "148–149"
+      ]
+    },
+    {
+      "id": "compost-sowing-and-potting-mix",
+      "term": "Compost, sowing and potting mix",
+      "old_labels": [
+        "155",
+        "160"
+      ],
+      "new_labels": [
+        "149",
+        "154"
+      ]
+    },
+    {
+      "id": "containers-greenhouse-growing",
+      "term": "Containers, greenhouse growing",
+      "old_labels": [
+        "168"
+      ],
+      "new_labels": [
+        "163"
+      ]
+    },
+    {
+      "id": "courgettes-and-marrows",
+      "term": "Courgettes and marrows",
+      "old_labels": [
+        "44–45",
+        "115–119"
+      ],
+      "new_labels": [
+        "44–45",
+        "113–117"
+      ]
+    },
+    {
+      "id": "crop-rotation",
+      "term": "Crop rotation",
+      "old_labels": [
+        "148–149"
+      ],
+      "new_labels": [
+        "142–143"
+      ]
+    },
+    {
+      "id": "cucumber-mosaic-virus",
+      "term": "Cucumber mosaic virus",
+      "old_labels": [
+        "115",
+        "117"
+      ],
+      "new_labels": [
+        "113",
+        "115"
+      ]
+    },
+    {
+      "id": "cucumbers-greenhouse",
+      "term": "Cucumbers, greenhouse",
+      "old_labels": [
+        "46–47",
+        "115–119"
+      ],
+      "new_labels": [
+        "46–47",
+        "113–117"
+      ]
+    },
+    {
+      "id": "cucumbers-outdoor",
+      "term": "Cucumbers, outdoor",
+      "old_labels": [
+        "48–49",
+        "115–119"
+      ],
+      "new_labels": [
+        "48–49",
+        "113–117"
+      ]
+    },
+    {
+      "id": "cucurbits-poor-yield",
+      "term": "Cucurbits, poor yield",
+      "old_labels": [
+        "116"
+      ],
+      "new_labels": [
+        "114"
+      ]
+    },
+    {
+      "id": "cultivation-choosing-a-method",
+      "term": "Cultivation, choosing a method",
+      "old_labels": [
+        "156"
+      ],
+      "new_labels": [
+        "150"
+      ]
+    },
+    {
+      "id": "cutworm",
+      "term": "Cutworm",
+      "old_labels": [
+        "107",
+        "122",
+        "140"
+      ],
+      "new_labels": [
+        "107",
+        "120",
+        "136"
+      ]
+    },
+    {
+      "id": "damping-off",
+      "term": "Damping off",
+      "old_labels": [
+        "113"
+      ],
+      "new_labels": [
+        "112"
+      ]
+    },
+    {
+      "id": "digging-double",
+      "term": "Digging, double",
+      "old_labels": [
+        "158–160"
+      ],
+      "new_labels": [
+        "152–154"
+      ]
+    },
+    {
+      "id": "digging-single",
+      "term": "Digging, single",
+      "old_labels": [
+        "159"
+      ],
+      "new_labels": [
+        "153"
+      ]
+    },
+    {
+      "id": "downy-mildew",
+      "term": "Downy mildew",
+      "old_labels": [
+        "100",
+        "106",
+        "121",
+        "124",
+        "135"
+      ],
+      "new_labels": [
+        "100",
+        "105",
+        "119",
+        "121",
+        "131"
+      ]
+    },
+    {
+      "id": "drainage",
+      "term": "Drainage",
+      "old_labels": [
+        "151",
+        "166"
+      ],
+      "new_labels": [
+        "145",
+        "160"
+      ]
+    },
+    {
+      "id": "drooping-leaves",
+      "term": "Drooping leaves",
+      "old_labels": [
+        "126"
+      ],
+      "new_labels": [
+        "123"
+      ]
+    },
+    {
+      "id": "dry-rot",
+      "term": "Dry rot",
+      "old_labels": [
+        "131"
+      ],
+      "new_labels": [
+        "127"
+      ]
+    },
+    {
+      "id": "eelworm",
+      "term": "Eelworm",
+      "old_labels": [
+        "119",
+        "123",
+        "141"
+      ],
+      "new_labels": [
+        "117",
+        "120",
+        "136"
+      ]
+    },
+    {
+      "id": "endive",
+      "term": "Endive",
+      "old_labels": [
+        "50–51",
+        "121–123"
+      ],
+      "new_labels": [
+        "50–51",
+        "119–120"
+      ]
+    },
+    {
+      "id": "fennel-florence",
+      "term": "Fennel, Florence",
+      "old_labels": [
+        "52–53",
+        "120"
+      ],
+      "new_labels": [
+        "52–53",
+        "118"
+      ]
+    },
+    {
+      "id": "finger-paths",
+      "term": "Finger paths",
+      "old_labels": [
+        "153"
+      ],
+      "new_labels": [
+        "147"
+      ]
+    },
+    {
+      "id": "flea-beetle",
+      "term": "Flea beetle",
+      "old_labels": [
+        "105",
+        "129",
+        "142"
+      ],
+      "new_labels": [
+        "105",
+        "125",
+        "137"
+      ]
+    },
+    {
+      "id": "horticultural-fleece",
+      "term": "Fleece, horticultural",
+      "old_labels": [
+        "162",
+        "165"
+      ],
+      "new_labels": [
+        "156",
+        "159"
+      ]
+    },
+    {
+      "id": "follow-on-crops",
+      "term": "Follow-on crops",
+      "old_labels": [
+        "54–57",
+        "68–69",
+        "148–149"
+      ],
+      "new_labels": [
+        "54–57",
+        "68–69",
+        "142–143"
+      ]
+    },
+    {
+      "id": "foot-rot",
+      "term": "Foot rot",
+      "old_labels": [
+        "140"
+      ],
+      "new_labels": [
+        "136"
+      ]
+    },
+    {
+      "id": "forked-roots-fanging",
+      "term": "Forked roots (fanging)",
+      "old_labels": [
+        "102",
+        "110"
+      ],
+      "new_labels": [
+        "102",
+        "109"
+      ]
+    },
+    {
+      "id": "frost-damage",
+      "term": "Frost damage",
+      "old_labels": [
+        "107",
+        "120",
+        "129–130"
+      ],
+      "new_labels": [
+        "107",
+        "118",
+        "125–126"
+      ]
+    },
+    {
+      "id": "fruit-cages",
+      "term": "Fruit cages",
+      "old_labels": [
+        "162"
+      ],
+      "new_labels": [
+        "156"
+      ]
+    },
+    {
+      "id": "fruit-set-cucurbits",
+      "term": "Fruit set, cucurbits",
+      "old_labels": [
+        "116"
+      ],
+      "new_labels": [
+        "114"
+      ]
+    },
+    {
+      "id": "fruit-set-tomatoes-dry-set",
+      "term": "Fruit set, tomatoes (dry set)",
+      "old_labels": [
+        "140"
+      ],
+      "new_labels": [
+        "135"
+      ]
+    },
+    {
+      "id": "gall-weevil",
+      "term": "Gall weevil",
+      "old_labels": [
+        "109"
+      ],
+      "new_labels": [
+        "108"
+      ]
+    },
+    {
+      "id": "gangrene",
+      "term": "Gangrene",
+      "old_labels": [
+        "133"
+      ],
+      "new_labels": [
+        "129"
+      ]
+    },
+    {
+      "id": "gapping",
+      "term": "Gapping",
+      "old_labels": [
+        "132"
+      ],
+      "new_labels": [
+        "128"
+      ]
+    },
+    {
+      "id": "garden-lime",
+      "term": "Garden lime",
+      "old_labels": [
+        "150"
+      ],
+      "new_labels": [
+        "144"
+      ]
+    },
+    {
+      "id": "garlic",
+      "term": "Garlic",
+      "old_labels": [
+        "54–55",
+        "124–127"
+      ],
+      "new_labels": [
+        "54–55",
+        "121–123"
+      ]
+    },
+    {
+      "id": "germination-old-seed",
+      "term": "Germination, old seed",
+      "old_labels": [
+        "110"
+      ],
+      "new_labels": [
+        "109"
+      ]
+    },
+    {
+      "id": "ghost-spot",
+      "term": "Ghost spot",
+      "old_labels": [
+        "141"
+      ],
+      "new_labels": [
+        "135"
+      ]
+    },
+    {
+      "id": "greenback",
+      "term": "Greenback",
+      "old_labels": [
+        "139"
+      ],
+      "new_labels": [
+        "134"
+      ]
+    },
+    {
+      "id": "greenhouses-choosing-and-siting",
+      "term": "Greenhouses, choosing and siting",
+      "old_labels": [
+        "167"
+      ],
+      "new_labels": [
+        "162"
+      ]
+    },
+    {
+      "id": "greenhouses-growing-options",
+      "term": "Greenhouses, growing options",
+      "old_labels": [
+        "168–169"
+      ],
+      "new_labels": [
+        "163–164"
+      ]
+    },
+    {
+      "id": "greenhouses-seasonal-use",
+      "term": "Greenhouses, seasonal use",
+      "old_labels": [
+        "169"
+      ],
+      "new_labels": [
+        "164"
+      ]
+    },
+    {
+      "id": "greenhouse-whitefly",
+      "term": "Greenhouse whitefly",
+      "old_labels": [
+        "138"
+      ],
+      "new_labels": [
+        "132"
+      ]
+    },
+    {
+      "id": "green-top",
+      "term": "Green top",
+      "old_labels": [
+        "112"
+      ],
+      "new_labels": [
+        "111"
+      ]
+    },
+    {
+      "id": "grey-mould-botrytis",
+      "term": "Grey mould (Botrytis)",
+      "old_labels": [
+        "100",
+        "117",
+        "121",
+        "137"
+      ],
+      "new_labels": [
+        "100",
+        "115",
+        "119",
+        "136"
+      ]
+    },
+    {
+      "id": "growth-checked-by-dry-soil",
+      "term": "Growth checked by dry soil",
+      "old_labels": [
+        "120"
+      ],
+      "new_labels": [
+        "118"
+      ]
+    },
+    {
+      "id": "gummosis",
+      "term": "Gummosis",
+      "old_labels": [
+        "118"
+      ],
+      "new_labels": [
+        "116"
+      ]
+    },
+    {
+      "id": "hardening-off",
+      "term": "Hardening off",
+      "old_labels": [
+        "161"
+      ],
+      "new_labels": [
+        "155"
+      ]
+    },
+    {
+      "id": "hearting-cabbages",
+      "term": "Hearting, cabbages",
+      "old_labels": [
+        "106"
+      ],
+      "new_labels": [
+        "105"
+      ]
+    },
+    {
+      "id": "hearting-dry-soil",
+      "term": "Hearting, dry soil",
+      "old_labels": [
+        "128"
+      ],
+      "new_labels": [
+        "124"
+      ]
+    },
+    {
+      "id": "hearting-lettuce",
+      "term": "Hearting, lettuce",
+      "old_labels": [
+        "122"
+      ],
+      "new_labels": [
+        "119"
+      ]
+    },
+    {
+      "id": "hollow-fruit",
+      "term": "Hollow fruit",
+      "old_labels": [
+        "141"
+      ],
+      "new_labels": [
+        "135"
+      ]
+    },
+    {
+      "id": "hollow-heart",
+      "term": "Hollow heart",
+      "old_labels": [
+        "133"
+      ],
+      "new_labels": [
+        "129"
+      ]
+    },
+    {
+      "id": "hormone-damage",
+      "term": "Hormone damage",
+      "old_labels": [
+        "141"
+      ],
+      "new_labels": [
+        "133"
+      ]
+    },
+    {
+      "id": "insect-proof-mesh",
+      "term": "Insect-proof mesh",
+      "old_labels": [
+        "162"
+      ],
+      "new_labels": [
+        "156"
+      ]
+    },
+    {
+      "id": "kale",
+      "term": "Kale",
+      "old_labels": [
+        "56–57",
+        "104–109"
+      ],
+      "new_labels": [
+        "56–57",
+        "104–108"
+      ]
+    },
+    {
+      "id": "keyhole-beds",
+      "term": "Keyhole beds",
+      "old_labels": [
+        "152"
+      ],
+      "new_labels": [
+        "146"
+      ]
+    },
+    {
+      "id": "kohl-rabi",
+      "term": "Kohl rabi",
+      "old_labels": [
+        "58–59",
+        "104–109"
+      ],
+      "new_labels": [
+        "58–59",
+        "104–108"
+      ]
+    },
+    {
+      "id": "lawn-converting-to-vegetables",
+      "term": "Lawn, converting to vegetables",
+      "old_labels": [
+        "160"
+      ],
+      "new_labels": [
+        "154"
+      ]
+    },
+    {
+      "id": "leaf-pattern-paths",
+      "term": "Leaf-pattern paths",
+      "old_labels": [
+        "153"
+      ],
+      "new_labels": [
+        "147"
+      ]
+    },
+    {
+      "id": "leaf-roll",
+      "term": "Leaf roll",
+      "old_labels": [
+        "139"
+      ],
+      "new_labels": [
+        "133"
+      ]
+    },
+    {
+      "id": "leaf-roll-virus",
+      "term": "Leaf roll virus",
+      "old_labels": [
+        "132"
+      ],
+      "new_labels": [
+        "128"
+      ]
+    },
+    {
+      "id": "leaf-spot",
+      "term": "Leaf spot",
+      "old_labels": [
+        "103",
+        "136"
+      ],
+      "new_labels": [
+        "103",
+        "131"
+      ]
+    },
+    {
+      "id": "leek-moth",
+      "term": "Leek moth",
+      "old_labels": [
+        "124"
+      ],
+      "new_labels": [
+        "121"
+      ]
+    },
+    {
+      "id": "leeks",
+      "term": "Leeks",
+      "old_labels": [
+        "60–61",
+        "124–127"
+      ],
+      "new_labels": [
+        "60–61",
+        "121–123"
+      ]
+    },
+    {
+      "id": "lettuce",
+      "term": "Lettuce",
+      "old_labels": [
+        "62–63",
+        "121–123"
+      ],
+      "new_labels": [
+        "62–63",
+        "119–120"
+      ]
+    },
+    {
+      "id": "liming",
+      "term": "Liming",
+      "old_labels": [
+        "150"
+      ],
+      "new_labels": [
+        "144"
+      ]
+    },
+    {
+      "id": "loam-from-turf",
+      "term": "Loam, from turf",
+      "old_labels": [
+        "160"
+      ],
+      "new_labels": [
+        "154"
+      ]
+    },
+    {
+      "id": "lower-sheath-rot",
+      "term": "Lower sheath rot",
+      "old_labels": [
+        "120"
+      ],
+      "new_labels": [
+        "118"
+      ]
+    },
+    {
+      "id": "magnesium-deficiency",
+      "term": "Magnesium deficiency",
+      "old_labels": [
+        "107",
+        "132",
+        "139"
+      ],
+      "new_labels": [
+        "107",
+        "128",
+        "133"
+      ]
+    },
+    {
+      "id": "manganese-deficiency",
+      "term": "Manganese deficiency",
+      "old_labels": [
+        "108",
+        "136"
+      ],
+      "new_labels": [
+        "108",
+        "131"
+      ]
+    },
+    {
+      "id": "mice",
+      "term": "Mice",
+      "old_labels": [
+        "99",
+        "119"
+      ],
+      "new_labels": [
+        "99",
+        "117"
+      ]
+    },
+    {
+      "id": "micronutrients",
+      "term": "Micronutrients",
+      "old_labels": [
+        "147"
+      ],
+      "new_labels": [
+        "141"
+      ]
+    },
+    {
+      "id": "modules",
+      "term": "Modules",
+      "old_labels": [
+        "161"
+      ],
+      "new_labels": [
+        "155"
+      ]
+    },
+    {
+      "id": "mosaic-virus",
+      "term": "Mosaic virus",
+      "old_labels": [
+        "122",
+        "132"
+      ],
+      "new_labels": [
+        "120",
+        "128"
+      ]
+    },
+    {
+      "id": "mulching-with-compost",
+      "term": "Mulching with compost",
+      "old_labels": [
+        "157"
+      ],
+      "new_labels": [
+        "151"
+      ]
+    },
+    {
+      "id": "neck-rot",
+      "term": "Neck rot",
+      "old_labels": [
+        "125"
+      ],
+      "new_labels": [
+        "121"
+      ]
+    },
+    {
+      "id": "netting",
+      "term": "Netting",
+      "old_labels": [
+        "162–163"
+      ],
+      "new_labels": [
+        "156–157"
+      ]
+    },
+    {
+      "id": "netting-frames",
+      "term": "Netting frames",
+      "old_labels": [
+        "163"
+      ],
+      "new_labels": [
+        "157"
+      ]
+    },
+    {
+      "id": "nitrogen",
+      "term": "Nitrogen",
+      "old_labels": [
+        "147"
+      ],
+      "new_labels": [
+        "141"
+      ]
+    },
+    {
+      "id": "no-dig-greenhouse",
+      "term": "No-dig, greenhouse",
+      "old_labels": [
+        "169"
+      ],
+      "new_labels": [
+        "164"
+      ]
+    },
+    {
+      "id": "no-dig-starting-a-bed",
+      "term": "No-dig, starting a bed",
+      "old_labels": [
+        "157"
+      ],
+      "new_labels": [
+        "151"
+      ]
+    },
+    {
+      "id": "nutrient-cycles",
+      "term": "Nutrient cycles",
+      "old_labels": [
+        "147"
+      ],
+      "new_labels": [
+        "141"
+      ]
+    },
+    {
+      "id": "onion-fly",
+      "term": "Onion fly",
+      "old_labels": [
+        "125"
+      ],
+      "new_labels": [
+        "122"
+      ]
+    },
+    {
+      "id": "onions-and-shallots",
+      "term": "Onions and shallots",
+      "old_labels": [
+        "66–67",
+        "124–127"
+      ],
+      "new_labels": [
+        "66–67",
+        "121–123"
+      ]
+    },
+    {
+      "id": "organic-growing",
+      "term": "Organic growing",
+      "old_labels": [
+        "146"
+      ],
+      "new_labels": [
+        "140"
+      ]
+    },
+    {
+      "id": "oriental-leaves",
+      "term": "Oriental leaves",
+      "old_labels": [
+        "68–69",
+        "128–129"
+      ],
+      "new_labels": [
+        "68–69",
+        "124–125"
+      ]
+    },
+    {
+      "id": "pak-choi-root-disturbance",
+      "term": "Pak choi, root disturbance",
+      "old_labels": [
+        "129"
+      ],
+      "new_labels": [
+        "125"
+      ]
+    },
+    {
+      "id": "parsnip",
+      "term": "Parsnip",
+      "old_labels": [
+        "70–71",
+        "110–112"
+      ],
+      "new_labels": [
+        "70–71",
+        "109–111"
+      ]
+    },
+    {
+      "id": "parsnip-canker",
+      "term": "Parsnip canker",
+      "old_labels": [
+        "110"
+      ],
+      "new_labels": [
+        "109"
+      ]
+    },
+    {
+      "id": "parsnip-rust-fungus",
+      "term": "Parsnip rust fungus",
+      "old_labels": [
+        "112"
+      ],
+      "new_labels": [
+        "111"
+      ]
+    },
+    {
+      "id": "paths",
+      "term": "Paths",
+      "old_labels": [
+        "152–153"
+      ],
+      "new_labels": [
+        "146–147"
+      ]
+    },
+    {
+      "id": "peas",
+      "term": "Peas",
+      "old_labels": [
+        "72–73",
+        "98–101",
+        "164"
+      ],
+      "new_labels": [
+        "72–73",
+        "98–101",
+        "158"
+      ]
+    },
+    {
+      "id": "phosphorus",
+      "term": "Phosphorus",
+      "old_labels": [
+        "147"
+      ],
+      "new_labels": [
+        "141"
+      ]
+    },
+    {
+      "id": "ph-soil",
+      "term": "pH, soil",
+      "old_labels": [
+        "150"
+      ],
+      "new_labels": [
+        "144"
+      ]
+    },
+    {
+      "id": "planting-out",
+      "term": "Planting out",
+      "old_labels": [
+        "161"
+      ],
+      "new_labels": [
+        "155"
+      ]
+    },
+    {
+      "id": "plant-supports",
+      "term": "Plant supports",
+      "old_labels": [
+        "164–165"
+      ],
+      "new_labels": [
+        "158–159"
+      ]
+    },
+    {
+      "id": "plot-choosing-a-site",
+      "term": "Plot, choosing a site",
+      "old_labels": [
+        "151"
+      ],
+      "new_labels": [
+        "145"
+      ]
+    },
+    {
+      "id": "plot-size-and-layout",
+      "term": "Plot, size and layout",
+      "old_labels": [
+        "151–153"
+      ],
+      "new_labels": [
+        "145–147"
+      ]
+    },
+    {
+      "id": "potassium",
+      "term": "Potassium",
+      "old_labels": [
+        "147"
+      ],
+      "new_labels": [
+        "141"
+      ]
+    },
+    {
+      "id": "potato-cyst-eelworm",
+      "term": "Potato cyst eelworm",
+      "old_labels": [
+        "130"
+      ],
+      "new_labels": [
+        "126"
+      ]
+    },
+    {
+      "id": "potatoes",
+      "term": "Potatoes",
+      "old_labels": [
+        "74–75",
+        "130–134"
+      ],
+      "new_labels": [
+        "74–75",
+        "126–130"
+      ]
+    },
+    {
+      "id": "potatoes-poor-quality",
+      "term": "Potatoes, poor quality",
+      "old_labels": [
+        "133"
+      ],
+      "new_labels": [
+        "129"
+      ]
+    },
+    {
+      "id": "powdery-mildew",
+      "term": "Powdery mildew",
+      "old_labels": [
+        "99",
+        "115"
+      ],
+      "new_labels": [
+        "99",
+        "113"
+      ]
+    },
+    {
+      "id": "powdery-scab",
+      "term": "Powdery scab",
+      "old_labels": [
+        "133"
+      ],
+      "new_labels": [
+        "129"
+      ]
+    },
+    {
+      "id": "radishes",
+      "term": "Radishes",
+      "old_labels": [
+        "76–77",
+        "142–144"
+      ],
+      "new_labels": [
+        "76–77",
+        "137–138"
+      ]
+    },
+    {
+      "id": "radishes-poor-root-quality",
+      "term": "Radishes, poor root quality",
+      "old_labels": [
+        "142"
+      ],
+      "new_labels": [
+        "137"
+      ]
+    },
+    {
+      "id": "red-spider-mite",
+      "term": "Red spider mite",
+      "old_labels": [
+        "115"
+      ],
+      "new_labels": [
+        "113"
+      ]
+    },
+    {
+      "id": "ring-spot",
+      "term": "Ring spot",
+      "old_labels": [
+        "123"
+      ],
+      "new_labels": [
+        "120"
+      ]
+    },
+    {
+      "id": "root-rot",
+      "term": "Root rot",
+      "old_labels": [
+        "117",
+        "139"
+      ],
+      "new_labels": [
+        "115",
+        "136"
+      ]
+    },
+    {
+      "id": "roots-checked-growth",
+      "term": "Roots, checked growth",
+      "old_labels": [
+        "142"
+      ],
+      "new_labels": [
+        "137"
+      ]
+    },
+    {
+      "id": "rosy-rustic-moth",
+      "term": "Rosy rustic moth",
+      "old_labels": [
+        "134"
+      ],
+      "new_labels": [
+        "130"
+      ]
+    },
+    {
+      "id": "rust",
+      "term": "Rust",
+      "old_labels": [
+        "125"
+      ],
+      "new_labels": [
+        "122"
+      ]
+    },
+    {
+      "id": "saddleback",
+      "term": "Saddleback",
+      "old_labels": [
+        "126"
+      ],
+      "new_labels": [
+        "122"
+      ]
+    },
+    {
+      "id": "sclerotinia-rot",
+      "term": "Sclerotinia rot",
+      "old_labels": [
+        "111",
+        "118"
+      ],
+      "new_labels": [
+        "110",
+        "116"
+      ]
+    },
+    {
+      "id": "seaweed",
+      "term": "Seaweed",
+      "old_labels": [
+        "147"
+      ],
+      "new_labels": [
+        "141"
+      ]
+    },
+    {
+      "id": "seed-sowing",
+      "term": "Seed sowing",
+      "old_labels": [
+        "161"
+      ],
+      "new_labels": [
+        "155"
+      ]
+    },
+    {
+      "id": "set-division",
+      "term": "Set division",
+      "old_labels": [
+        "126"
+      ],
+      "new_labels": [
+        "123"
+      ]
+    },
+    {
+      "id": "shade-and-sunlight",
+      "term": "Shade and sunlight",
+      "old_labels": [
+        "151",
+        "153"
+      ],
+      "new_labels": [
+        "145",
+        "147"
+      ]
+    },
+    {
+      "id": "shanking",
+      "term": "Shanking",
+      "old_labels": [
+        "127"
+      ],
+      "new_labels": [
+        "123"
+      ]
+    },
+    {
+      "id": "slopes",
+      "term": "Slopes",
+      "old_labels": [
+        "153"
+      ],
+      "new_labels": [
+        "147"
+      ]
+    },
+    {
+      "id": "slugs-and-snails",
+      "term": "Slugs and snails",
+      "old_labels": [
+        "105",
+        "113",
+        "116",
+        "121",
+        "128",
+        "130",
+        "139"
+      ],
+      "new_labels": [
+        "105",
+        "112",
+        "114",
+        "119",
+        "124",
+        "126",
+        "134"
+      ]
+    },
+    {
+      "id": "small-roots",
+      "term": "Small roots",
+      "old_labels": [
+        "110"
+      ],
+      "new_labels": [
+        "109"
+      ]
+    },
+    {
+      "id": "smothering-weeds",
+      "term": "Smothering weeds",
+      "old_labels": [
+        "159"
+      ],
+      "new_labels": [
+        "153"
+      ]
+    },
+    {
+      "id": "smut",
+      "term": "Smut",
+      "old_labels": [
+        "126"
+      ],
+      "new_labels": [
+        "123"
+      ]
+    },
+    {
+      "id": "soft-rot",
+      "term": "Soft rot",
+      "old_labels": [
+        "131",
+        "143"
+      ],
+      "new_labels": [
+        "127",
+        "138"
+      ]
+    },
+    {
+      "id": "soft-tubers",
+      "term": "Soft tubers",
+      "old_labels": [
+        "133"
+      ],
+      "new_labels": [
+        "129"
+      ]
+    },
+    {
+      "id": "soil-compaction",
+      "term": "Soil compaction",
+      "old_labels": [
+        "158"
+      ],
+      "new_labels": [
+        "152"
+      ]
+    },
+    {
+      "id": "soil-testing",
+      "term": "Soil testing",
+      "old_labels": [
+        "150"
+      ],
+      "new_labels": [
+        "144"
+      ]
+    },
+    {
+      "id": "spinach",
+      "term": "Spinach",
+      "old_labels": [
+        "82–83",
+        "135–136"
+      ],
+      "new_labels": [
+        "82–83",
+        "131"
+      ]
+    },
+    {
+      "id": "spinach-blight",
+      "term": "Spinach blight",
+      "old_labels": [
+        "135"
+      ],
+      "new_labels": [
+        "131"
+      ]
+    },
+    {
+      "id": "spinach-new-zealand-frost-damage",
+      "term": "Spinach, New Zealand (frost damage)",
+      "old_labels": [
+        "135"
+      ],
+      "new_labels": [
+        "131"
+      ]
+    },
+    {
+      "id": "spindly-sprouts",
+      "term": "Spindly sprouts",
+      "old_labels": [
+        "131"
+      ],
+      "new_labels": [
+        "127"
+      ]
+    },
+    {
+      "id": "splitting-cabbage-hearts",
+      "term": "Splitting, cabbage hearts",
+      "old_labels": [
+        "107"
+      ],
+      "new_labels": [
+        "106"
+      ]
+    },
+    {
+      "id": "splitting-roots-and-stems",
+      "term": "Splitting, roots and stems",
+      "old_labels": [
+        "110",
+        "114",
+        "131"
+      ],
+      "new_labels": [
+        "109",
+        "112",
+        "127"
+      ]
+    },
+    {
+      "id": "splitting-tomato-fruit",
+      "term": "Splitting, tomato fruit",
+      "old_labels": [
+        "137"
+      ],
+      "new_labels": [
+        "133"
+      ]
+    },
+    {
+      "id": "spraing",
+      "term": "Spraing",
+      "old_labels": [
+        "133"
+      ],
+      "new_labels": [
+        "129"
+      ]
+    },
+    {
+      "id": "squashes-and-pumpkins",
+      "term": "Squashes and pumpkins",
+      "old_labels": [
+        "84–85",
+        "115–119"
+      ],
+      "new_labels": [
+        "84–85",
+        "113–117"
+      ]
+    },
+    {
+      "id": "squashes-and-pumpkins-ripening",
+      "term": "Squashes and pumpkins, ripening",
+      "old_labels": [
+        "116"
+      ],
+      "new_labels": [
+        "114"
+      ]
+    },
+    {
+      "id": "staking",
+      "term": "Staking",
+      "old_labels": [
+        "165"
+      ],
+      "new_labels": [
+        "159"
+      ]
+    },
+    {
+      "id": "stem-bulb-eelworm",
+      "term": "Stem & bulb eelworm",
+      "old_labels": [
+        "126"
+      ],
+      "new_labels": [
+        "123"
+      ]
+    },
+    {
+      "id": "stem-rot",
+      "term": "Stem rot",
+      "old_labels": [
+        "117"
+      ],
+      "new_labels": [
+        "115"
+      ]
+    },
+    {
+      "id": "stem-rot-didymella",
+      "term": "Stem rot (Didymella)",
+      "old_labels": [
+        "140"
+      ],
+      "new_labels": [
+        "136"
+      ]
+    },
+    {
+      "id": "storage-rot-stem-damage",
+      "term": "Storage rot, stem damage",
+      "old_labels": [
+        "115"
+      ],
+      "new_labels": [
+        "113"
+      ]
+    },
+    {
+      "id": "sunscald",
+      "term": "Sunscald",
+      "old_labels": [
+        "118",
+        "140"
+      ],
+      "new_labels": [
+        "116",
+        "135"
+      ]
+    },
+    {
+      "id": "swede",
+      "term": "Swede",
+      "old_labels": [
+        "86–87",
+        "142–144"
+      ],
+      "new_labels": [
+        "86–87",
+        "137–138"
+      ]
+    },
+    {
+      "id": "swift-moth",
+      "term": "Swift moth",
+      "old_labels": [
+        "112"
+      ],
+      "new_labels": [
+        "111"
+      ]
+    },
+    {
+      "id": "thick-neck-onions-bull-neck",
+      "term": "Thick neck, onions (bull neck)",
+      "old_labels": [
+        "125"
+      ],
+      "new_labels": [
+        "122"
+      ]
+    },
+    {
+      "id": "tipburn",
+      "term": "Tipburn",
+      "old_labels": [
+        "122"
+      ],
+      "new_labels": [
+        "120"
+      ]
+    },
+    {
+      "id": "tomato-cages",
+      "term": "Tomato cages",
+      "old_labels": [
+        "165"
+      ],
+      "new_labels": [
+        "159"
+      ]
+    },
+    {
+      "id": "tomatoes-greenhouse",
+      "term": "Tomatoes, greenhouse",
+      "old_labels": [
+        "90–91",
+        "137–141"
+      ],
+      "new_labels": [
+        "90–91",
+        "132–136"
+      ]
+    },
+    {
+      "id": "tomatoes-outdoor",
+      "term": "Tomatoes, outdoor",
+      "old_labels": [
+        "92–93",
+        "137–141",
+        "165"
+      ],
+      "new_labels": [
+        "92–93",
+        "132–136",
+        "159"
+      ]
+    },
+    {
+      "id": "tomato-leaf-mould",
+      "term": "Tomato leaf mould",
+      "old_labels": [
+        "137"
+      ],
+      "new_labels": [
+        "132"
+      ]
+    },
+    {
+      "id": "tomato-moth",
+      "term": "Tomato moth",
+      "old_labels": [
+        "141"
+      ],
+      "new_labels": [
+        "135"
+      ]
+    },
+    {
+      "id": "turf-lifting-and-reusing",
+      "term": "Turf, lifting and reusing",
+      "old_labels": [
+        "160"
+      ],
+      "new_labels": [
+        "154"
+      ]
+    },
+    {
+      "id": "turnip",
+      "term": "Turnip",
+      "old_labels": [
+        "94–95",
+        "142–144"
+      ],
+      "new_labels": [
+        "94–95",
+        "137–138"
+      ]
+    },
+    {
+      "id": "turnip-mosaic-virus",
+      "term": "Turnip mosaic virus",
+      "old_labels": [
+        "144"
+      ],
+      "new_labels": [
+        "138"
+      ]
+    },
+    {
+      "id": "verticillium-wilt",
+      "term": "Verticillium wilt",
+      "old_labels": [
+        "118",
+        "140"
+      ],
+      "new_labels": [
+        "116",
+        "133"
+      ]
+    },
+    {
+      "id": "vine-borer",
+      "term": "Vine borer",
+      "old_labels": [
+        "119"
+      ],
+      "new_labels": [
+        "117"
+      ]
+    },
+    {
+      "id": "violet-root-rot",
+      "term": "Violet root rot",
+      "old_labels": [
+        "112"
+      ],
+      "new_labels": [
+        "111"
+      ]
+    },
+    {
+      "id": "virus-tomatoes",
+      "term": "Virus, tomatoes",
+      "old_labels": [
+        "138"
+      ],
+      "new_labels": [
+        "133"
+      ]
+    },
+    {
+      "id": "wart-disease",
+      "term": "Wart disease",
+      "old_labels": [
+        "134"
+      ],
+      "new_labels": [
+        "130"
+      ]
+    },
+    {
+      "id": "watering",
+      "term": "Watering",
+      "old_labels": [
+        "166"
+      ],
+      "new_labels": [
+        "160"
+      ]
+    },
+    {
+      "id": "waterlogging",
+      "term": "Waterlogging",
+      "old_labels": [
+        "166"
+      ],
+      "new_labels": [
+        "160"
+      ]
+    },
+    {
+      "id": "weeds-clearing-a-new-plot",
+      "term": "Weeds, clearing a new plot",
+      "old_labels": [
+        "151",
+        "157",
+        "159–160"
+      ],
+      "new_labels": [
+        "145",
+        "151",
+        "153–154"
+      ]
+    },
+    {
+      "id": "white-blister-white-rust",
+      "term": "White blister (white rust)",
+      "old_labels": [
+        "108"
+      ],
+      "new_labels": [
+        "107"
+      ]
+    },
+    {
+      "id": "white-rot-onions-and-leeks",
+      "term": "White rot (onions and leeks)",
+      "old_labels": [
+        "125"
+      ],
+      "new_labels": [
+        "122"
+      ]
+    },
+    {
+      "id": "white-tip",
+      "term": "White tip",
+      "old_labels": [
+        "126"
+      ],
+      "new_labels": [
+        "123"
+      ]
+    },
+    {
+      "id": "wigwams",
+      "term": "Wigwams",
+      "old_labels": [
+        "164"
+      ],
+      "new_labels": [
+        "158"
+      ]
+    },
+    {
+      "id": "windbreaks",
+      "term": "Windbreaks",
+      "old_labels": [
+        "165"
+      ],
+      "new_labels": [
+        "159"
+      ]
+    },
+    {
+      "id": "windowsill-raising-seedlings",
+      "term": "Windowsill, raising seedlings",
+      "old_labels": [
+        "161"
+      ],
+      "new_labels": [
+        "155"
+      ]
+    },
+    {
+      "id": "wire-stem",
+      "term": "Wire stem",
+      "old_labels": [
+        "107"
+      ],
+      "new_labels": [
+        "106"
+      ]
+    },
+    {
+      "id": "wireworm",
+      "term": "Wireworm",
+      "old_labels": [
+        "132"
+      ],
+      "new_labels": [
+        "128"
+      ]
+    },
+    {
+      "id": "withering-of-young-fruit",
+      "term": "Withering of young fruit",
+      "old_labels": [
+        "117"
+      ],
+      "new_labels": [
+        "115"
+      ]
+    },
+    {
+      "id": "wood-ash",
+      "term": "Wood ash",
+      "old_labels": [
+        "147"
+      ],
+      "new_labels": [
+        "141"
+      ]
+    }
+  ],
+  "draft_dependency": "Appendix references165 are candidate-only until appendix approval."
+}

@@ -1,0 +1,44 @@
+{
+  "book": "The Vegetable Guru",
+  "approved_by": "John Lennon",
+  "approved_date": "2026-12-01",
+  "currency": "GBP",
+  "market": "UK",
+  "approval": "Good. Let’s go with £15.99 for the paperback and £18.99 for the hardback. Please record those prices.",
+  "print_editions": {
+    "paperback": {
+      "cover_price": 15.99,
+      "status": "approved",
+      "printer_and_distribution": "Bookvault"
+    },
+    "hardback": {
+      "cover_price": 18.99,
+      "status": "approved",
+      "printer_and_distribution": "Bookvault"
+    }
+  },
+  "kindle": {
+    "price": null,
+    "status": "researched; £6.99 recommended, no price approved",
+    "channel": "Amazon Kindle",
+    "research": "KINDLE-REVIEW.html"
+  },
+  "scope": "Locally recorded UK cover prices, excluding customer postage. No overseas prices chosen. No supplier/account/ISBN metadata or production artwork changed.",
+  "earlier_proposal": "Supersedes assistant proposal of £16.99 paperback and £21.99 hardback in the market survey.",
+  "cost_model_context": {
+    "not_guaranteed_net_profit": true,
+    "standard_UK_print_quotes": {
+      "paperback": 6.37,
+      "hardback": 9.12
+    },
+    "great_british_bookshop_10_percent_model": {
+      "paperback_contribution": 8.02,
+      "hardback_contribution": 7.97
+    },
+    "other_retailers_35_percent_model": {
+      "paperback_contribution": 4.02,
+      "hardback_contribution": 3.22
+    },
+    "limits": "Before other costs, any separately applicable service VAT, promotional deductions and returns. Customer postage assumed separate. Uses standard print quotes rather than assuming bookshop production discounts."
+  }
+}

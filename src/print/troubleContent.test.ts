@@ -8,15 +8,15 @@ describe('Troubles print content',()=>{
   for(const [category,palette] of Object.entries(palettes)){
    expect(troublePalette({source_heading:'test',applies_to:['a']},{a:{category}})).toEqual(palette);
   }
-  const veg={a:{category:'Root Crops'},b:{category:'Brassicas'},c:{category:'Unrecognised'}};
+  const veg={a:{category:'Roots & Onions'},b:{category:'Brassicas'},c:{category:'Unrecognised'}};
   for(const applies_to of [[],['a','b'],['missing'],['a','missing'],['c']]){
    expect(troublePalette({source_heading:'test',applies_to},veg)).toEqual({highlight:'#808580',pageBackground:'#F8F8F7'});
   }
  });
  it('uses vegetable palette or grey for mixed, missing or unknown categories',()=>{
-  const veg={a:{category:'Root Crops'},b:{category:'Root Crops'},c:{category:'Brassicas'}};
+  const veg={a:{category:'Roots & Onions'},b:{category:'Roots & Onions'},c:{category:'Brassicas'}};
   const group={source_heading:'test',applies_to:['a','b']};
-  expect(troubleColour(group,veg)).toBe('#D85B00');
+  expect(troubleColour(group,veg)).toBe(palettes['Roots & Onions'].highlight);
   for(const applies_to of [[],['a','c'],['a','missing']])expect(troubleColour({...group,applies_to},veg)).toBe('#808580');
  });
  it('uses only approved current summaries and falls back without blocking export',()=>{

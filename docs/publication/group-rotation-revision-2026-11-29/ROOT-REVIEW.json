@@ -1,0 +1,130 @@
+{
+  "status": "Complete review candidate; author approval not inferred",
+  "root_visual_reviews": [
+    {
+      "path": "docs/publication/group-rotation-revision-2026-11-29/assembly/navigation/Contents-Pages-2-3-1.png",
+      "sha256": "1eb5f1349c7e2f477d6d68e7f046411e95591e65adf110ea6a3a262cd3718e47",
+      "finding": "Clear subsection hierarchy and legible unchanged-sized navigation; no clipping observed"
+    },
+    {
+      "path": "docs/publication/group-rotation-revision-2026-11-29/assembly/navigation/Contents-Pages-2-3-2.png",
+      "sha256": "3a5383d006e1ea69a16fed58019fa6cb93506362dd263503ec9d73a9c53fc521",
+      "finding": "Clear subsection hierarchy and legible unchanged-sized navigation; no clipping observed"
+    },
+    {
+      "path": "docs/publication/group-rotation-revision-2026-11-29/assembly/navigation/Guides-Divider-7-1.png",
+      "sha256": "87c15cf56d27bacfbf255672f6ee280846fed51228ca64f89a08b17e1a902bf7",
+      "finding": "Clear subsection hierarchy and legible unchanged-sized navigation; no clipping observed"
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/palette/after-65.png",
+      "sha256": "90b608424981c6da512f8afc97dbf6c0d0051f0a14e49e0a576bcd43c89f0f0e",
+      "finding": "Root visual review passed: category colour and native lettering legible, instructional/botanical artwork intact; pilot retains old folio before assembly remapping."
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/palette/after-112.png",
+      "sha256": "c6cb980c3a0f42b68026a203f256100c32abfdf02f9238ca0751202f5ae1b641",
+      "finding": "Dual category header fits; final paper uniform cream; primary teal card and original illustrations retained."
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/palette/after-121.png",
+      "sha256": "f31b6b98c51fabb021be288c9cc283a33fc06898bb5fd940ee8eb12c0a98a3c6",
+      "finding": "Corrected paper uniform cream; orange Roots & Onions treatment clear; source artwork retained."
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/renders/folio-112.jpg",
+      "sha256": "7e525e157b6f2c6491ac1cb99a1e13b8465c172a84eebc92fafc4778af9696f5",
+      "finding": "Final Celery dual header and uniform cream paper pass; no clipping.",
+      "full_pdf_sha256": "213cb4242fd2f20c74e317f8809004f72fb526ead1f266732a9e14890e057338"
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/renders/spread-166-167.jpg",
+      "sha256": "6392b7b5b556f8939a62b124947cd566b9375d277d1adfdafc819967cc129880",
+      "finding": "Final full-membership map and four-year planning table fit with legible copy, clear source/footer separation.",
+      "full_pdf_sha256": "213cb4242fd2f20c74e317f8809004f72fb526ead1f266732a9e14890e057338"
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/Oriental-Leaves-Rotation-Note.png",
+      "sha256": "60a7af5b5764ffe222e695a447b92cde072f647402015a93626c0bc82275220c",
+      "finding": "Rebased final note clear of title, decorative hero and introduction; current Brassicas title-dot accent visible."
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/palette/after-54.png",
+      "sha256": "c6f3de9aba2cdd5fb01d77d97a8bfe33117b8af0538df46372df70150fbe391f",
+      "finding": "Garlic terminal dot now orange, matching Roots & Onions; original title, diagram and illustration clear."
+    }
+  ],
+  "data_receipts_reviewed": [
+    "data/README.md",
+    "data/SAVE-RECEIPT.json",
+    "data/BOOK-SAVE-RECEIPT.json",
+    "data/LAYOUT-CATEGORY-AUDIT.json",
+    "data/LAYOUT-REBASE-RECEIPT.json",
+    "data/CHECKS.json"
+  ],
+  "text_contrast_report": "PALETTE-READABILITY.json",
+  "oriental_note_layout": "Final 9pt, 249.471pt-wide native note fits clear of decorative hero; all existing text and 4 image streams retained exactly.",
+  "resolved_or_pending_findings": [
+    "Rotation photo examples explicitly map to groups 1, 2 and 4; correct four-year table supplied.",
+    "All seven swatches visible in basic explanation.",
+    "Appendix overflow and missing arrow glyph corrected.",
+    "Spacing below lower orange panel on143 corrected.",
+    "Approved broad-bean/kale photo versions restored and root visually compared final143 to preserved baseline.",
+    "Celery dual category header and native legacy paper correction visually passed.",
+    "All 44 title dots match the seven group accents;129-page preservation rerun passed.",
+    "Final 172-page checks and combined independent visual review passed.",
+    "Online delivery failed at service discovery; local files verified and available."
+  ],
+  "layout_metadata_review": "26 category-only dependency rebases authorised after matching complete pre-migration inputs; nine pre-existing stale layouts left flagged.",
+  "oriental_note_receipt": "output/pdf/group-rotation-revision-2026-11-29/Oriental-Leaves-Rotation-Note.json",
+  "final_full_pdf_sha256": "ff4d90cf9b883231a8e49a84f2207a630cb130628a0a0bb7e8d4ebdf9d109a5b",
+  "final_browsing_sha256": "5affa03dcf9af8309dbcac8db8cfe53085e50bfd2be91f0577b7d647f4bfcc87",
+  "historical_root_reviews": [
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/palette/after-64.png",
+      "sha256": "bd807ea721ef04ae12d53231d283d8cf92bf7f3d2bebf8dcd4d5f226f93f84ae",
+      "finding": "Root visual review passed: category colour and native lettering legible, instructional/botanical artwork intact; pilot retains old folio before assembly remapping.",
+      "status": "Historical inspected rendering; superseded by bounded title-dot correction or rebased overlay"
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/palette/after-68.png",
+      "sha256": "7cccba710059877e2b9b3da5d050151acee13c80203d13f001fce23d87eb7894",
+      "finding": "Root visual review passed: category colour and native lettering legible, instructional/botanical artwork intact; pilot retains old folio before assembly remapping.",
+      "status": "Historical inspected rendering; superseded by bounded title-dot correction or rebased overlay"
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/palette/after-113.png",
+      "sha256": "3faca6223f264e7c170ad9e36a7cae6f9b7a6466d0cf0fe18802e16b273494ea",
+      "finding": "Root visual review passed: category colour and native lettering legible, instructional/botanical artwork intact; pilot retains old folio before assembly remapping.",
+      "status": "Historical inspected rendering; superseded by bounded title-dot correction or rebased overlay"
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/Oriental-Leaves-Rotation-Note.png",
+      "sha256": "4b1051741b62db2317fafd7d8e8aed9bbf8b89c08be9d8bd8f75311c213a576b",
+      "finding": "Native9pt rotation exception clear of title, hero and introduction; original lettering/image resources preserved.",
+      "status": "Historical inspected rendering; superseded by bounded title-dot correction or rebased overlay"
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/renders/spread-86-87.jpg",
+      "sha256": "68ed3f1acf86b97bc31d620b0e3e18f73cc5a94e77a0ddf840dc8181338ac132",
+      "finding": "Final opening Perennials & Mushrooms pair: coherent slate headers and panels, facing gutter/folios and original artwork clear.",
+      "full_pdf_sha256": "213cb4242fd2f20c74e317f8809004f72fb526ead1f266732a9e14890e057338",
+      "status": "Historical inspected rendering; superseded by bounded title-dot correction or rebased overlay"
+    },
+    {
+      "path": "output/pdf/group-rotation-revision-2026-11-29/renders/folio-060.jpg",
+      "sha256": "3503d6d4e83b8d5e7fc10d02a7ecb86eab352fec1485c5b6ae1830e71fb7b1c4",
+      "finding": "Final Oriental Leaves folio60 and native rotation exception clear; guide art/body retained.",
+      "full_pdf_sha256": "213cb4242fd2f20c74e317f8809004f72fb526ead1f266732a9e14890e057338",
+      "status": "Historical inspected rendering; superseded by bounded title-dot correction or rebased overlay"
+    }
+  ],
+  "full_visual_coverage": "See assembly/VISUAL-REVIEW.json and GUIDE-VISUAL-REVIEW.json: all 172 pages inspected before final title-dot-only correction; bounded final colour delta and repaired headers reviewed. Root separately reviewed the named samples here.",
+  "remaining_work": [
+    "Author review of new prose, palette and rendered layouts.",
+    "Deferred physical-proof colour/brightness review and background image-resolution uplift before next print upload."
+  ],
+  "assembly_delivery_reviewed": "assembly/DELIVERY.json",
+  "final_visual_review_reviewed": "assembly/VISUAL-REVIEW.json",
+  "final_oriental_override_sha256": "cc7c3a8aae829eb21510f07e265cbf02bba0b5304b6c7b771885aa7f544dd5a7"
+}

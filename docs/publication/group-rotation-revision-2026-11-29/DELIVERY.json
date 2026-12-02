@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "status": "COMPLETE_REVIEW_CANDIDATE",
+  "scheme_authorised": true,
+  "new_rendered_material_author_approved": false,
+  "page_count": 172,
+  "primary_delivery_files": [
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/explanation/Vegetable-Guru-Growing-Groups-Five-Page-Review.pdf",
+      "bytes": 34136282,
+      "sha256": "80b8426b69db422efea2f7083241deffc34522afb8171dec648d3e29720b6f21"
+    },
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/Vegetable-Guru-Interior-Seven-Groups-2026-11-29-Browsing.pdf",
+      "bytes": 78095271,
+      "sha256": "5affa03dcf9af8309dbcac8db8cfe53085e50bfd2be91f0577b7d647f4bfcc87"
+    },
+    {
+      "path": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/group-rotation-revision-2026-11-29/Vegetable-Guru-Interior-Seven-Groups-2026-11-29.pdf",
+      "bytes": 209272192,
+      "sha256": "ff4d90cf9b883231a8e49a84f2207a630cb130628a0a0bb7e8d4ebdf9d109a5b"
+    }
+  ],
+  "assembly_delivery": "assembly/DELIVERY.json",
+  "five_page_review": "explanation/DELIVERY.json",
+  "root_review": "ROOT-REVIEW.json",
+  "source_data_checks": "data/CHECKS.json",
+  "data_save_receipts": [
+    "data/SAVE-RECEIPT.json",
+    "data/BOOK-SAVE-RECEIPT.json",
+    "data/LAYOUT-REBASE-RECEIPT.json"
+  ],
+  "preserved_baselines": "PRESERVED-BASELINES.json",
+  "protected_hashes_verified_unchanged": {
+    "output/pdf/interior-refresh-2026-11-29/Vegetable-Guru-Interior-Refresh-2026-11-29.pdf": "b7406140e4ad2e4032704c6a42186c5f96f105bb8a12fdbf7cf46c1e88d3bd8d",
+    "output/pdf/current/Vegetable-Guru-Interior.pdf": "99f0f0e9e2416d24fc1208089f6f044314e7929e0fadf640be0a248e9bc1f7d8",
+    "output/pdf/bookvault-quality-restored-2026-11-23/Vegetable-Guru-Interior-Original-Margins.pdf": "3a71d0011d7d12f29a13ce35f94f0068b5e3cc798d24a68a5a4d6cf07903fb59",
+    "output/pdf/bookvault-second-proof-2026-11-22/cover/Vegetable-Guru-Second-Proof-Cover-CMYK.pdf": "a37c9d4216c14643bd7bb46c9fd066bf12fe400a6301365e01b997a8e0821a8e"
+  },
+  "online_delivery": "LIBRARY.json",
+  "online_delivery_status": "FAILED_AT_SERVICE_DISCOVERY",
+  "local_files_ready": true,
+  "official_edition_promoted": false,
+  "supplier_upload": false,
+  "git_commit_or_push": false,
+  "deferred": [
+    "Author review of new explanatory copy, colour treatment and layout",
+    "Physical-proof colour/brightness assessment and background resolution uplift before next print upload"
+  ]
+}

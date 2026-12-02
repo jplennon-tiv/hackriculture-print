@@ -1,0 +1,87 @@
+{
+  "status": "Review only; not installed",
+  "fullBookUnchanged": true,
+  "sourceSHA256": "0625cd8ec22231cf8b43d160556be1726bd5f5ecf510b13a6ce0caea630e2d82",
+  "rgbSourceSHA256": "f87ea66a3dcd06314e518e627c54e574dabac31a31a3035aba69013ad8e1f682",
+  "pages": [
+    {
+      "folio": 10,
+      "backgroundSources": [
+        {
+          "originalFolio": 10,
+          "oldCategory": "Root Crops",
+          "originalImageSamplesPreserved": true,
+          "coverageCorrections": [
+            {
+              "image": "X33.png",
+              "change": "PDF coverage mask removes pale square frame; original symbol samples retained"
+            },
+            {
+              "image": "X36.png",
+              "change": "PDF coverage mask removes pale square frame; original symbol samples retained"
+            }
+          ]
+        }
+      ],
+      "obsoleteBleedStripsRemoved": [
+        "/R351",
+        "/R352"
+      ],
+      "pdf": "output/pdf/interior-detail-fixes-2026-11-30/Vegetable-Guru-Jerusalem-Artichoke-Colour-Fix-Review.pdf",
+      "sha256": "2bf5ce9185e91699c4bd73561bec446a3fc0ebcfe11b9de2a8a412527e51371a",
+      "nativeTextUnchanged": true
+    },
+    {
+      "folio": 71,
+      "backgroundSources": [
+        {
+          "originalFolio": 71,
+          "oldCategory": "Root Crops",
+          "originalImageSamplesPreserved": true,
+          "coverageCorrections": []
+        }
+      ],
+      "pdf": "output/pdf/interior-detail-fixes-2026-11-30/Vegetable-Guru-Parsnip-Colour-Fix-Review.pdf",
+      "sha256": "96fee6ad893602f03aa8f16e41e00685fe20a8148327827b1a8dc36ccdb3fa39",
+      "nativeTextUnchanged": true
+    },
+    {
+      "folio": 81,
+      "backgroundSources": [
+        {
+          "originalFolio": 81,
+          "oldCategory": "Root Crops",
+          "originalImageSamplesPreserved": true,
+          "coverageCorrections": []
+        }
+      ],
+      "pdf": "output/pdf/interior-detail-fixes-2026-11-30/Vegetable-Guru-Salsify-Scorzonera-Colour-Fix-Review.pdf",
+      "sha256": "105937677ebc9cd8104a26a637fa7da7b15f1de4a2f89eb498ebf933dac1f2bf",
+      "nativeTextUnchanged": true
+    },
+    {
+      "folio": 110,
+      "backgroundSources": [
+        {
+          "originalFolio": 111,
+          "oldCategory": "Root Crops",
+          "originalImageSamplesPreserved": true,
+          "coverageCorrections": [
+            {
+              "image": "Image0.png",
+              "change": "PDF inset backdrop coverage only; neutral checkerboard keyed out, coloured/dark strokes and 2-pixel guard preserved",
+              "transparentPixels": 64369
+            }
+          ]
+        }
+      ],
+      "obsoleteBleedStripsRemoved": [
+        "/R2027",
+        "/R2098"
+      ],
+      "pdf": "output/pdf/interior-detail-fixes-2026-11-30/Vegetable-Guru-Carrot-Parsnip-Troubles-Colour-Fix-Review.pdf",
+      "sha256": "c7c9184ecccd24514a85335c7639e3ef3648e97200ec40b6f1d17466509678c9",
+      "nativeTextUnchanged": true
+    }
+  ]
+}

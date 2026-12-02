@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-01",
+  "actor": "admin-correction: John selected PERENNIAL CROPS on 1 December 2026; label-only change recorded by AI:Codex",
+  "beforeRevision": "77f65031a7cc06fee397b2961549d9d09f63767a221b89be8ca39474c874d3d9",
+  "bookRevision": "9cc36a88638b1bbee96d79307626b13ad5303692f531a63e0b252b842f3ddfb3",
+  "fingerprints": {
+    "/Users/johnlennon/Documents/web_site/hackriculture-data/vegetables/artichoke_globe/artichoke_globe.json": "14533e41bf7ab148e68feb8daf78cdff84ff9d53ce82ca35a8dbbe880e789d12",
+    "/Users/johnlennon/Documents/web_site/hackriculture-data/vegetables/artichoke_jerusalem/artichoke_jerusalem.json": "cd8d58705151b3226b76214223f12e9bcc800757e7aba3c67e74cc8ac163db55",
+    "/Users/johnlennon/Documents/web_site/hackriculture-data/vegetables/asparagus/asparagus.json": "2247b24479f48bcda0436c405a4ed61d53f715c791f4ee4673b9ce69c402de1d",
+    "/Users/johnlennon/Documents/web_site/hackriculture-data/vegetables/mushroom/mushroom.json": "a86fd0caa7ba353dee03d8260068b417eeda4b32287100f64cc6969f4539a449",
+    "/Users/johnlennon/Documents/web_site/hackriculture-data/vegetables/rhubarb/rhubarb.json": "5ab72cd18a1405668622864ee1beb74160d789f6c969c1b909880bfaf2753028",
+    "/Users/johnlennon/Documents/web_site/hackriculture-data/book-layout/contents.json": "4fd0df189a333ab6ada9c73dfb8c0517d582b837f569a042fb7d896072fb72ff",
+    "/Users/johnlennon/Documents/web_site/hackriculture-data/vegetable_groups.json": "8e24c1ed0eab34cac7ca2927dd3a4d423a9c4710b71ac1f955c6a6e43cc08bdf",
+    "/Users/johnlennon/Documents/web_site/hackriculture-data/growing_rotation.json": "616778c0d35d81c9dbe44965cdade6dc016ac75684d734920361378635c70f4e",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/src/print/familyThemes.json": "e54187d1b5c9697597e8936267baf3cc654740fadae3a34e3d0661c4a7f66d06",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/src/print/vegetable_palettes.json": "8aeb5f912ebc131c3e2a15a675f6a2334835a79c2c7bfe10bf75e036dfd11f3f",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/interior-revisions-2026-11-30/colour-review/STAGED-PALETTES.json": "de8de479d48aa50d12902880f86f2efed7adc69b28332d5dc8cdacc55ab72285",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/interior-revisions-2026-11-30/rotation-planning/copy.json": "0234e3fb34031dc9f9937de4a529d6d40a343f1fa3674aa9cbfb62fa1993b15b",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/interior-revisions-2026-11-30/appendix-summary/copy.json": "447a8cb21c940cfa5fa5ddead39dbc82bddfbb5e6251a3de7758f75ebdc2aab8",
+    "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/interior-refresh-2026-11-30/index/build_index.py": "01d0405af8193476d945678a62ac222717bd233b81979fded26cdf8fd2e6657a"
+  },
+  "checks": {
+    "guides": 44,
+    "groups": 7,
+    "stages": 4,
+    "annualGuides": 39,
+    "outsideAnnualCycle": 5,
+    "familyChecks": 9,
+    "mixedGuideExceptions": 2
+  },
+  "layoutChecks": [
+    {
+      "key": "artichoke_globe",
+      "categoryDependencyUpdated": true,
+      "previousWarning": null,
+      "bodyLayoutUnchanged": true,
+      "approvalAndLocksUnchanged": true
+    },
+    {
+      "key": "artichoke_jerusalem",
+      "categoryDependencyUpdated": true,
+      "previousWarning": null,
+      "bodyLayoutUnchanged": true,
+      "approvalAndLocksUnchanged": true
+    },
+    {
+      "key": "asparagus",
+      "categoryDependencyUpdated": false,
+      "previousWarning": "Vegetable saved layout: layout source changed; automatic fitting used.",
+      "bodyLayoutUnchanged": false,
+      "approvalAndLocksUnchanged": true
+    },
+    {
+      "key": "mushroom",
+      "categoryDependencyUpdated": false,
+      "previousWarning": "Vegetable saved layout: layout source changed; automatic fitting used.",
+      "bodyLayoutUnchanged": false,
+      "approvalAndLocksUnchanged": true
+    },
+    {
+      "key": "rhubarb",
+      "categoryDependencyUpdated": true,
+      "previousWarning": null,
+      "bodyLayoutUnchanged": true,
+      "approvalAndLocksUnchanged": true
+    }
+  ]
+}
