@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-04",
+  "status": "Approved by John on 4 December 2026; pending next print assembly",
+  "oldPhrase": "organic is mainstream gardening now, and the world is a better place for it.",
+  "newPhrase": "organic is respectable gardening now, and the world is a better place for it.",
+  "unchangedEarlierSentence": "Now organic gardening is mainstream.",
+  "portraitDecision": "John retained the original tomato portrait, accepting its duplication on the rear cover; all 4 December replacement trials are closed and not selected.",
+  "logicalFolio": 5,
+  "physicalPageAfterApprovedNewTitleLeaf": 7,
+  "sourcePage": {
+    "path": "output/pdf/channel-portrait-search-2026-12-04/baseline-introduction.pdf",
+    "sha256": "dc62e57cd7b4bbe2da32cc622d60ea1a8d8841467c06bac2404d59eb77b0d918"
+  },
+  "layeredMaster": {
+    "path": "docs/publication/artwork-proposals/2026-11-25-introduction-oval-layout-01/Vegetable-Guru-Introduction-Oval-Trial.pdf",
+    "sha256": "9a3d6eabfdff06d0b546b9b18a67fce4815e9dec097ec5e52445a159019326a5"
+  },
+  "output": {
+    "path": "output/pdf/introduction-respectable-2026-12-04/Vegetable-Guru-Introduction-Respectable-Gardening.pdf",
+    "sha256": "ed94b6482fef1f5056cce6d13c8156443d25a83d2d84e3594ef5a23a7a972d46"
+  },
+  "changedPixelBoundsAt144dpi": [
+    522,
+    622,
+    631,
+    640
+  ],
+  "checks": [
+    "Exact extracted text differs only in the requested word",
+    "Earlier mainstream sentence preserved",
+    "All source image streams identical, including original tomato portrait and lower 1991 photograph",
+    "Rendered differences confined to the changed line",
+    "Original page geometry, native fonts, captions, photo clips and body positions retained",
+    "Protected source hashes unchanged"
+  ],
+  "scope": "Print component only; both units share this measurement-neutral page. No full-book rebuild, Kindle re-upload, supplier upload or order.",
+  "portraitDecisionRecord": {
+    "date": "2026-12-04",
+    "authority": "The new image is ok but I have decided I still like the original better - I can live with the duplication. Let's stick with the tomatoes.",
+    "selection": "Original tomato portrait in the approved Introduction",
+    "duplicateOnRearCoverAccepted": true,
+    "replacementTrials": "Closed, not selected; retain historical files but do not assemble them",
+    "retainedCaption": "Still from the author’s / YouTube channel 2026"
+  },
+  "copyAuthority": "Explicit user request on 4 December: replace “organic is mainstream gardening now, and the world is a better place for it.” with “organic is respectable gardening now, and the world is a better place for it.”",
+  "visualReview": "Actual page and facing spread inspected; independent Poppler rendering inspected. Corrected word fits the existing line.",
+  "assembly": "Use this native component for logical folio 5 in the next print assembly; keep all frozen approved masters intact.",
+  "approval": {
+    "path": "docs/publication/introduction-respectable-2026-12-04/APPROVAL.json",
+    "userStatement": "Good work - approved.",
+    "date": "2026-12-04"
+  }
+}

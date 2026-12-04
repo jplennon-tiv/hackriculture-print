@@ -1,5 +1,7 @@
 # Netting — approved two-page section
 
+**4 December working revision:** [Permanent fruit-cage paragraph](../../../fruit-cage-copy-2026-12-04/README.md) applies John’s replacement sentence to the current photographic page, logical 156 / physical 158 after the new leaf. John approved this correction on 4 December. The October approval, illustrations and folios below remain historical evidence.
+
 29 October 2026. [Open the PDF](../../../../../output/pdf/topic-pages/netting-revised-draft.pdf)
 or [facing preview](spread.png). This replaces the Netting page in the initial
 28 October review. **John approved this section on 29 October:** “That's much

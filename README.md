@@ -79,6 +79,7 @@ compositions; they do not build the current full preview.
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | Standing work, editorial, data and verification rules |
 | [Current handover](docs/handover/START-HERE.md) | Current scope, decisions, next actions and exact resume links |
+| [Kindle maintenance and rebuild](docs/publication/kindle-full-draft-2026-12-01/MAINTENANCE.md) | Reflowable EPUB, changes from print, source updates, rebuilds and external backup |
 | [Shared data](SHARED-DATA.md) | Canonical ownership, safe writes and retained catalogue policy |
 | [Book design system](docs/BOOK-DESIGN-SYSTEM.md) | Shared colour, typography, geometry and section relationships, with approval status |
 | [Book guide style](docs/BOOK-PRINT-STYLE.md) | Detailed approved compact vegetable/Troubles composition and fit rules |

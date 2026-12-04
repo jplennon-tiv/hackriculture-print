@@ -18,12 +18,25 @@
     }
   },
   "kindle": {
-    "price": null,
-    "status": "researched; £6.99 recommended, no price approved",
+    "price": 6.99,
+    "status": "approved_and_saved_in_both_KDP_drafts",
     "channel": "Amazon Kindle",
-    "research": "KINDLE-REVIEW.html"
+    "research": "KINDLE-REVIEW.html",
+    "royalty_percent": 35,
+    "approved_by": "John Lennon",
+    "approved_date": "2026-12-03",
+    "approval": "Thanks. Let's go with £6.99 and the 35% royalty option for both editions.",
+    "editions": [
+      "Traditional",
+      "Metric"
+    ],
+    "uk_delivery_charge": 0,
+    "uk_royalty_per_sale": 2.45,
+    "save_confirmation": "Save Successful! observed for both drafts on 3 December 2026",
+    "international_pricing": "Amazon automatic conversion from the approved UK price; USD 9.10. No separately chosen local-market prices.",
+    "published": false
   },
-  "scope": "Locally recorded UK cover prices, excluding customer postage. No overseas prices chosen. No supplier/account/ISBN metadata or production artwork changed.",
+  "scope": "UK print cover prices exclude customer postage. Kindle UK price and 35% royalties approved 3 December and saved in both unpublished KDP drafts; overseas Kindle prices use Amazon automatic conversion. Bookvault listings, Nielsen metadata and production artwork unchanged.",
   "earlier_proposal": "Supersedes assistant proposal of £16.99 paperback and £21.99 hardback in the market survey.",
   "cost_model_context": {
     "not_guaranteed_net_profit": true,

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-04",
+  "sourcePath": "/Users/johnlennon/Documents/web_site/hackriculture-resources/summaries/nutrient-cycles/copy.json",
+  "beforeSha256": "6c5ea39dcd25ede8da9c17623e6c53bfd465f8ec7a5182dc3bf92141660d74c3",
+  "afterSha256": "bfc60b53632cb2b1d7ef11d486439b8ed5698e2681b3e78b90a441cc0ece999d",
+  "changedFields": [
+    "revision",
+    "status",
+    "units",
+    "measurements.seaweedDepth",
+    "examples[key=seaweed].text"
+  ],
+  "oldPhrase": "6 inches / 15 cm",
+  "token": "{seaweedDepth}",
+  "values": {
+    "imperial": "6 inches",
+    "metric": "15 cm"
+  },
+  "canonicalRecordsChanged": false,
+  "reason": "No corresponding core crop/Troubles depth exists; the erroneous hard-coded dual value belongs to the editable topic-page JSON."
+}

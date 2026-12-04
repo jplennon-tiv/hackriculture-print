@@ -6,6 +6,8 @@ assumptions. **Current scope, decisions, component status and next actions are
 maintained in [the handover](../handover/START-HERE.md).** Do not treat older
 recommendations or quote specifications as a current work queue.
 
+For the current reflowable ebook, see the [Kindle draft and revision record](kindle-full-draft-2026-12-01/README.md) and its [maintenance and release handover](kindle-full-draft-2026-12-01/MAINTENANCE.md).
+
 ## Current proof and next session
 
 **Second proof ordered by John, 23 November.** The [production record](bookvault-second-proof-2026-11-22/README.md) owns the exact supplier-approved 174-page interior and corrected cover. The [order confirmation](bookvault-second-proof-2026-11-22/ORDER-CONFIRMATION.json) records John's statement and retained file hashes; no new order reference or delivery date was supplied. Standard settings remain 185 × 240 mm, 150 gsm coated text, standard 250 gsm cover board, matt lamination and standard inkjet.

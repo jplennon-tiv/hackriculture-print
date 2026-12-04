@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-03",
+  "status": "both_kindle_editions_submitted_in_review_user_reported",
+  "isbnAllocation": "Six reservations saved in ../isbn-registration-2026-12-01/ALLOCATION.json; no Nielsen title metadata submitted",
+  "traditionalKindle": {
+    "path": "output/kindle/full-draft-2026-12-03-compact-layout-v6/The-Vegetable-Guru-Traditional-Kindle-Compact-Layout.epub",
+    "bytes": 67332373,
+    "sha256": "3269c003d490b2b15363702a1b37238b13ac1e0d2607e18e7c15412a930dace5",
+    "verified": [
+      "89 reading documents, 1524 internal links and 544 image assets verified",
+      "64 ZIP members changed; all image bytes and all non-calendar prose unchanged",
+      "88 calendars checked: all 1416 task-month states preserved; original labels retained for multiple establishment tasks",
+      "All six approved print PDF hashes preserved",
+      "Exact v6 EPUB verified inside KPF; Enhanced Typesetting Supported; conversion success, 0 errors and 0 quality issues"
+    ],
+    "proofreadingCoverage": "Package-wide text scans plus manual reading of Introduction and most Techniques chapters. Not a completed book-wide proofread.",
+    "uiCoverage": "Exact v6 Amazon Phone size 3: Asparagus calendars at locations 631/651 and Globe Artichoke calendars at 309/331; Month and Harvest headings unbroken, multiword headings wrap between words, month rows and multi-task entries readable. Exact v6 Amazon Kindle E-Reader size 3: Globe Artichoke calendar at location 311, readable headings and rows. Exact v6 local Phone Bookerly size 6: Globe Artichoke header readable. Earlier v3 checks of unchanged compact contents and reduced images remain applicable. This is a scoped layout review, not completed full-book proofreading.",
+    "additionalObservation": "technique-140.xhtml has ground -you; minor punctuation spacing inherited from shared print copy, flagged for the next controlled correction.",
+    "pending": [
+      "Complete proofreading and remaining device/link review before publication",
+      "Review automatically converted international prices, final listing metadata and Select decision before release"
+    ],
+    "kdp": {
+      "draftId": "A18JR5VH5IEV52",
+      "draftUrl": "https://kdp.amazon.com/en_US/title-setup/kindle/A18JR5VH5IEV52/pricing",
+      "state": "Submitted by John; In Review, user-reported 3 December 2026. Not yet verified live.",
+      "manuscriptUpload": "Compact-layout-v6 uploaded 3 December 2026 17:49 GMT; File processing complete and Manuscript check complete observed; final online preview reviewed and Save Successful observed after returning.",
+      "cover": {
+        "path": "output/kindle/full-draft-2026-12-03-isbn-and-cover/The-Vegetable-Guru-Traditional-Kindle-Cover.jpg",
+        "width": 1974,
+        "height": 2560,
+        "bytes": 1691964,
+        "sha256": "b87f87090aa87d2c1834e3a7d9bf7947e05fbab5b7b4d5165fd2c6e6ee8bf0eb",
+        "state": "Cover uploaded successfully"
+      },
+      "qualityCheck": {
+        "imageIssues": 0,
+        "spellingFlags": [
+          "Redbor (Redbor F1 kale, location 3429)",
+          "Sweetbell (Sweetbell F1 turnip, location 5998)"
+        ],
+        "action": "Both reviewed in context and ignored as cultivar names; no manuscript changes; content page then reported no spelling or image issues",
+        "latestLayoutResult": "Exact v6 online preview: 0 open spelling issues and 0 image issues; 2 previously ignored cultivar names retained. Content page reports no spelling errors or image issues."
+      },
+      "deliverySizeMB": 33.98,
+      "pricingScenario": {
+        "status": "Approved by John and saved in the unpublished draft on 3 December 2026",
+        "savedGBP": 6.99,
+        "savedRoyaltyPlanPercent": 35,
+        "uk70Percent": {
+          "deliveryGBP": 3.4,
+          "royaltyGBP": 2.51
+        },
+        "uk35Percent": {
+          "deliveryGBP": 0,
+          "royaltyGBP": 2.45
+        },
+        "automaticUSD": 9.1,
+        "usDisplayedComparison": {
+          "deliveryUSD70": 5.1,
+          "royaltyUSD70": 2.8,
+          "royaltyUSD35": 3.18
+        },
+        "source": "Authenticated KDP pricing page: 35% selected, £6.99 entered, £0 delivery and £2.45 royalty displayed, Save Successful! observed on 3 December 2026",
+        "approvalQuote": "Thanks. Let's go with £6.99 and the 35% royalty option for both editions.",
+        "approvedDate": "2026-12-03",
+        "approvedBy": "John Lennon",
+        "automaticInternationalPrices": {
+          "USD": 9.1,
+          "INR": 846,
+          "EUR": 8.39,
+          "JPY": 1461,
+          "BRL": 50.86,
+          "CAD": 12.95,
+          "MXN": 177.99,
+          "AUD": 13.71
+        },
+        "internationalPriceBasis": "Amazon conversion from UK £6.99, not separately chosen local-market prices"
+      },
+      "drm": {
+        "enabled": false,
+        "source": "John explicitly selected Allow PDF/EPUB downloads on 3 December"
+      },
+      "kdpSelect": {
+        "enrolled": false,
+        "decision": "Not yet approved; unchecked"
+      },
+      "territories": "All territories (worldwide rights)",
+      "aiDeclaration": {
+        "text": "Some sections, with extensive editing",
+        "images": "Many AI-generated images, with extensive editing",
+        "textTools": "ChatGPT / OpenAI",
+        "imageTools": "ChatGPT / OpenAI",
+        "translations": "None",
+        "basis": "John explicitly selected these declarations in his 3 December 18:07 screenshot; supersedes earlier Texts None clarification. Saved in both KDP drafts."
+      },
+      "accessibility": "Some informative images include alternative text and/or extended description; not a full accessibility audit",
+      "metadata": {
+        "title": "The Vegetable Guru",
+        "subtitle": "Your at-a-glance growing companion",
+        "author": "John Lennon",
+        "publisher": "Hackriculture",
+        "isbn": "9781065652724",
+        "language": "English",
+        "primaryMarketplace": "Amazon.co.uk",
+        "category": "Kindle Books > Home & Garden > Gardening & Horticulture",
+        "keywords": [
+          "UK vegetable growing guide",
+          "allotment gardening reference",
+          "organic vegetable pest control",
+          "vegetable sowing calendar",
+          "grow your own food",
+          "vegetable varieties and spacing",
+          "illustrated vegetable garden problems"
+        ],
+        "descriptionStatus": "Draft listing copy, not separately approved by John",
+        "descriptionHtml": "<p><b>Traditional measurements edition — feet, inches, pounds and ounces.</b></p><p>Keep the next useful step close to hand. This illustrated companion brings together 44 vegetable growing guides for UK gardeners, with practical advice from sowing and planting to harvesting and storage.</p><p>Compare varieties, check seasonal calendars and find the space, sun, water and nutrition each crop needs. Planting illustrations and reminders help you return to the essential jobs as the season progresses.</p><p>When a crop struggles, use the illustrated Troubles guides to compare symptoms and find practical organic ways to respond and prevent problems. The Growing Techniques section covers soil, compost, rotation, sowing, watering, crop protection, supports and greenhouses.</p><p>This reflowable Kindle edition includes linked contents and an index, so you can move between a crop guide, its common problems and the relevant techniques. Adjust the text size to suit your screen and keep the book to hand through the growing season.</p>"
+      },
+      "deliverySizeBasis": "33.98 MB shown on authenticated KDP pricing page, 3 December. Approved UK £6.99 / 35% saved: £0 delivery and £2.45 royalty.",
+      "pricingSaved": true,
+      "submissionReport": "John reports on 3 December 2026 that he clicked Publish for both Kindle editions and both are now In Review. This is user-reported, not a fresh browser verification. Live publication dates and final submitted metadata remain unverified; no additional publication or account action is authorised by this report."
+    },
+    "previousReview": {
+      "path": "output/kindle/full-draft-2026-12-03-isbn-and-cover/The-Vegetable-Guru-Traditional-Kindle-Review.epub",
+      "bytes": 67315086,
+      "sha256": "f9fc90294e9bd5dc28ed18d8ba4152c05861e94e1b997a80193abc435706a563",
+      "verified": [
+        "89 reading documents, 1524 internal links, 544 images",
+        "Only five ZIP members changed; 634 unchanged",
+        "All six print PDF hashes preserved",
+        "Approved front PDF hash and rendered RGB cover verified",
+        "Exact EPUB inside KPF matches; Enhanced Typesetting, zero errors, zero quality issues"
+      ],
+      "uiCoverage": "Current exact-file KPF: Phone size 6 cover and copyright page (ISBN visible); Tablet sizes 6/4 Broad Bean opening, hero, quick facts, calendar and core-needs panel. Amazon converted preview: cultivar entries, interactive contents to Cultivation and Index, original trade-offs table on Phone size 3 and Kindle E-Reader size 6, Index at size 6. No clipping identified in these samples. Inline index-link navigation did not respond in the online preview and remains to verify in native/device reading. Full-guide sequential review, nutrient panel, linked Troubles, physical Kindle and full proofreading remain incomplete."
+    },
+    "layoutRevision": {
+      "date": "2026-12-03",
+      "changes": [
+        "Troubles opening illustrations reduced to 40% capped at 11em; diagnostic images unchanged",
+        "Compact single-column main and section contents lists with inline block/margin styles for Kindle",
+        "Guide image width set on the image itself: 26%, capped at 6.5em; intro kept with following image where space allows",
+        "John-approved three-column calendars: Month / sow-or-plant tasks / Harvest; multiple establishment tasks combined with original symbols and dates, in two six-month tables, with normal-sized text and compact .12em/.15em padding"
+      ],
+      "userApproved": "John approved the uploaded compact-layout-v6 EPUB on 3 December: The uploaded version looks good now - we can go with this.",
+      "script": "docs/publication/kindle-full-draft-2026-12-01/compact_layout_revision.py",
+      "audit": "docs/publication/kindle-full-draft-2026-12-01/audit_compact_calendars.py",
+      "visualChecks": "Exact v6 Amazon Phone size 3: Asparagus calendars at locations 631/651 and Globe Artichoke calendars at 309/331; Month and Harvest headings unbroken, multiword headings wrap between words, month rows and multi-task entries readable. Exact v6 Amazon Kindle E-Reader size 3: Globe Artichoke calendar at location 311, readable headings and rows. Exact v6 local Phone Bookerly size 6: Globe Artichoke header readable. Earlier v3 checks of unchanged compact contents and reduced images remain applicable. This is a scoped layout review, not completed full-book proofreading.",
+      "limits": "Long introductions may continue onto another reading page on narrow screens or larger type. Full-book release review remains incomplete.",
+      "localVisualChecks": [
+        "Exact v6: Phone, Bookerly size 6, Globe Artichoke calendar at location 108: Month, Sow / plant and Harvest headings fit without split words; first row visible before continuation.",
+        "Exact v4: Phone, Bookerly size 6; Globe Artichoke calendars, multiple sow/plant jobs and continued rows readable without split month abbreviations.",
+        "v3 identical contents and illustration layouts: Tablet main contents and French Bean calendar at size 4; Phone calendar, Troubles contents and Bean/Pea opening at size 4."
+      ],
+      "priorLocalConversion": {
+        "version": "Kindle Previewer 3.77.1",
+        "enhancedTypesetting": true,
+        "errors": 0,
+        "qualityIssues": 0,
+        "exactEpubInKpf": true,
+        "report": "output/kindle/full-draft-2026-12-03-compact-layout-v6/kindle-previewer/Summary_Log.csv"
+      },
+      "headingRefinement": "v6 fixed the remaining Amazon Phone mid-word heading breaks using explicit zero-indent header paragraphs with 0.8em text and inline-block words; width allocation 28/34/38. Verified online on Phone and Kindle E-Reader and locally on Phone size 6. Original heading labels retained.",
+      "localConversion": {
+        "version": "Kindle Previewer 3.77.1",
+        "enhancedTypesetting": true,
+        "errors": 0,
+        "qualityIssues": 0,
+        "exactEpubInKpf": true,
+        "report": "output/kindle/full-draft-2026-12-03-compact-layout-v6/kindle-previewer/Summary_Log.csv"
+      },
+      "supersededTrials": "v4/v5 calendar bodies were readable but Month/Harvest headings split on narrow Amazon Phone. Earlier layouts retained as checkpoints; v6 is the checked current candidate."
+    },
+    "approval": {
+      "date": "2026-12-03",
+      "quote": "The uploaded version looks good now - we can go with this.",
+      "scope": "Uploaded Traditional v6 accepted; no publishing instruction."
+    }
+  },
+  "metricKindle": {
+    "status": "submitted_in_review_user_reported",
+    "path": "output/kindle/full-draft-2026-12-03-metric-v2/The-Vegetable-Guru-Metric-Kindle.epub",
+    "sha256": "8a96ed9fa37427286ad34b83c7c2f5281d1cae5e1b76c9647bbb7d66735324b9",
+    "bytes": 67238466,
+    "isbn": "978-1-0656527-5-5",
+    "source": "Approved Traditional compact-layout-v6; frozen source-linked metric measurements; three native artwork variants",
+    "buildReceipt": "output/kindle/full-draft-2026-12-03-metric-v2/BUILD-CHECKS.json",
+    "reviewReceipt": "output/kindle/full-draft-2026-12-03-metric-v2/REVIEW-CHECKS.json",
+    "verified": [
+      "Exact approved source hash",
+      "Frozen measurement manifest old-text checks",
+      "Identical XHTML structure, CSS and calendar markup",
+      "Only three edition-specific image assets replaced; 541 image bytes unchanged",
+      "All 1524 internal links resolve",
+      "ZIP integrity and complete manifest/spine",
+      "Six print master hashes and approved Traditional EPUB preserved",
+      "Exact v2 EPUB inside KPF; Enhanced Typesetting supported; zero conversion errors and quality issues",
+      "No remaining imperial measurement tokens in text, alt text or accessible labels"
+    ],
+    "localVisualChecks": [
+      "Kindle Previewer exact v2 KPF: Phone Bookerly size 6, cover badge METRIC / kg g / m cm is legible and clear of the outline",
+      "Phone size 6: copyright page carries Metric measurements edition, Hackriculture and ISBN 978-1-0656527-5-5",
+      "Phone size 6: Globe Artichoke end of introduction and restrained hero share a page; Quick facts show 2 cm seed depth and 90 cm row spacing",
+      "Derived native title image and rabbit-fence diagram inspected; Metric label and 15 cm apron visible"
+    ],
+    "uiCoverage": [
+      "Phone size 3: interactive contents opened Broad Bean; opening layout retained (location 928)",
+      "Phone size 3: Broad Bean quick facts show 5 cm sowing depth and 60 cm between double rows (location 939); no clipping",
+      "Phone size 3: both Broad Bean calendar tables show unbroken Month/Sow/Harvest headings and readable rows (location 961; continuation remains reflowable)"
+    ],
+    "kdp": {
+      "draftId": "ACVG9MRIX1UED",
+      "draftUrl": "https://kdp.amazon.com/en_US/title-setup/kindle/ACVG9MRIX1UED/content",
+      "state": "Submitted by John; In Review, user-reported 3 December 2026. Not yet verified live.",
+      "metadata": {
+        "title": "The Vegetable Guru",
+        "subtitle": "Your at-a-glance growing companion",
+        "author": "John Lennon",
+        "publisher": "Hackriculture",
+        "isbn": "9781065652755",
+        "language": "English",
+        "primaryMarketplace": "Amazon.co.uk",
+        "category": "Kindle Books > Home & Garden > Gardening & Horticulture",
+        "keywords": [
+          "UK vegetable growing guide",
+          "allotment gardening reference",
+          "organic vegetable pest control",
+          "vegetable sowing calendar",
+          "grow your own food",
+          "vegetable varieties and spacing",
+          "illustrated vegetable garden problems"
+        ],
+        "descriptionStatus": "Draft listing copy, not separately approved by John",
+        "descriptionHtml": "<p><b>Metric measurements edition — centimetres, metres, grams, kilograms and degrees Celsius.</b></p><p>Keep the next useful step close to hand. This illustrated companion brings together 44 vegetable growing guides for UK gardeners, with practical advice from sowing and planting to harvesting and storage.</p><p>Compare varieties, check seasonal calendars and find the space, sun, water and nutrition each crop needs. Planting illustrations and reminders help you return to the essential jobs as the season progresses.</p><p>When a crop struggles, use the illustrated Troubles guides to compare symptoms and find practical organic ways to respond and prevent problems. The Growing Techniques section covers soil, compost, rotation, sowing, watering, crop protection, supports and greenhouses.</p><p>This reflowable Kindle edition includes linked contents and an index, so you can move between a crop guide, its common problems and the relevant techniques. Adjust the text size to suit your screen and keep the book to hand through the growing season.</p>"
+      },
+      "cover": {
+        "path": "output/kindle/full-draft-2026-12-03-metric-v2/The-Vegetable-Guru-Metric-Kindle-Cover.jpg",
+        "width": 1974,
+        "height": 2560,
+        "bytes": 1555988,
+        "sha256": "a488d15c2926559bb8db948007bb9966e174336f944bf6fba11ae4739d4a1074"
+      },
+      "aiDeclaration": {
+        "text": "Some sections, with extensive editing",
+        "images": "Many AI-generated images, with extensive editing",
+        "textTools": "ChatGPT / OpenAI",
+        "imageTools": "ChatGPT / OpenAI",
+        "translations": "None",
+        "basis": "John explicitly selected these declarations in his 3 December 18:07 screenshot; supersedes earlier Texts None clarification. Saved in both KDP drafts."
+      },
+      "drm": {
+        "enabled": false,
+        "source": "John approved PDF/EPUB downloads; same choice as Traditional"
+      },
+      "accessibility": "Some informative images include alternative text and/or extended description; not a full accessibility audit",
+      "kdpSelect": {
+        "enrolled": false,
+        "decision": "Not approved; leave unchecked"
+      },
+      "pricingScenario": {
+        "status": "Approved by John and saved in the unpublished draft on 3 December 2026",
+        "source": "Authenticated KDP pricing page: 35% selected, £6.99 entered, £0 delivery and £2.45 royalty displayed, Save Successful! observed on 3 December 2026",
+        "savedGBP": 6.99,
+        "savedRoyaltyPlanPercent": 35,
+        "approvalQuote": "Thanks. Let's go with £6.99 and the 35% royalty option for both editions.",
+        "approvedDate": "2026-12-03",
+        "approvedBy": "John Lennon",
+        "uk35Percent": {
+          "deliveryGBP": 0,
+          "royaltyGBP": 2.45
+        },
+        "automaticUSD": 9.1,
+        "automaticInternationalPrices": {
+          "USD": 9.1,
+          "INR": 846,
+          "EUR": 8.39,
+          "JPY": 1461,
+          "BRL": 50.86,
+          "CAD": 12.95,
+          "MXN": 177.99,
+          "AUD": 13.71
+        },
+        "internationalPriceBasis": "Amazon conversion from UK £6.99, not separately chosen local-market prices"
+      },
+      "deliverySizeMB": 33.99,
+      "qualityCheck": {
+        "openSpellingIssues": 0,
+        "imageIssues": 0,
+        "ignoredCultivarNames": [
+          "Redbor F1 at location 4471",
+          "Sweetbell F1 at location 7753"
+        ],
+        "action": "Reviewed each flag in context and ignored individually; no manuscript wording changed; preview says No open quality issues and content page says no spelling errors or image issues"
+      },
+      "deliverySizeBasis": "33.99 MB shown on authenticated KDP pricing page, 3 December. Approved UK £6.99 / 35% saved: £0 delivery and £2.45 royalty.",
+      "pricingSaved": true,
+      "submissionReport": "John reports on 3 December 2026 that he clicked Publish for both Kindle editions and both are now In Review. This is user-reported, not a fresh browser verification. Live publication dates and final submitted metadata remain unverified; no additional publication or account action is authorised by this report."
+    },
+    "pending": [
+      "John to review the Metric adaptation and final listing before publication",
+      "Complete remaining release proofreading/device/accessibility checks as appropriate",
+      "Review automatically converted international prices and Select decision before release"
+    ]
+  },
+  "print": {
+    "physicalSecondProof": "Arrived; John requested brightness review 3 December",
+    "receivedCoverFinish": "Matt lamination on standard250gsm cover board",
+    "finalFinish": "Gloss approved for both paperback and hardback by John on 3 December 2026",
+    "brightnessSelection": "Deferred by John to another session on 3 December; no changes selected",
+    "pending": [
+      "Select brightness treatments with John",
+      "Final production assembly of approved changes",
+      "Resolution/colour/bleed preflight",
+      "Fresh 170-page paperback and hardback templates/wraps with own ISBNs and prices",
+      "Metric production edition"
+    ]
+  },
+  "externalState": {
+    "uploads": true,
+    "destination": "KDP Traditional A18JR5VH5IEV52 and Metric ACVG9MRIX1UED drafts",
+    "published": false,
+    "ordered": false,
+    "bookvaultChanged": false,
+    "nielsenTitleMetadataSubmitted": false
+  },
+  "backup": "New Kindle output and local revision/docs must be added to external backup; earlier snapshot not updated here.",
+  "currentFocus": "Metric EPUB refreshed and uploaded with ISBN 978-1-0656527-5-5; John approved Traditional v6. Both drafts use the declarations in his 3 December screenshot. Complete remaining release decisions/checks; no publication/order authorised. Amazon conversion completed; scoped Phone preview checked; no open quality issues; final Save Successful observed; unpublished",
+  "isbnLoginStatus": {
+    "checked": "2026-12-03",
+    "applicationSubmitted": "2026-12-01",
+    "quotedTurnaround": "5–10 working days",
+    "current": "John reports no credentials yet; still within turnaround. No duplicate application.",
+    "effect": "Does not block Kindle draft upload; KDP ebook ISBN optional. Submit six title metadata records to Nielsen once access arrives, before wider trade launch.",
+    "sources": [
+      "https://kdp.amazon.com/en_US/help/topic/G202175860",
+      "https://nielseniq.com/global/en/landing-page/nielseniq-bookdata-publish/",
+      "https://www.nielsenisbnstore.com/documents/Important_Notes_For_Publishers.pdf"
+    ]
+  },
+  "submissionReport": {
+    "date": "2026-12-03",
+    "source": "John in current conversation",
+    "text": "John reports on 3 December 2026 that he clicked Publish for both Kindle editions and both are now In Review. This is user-reported, not a fresh browser verification. Live publication dates and final submitted metadata remain unverified; no additional publication or account action is authorised by this report."
+  },
+  "isbnReview": {
+    "date": "2026-12-03",
+    "finding": "Both numbers were issued to Hackriculture and allocated separately to the two ebook editions. Nielsen title records have not yet been submitted; Title Editor credentials pending. KDP says ebook ISBNs are optional but supplied ISBN metadata must match the agency. This leaves a possible metadata-validation issue; submission into review does not guarantee acceptance. Do not replace numbers or create duplicate editions speculatively.",
+    "recommendedNextStep": "John confirmed sending the expedite request to pubhelp.book@nielseniq.com on 3 December, explaining that both Kindle editions are in Amazon review. Await Nielsen reply and Title Editor access or instructions for alternative title-record submission; no duplicate follow-up.",
+    "sources": [
+      "https://kdp.amazon.com/en_US/help/topic/G201834170",
+      "https://kdp.amazon.com/en_US/help/topic/GTJ8LBXL6Z4WV5QX",
+      "https://www.nielsenisbnstore.com/documents/Important_Notes_For_Publishers.pdf",
+      "https://nielseniq.com/global/en/landing-page/nielseniq-bookdata-data-supply/"
+    ]
+  }
+}

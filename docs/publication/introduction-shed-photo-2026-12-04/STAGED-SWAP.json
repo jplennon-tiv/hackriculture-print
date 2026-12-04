@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-04",
+  "status": "Closed, not selected: John retained the original tomato portrait",
+  "userRequest": "Swap the Introduction top-right image duplicated on the rear cover for the retained image of John sitting in front of the shed from the earlier two-image introduction.",
+  "component": {
+    "path": "output/pdf/introduction-shed-photo-2026-12-04/Vegetable-Guru-Introduction-Seated-Shed-Review.pdf",
+    "sha256": "a00b00c7ccb4f5d3460ce2633e95e3216ff3f2efbbb3cfde5ae5a333b2dc9a76",
+    "bytes": 2170647
+  },
+  "logicalFolio": 5,
+  "physicalPageAfterApprovedNewTitleLeaf": 7,
+  "sourceImage": {
+    "path": "docs/publication/overnight-2026-11-19/openings/page-7-thumbnail-review/thumbnails/16-a-pause-on-the-plot.png",
+    "sha256": "06c91e0c4e76a39d48e3b45e8a96b2c83e163c4187f6d6f7f646f0a30f50eaf0",
+    "pixels": [
+      623,
+      623
+    ],
+    "originalSelection": "Image 16, A pause on the plot, approved in the two-thumbnail Introduction on 22 November 2026",
+    "provenance": "Retained generated photographic study; no new generation or retouching"
+  },
+  "caption": {
+    "old": "Still from the author’s / YouTube channel 2026",
+    "new": "A pause on the plot"
+  },
+  "productionFollowUp": "Cancelled for this unselected image; retain source evidence only.",
+  "sourceScriptSHA256": "3cd8232b8c02877779deba028208a03fd0555be05e3f74af332c475fe7afeadf",
+  "fullBookAssembled": false,
+  "visualReview": "Final page inspected in PDFium and Poppler; actual facing spread inspected.",
+  "finalDecision": {
+    "date": "2026-12-04",
+    "authority": "The new image is ok but I have decided I still like the original better - I can live with the duplication. Let's stick with the tomatoes.",
+    "selection": "Original tomato portrait in the approved Introduction",
+    "duplicateOnRearCoverAccepted": true,
+    "replacementTrials": "Closed, not selected; retain historical files but do not assemble them",
+    "retainedCaption": "Still from the author’s / YouTube channel 2026"
+  },
+  "currentIntroduction": "docs/publication/introduction-respectable-2026-12-04/STAGED-CHANGE.json"
+}

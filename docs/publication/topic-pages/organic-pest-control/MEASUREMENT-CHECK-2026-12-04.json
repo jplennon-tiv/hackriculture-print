@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "status": "Checked; no correction required",
+  "finding": "Diagram label and rabbit-fence paragraph both select the correct Traditional/Metric text. Label is native PDF text over a vector schematic, not raster lettering.",
+  "source": "/Users/johnlennon/Documents/web_site/hackriculture-resources/summaries/organic-pest-control/copy.json",
+  "sourceSha256": "5dbfd4174d5efc615df73f600955a67de21818ad9dbf9669e5fe61807f8da9dc",
+  "sourceFields": [
+    "fences.diagram.apron.imperial",
+    "fences.diagram.apron.metric",
+    "fences.rabbit.imperial",
+    "fences.rabbit.metric"
+  ],
+  "proofs": [
+    {
+      "units": "imperial",
+      "path": "output/pdf/topic-pages/organic-pest-control/approved/Vegetable-Guru-Organic-Pest-Control-Trial.pdf",
+      "sha256": "a6cb84fbb3d7fc77cf29f911c1b71ce00ff8727f6af98ad8c5a0cabb1489ca1c",
+      "pages": 1,
+      "diagramLabel": "6 in. outwards",
+      "rabbitParagraph": "Rabbits: fix galvanised wire mesh with holes no larger than 1 in. to the posts, at least 3 ft above ground. Turn the bottom 6 in. outwards, peg it securely and cover with turf to discourage digging.",
+      "nativeLabelAndTextVerified": true
+    },
+    {
+      "units": "metric",
+      "path": "output/pdf/topic-pages/organic-pest-control/approved/Vegetable-Guru-Organic-Pest-Control-Trial-Metric.pdf",
+      "sha256": "df694163eb4025ca32d54771256a01948864bd85c2ef53bc25707b209815088b",
+      "pages": 1,
+      "diagramLabel": "15 cm outwards",
+      "rabbitParagraph": "Rabbits: fix galvanised wire mesh with holes no larger than 25 mm to the posts, at least 90 cm above ground. Turn the bottom 15 cm outwards, peg it securely and cover with turf to discourage digging.",
+      "nativeLabelAndTextVerified": true
+    }
+  ],
+  "recommendation": "Retain the label: Traditional 6 in. outwards; Metric 15 cm outwards. Both body paragraphs match. No book content changed."
+}

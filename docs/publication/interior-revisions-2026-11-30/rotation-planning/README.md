@@ -1,6 +1,6 @@
 # Rotation & planning — restored content, 30 November
 
-**1 December — wording changes saved for the next refresh:** Page 142’s heading is **Main vegetable families** ([heading save](HEADING-SAVE-2026-12-01.json)). Page 143 now says: “The table shows one practical way to fit the six rotating groups into the four traditional blocks.” ([sentence save](ROTATION-SENTENCE-SAVE-2026-12-01.json)). Both are exact author-requested edits with immediately preceding-byte backups. Table entries, other copy and historical review records are preserved. No proof or full book was rebuilt.
+**4 December — Saved wording included in the current focused proof:** The [Rotation/brightness revision](../../rotation-ph-brightness-2026-12-04/README.md) now renders the 1 December **Main vegetable families**, **Perennial Crops**, and **four traditional blocks** wording, together with John’s requested kale brightness lift. This directory still owns the working copy and layout; the new revision owns the current review components for folios 142–143. John approved those components on 4 December with “Much better - changes approved.” [Exact approval](../../rotation-ph-brightness-2026-12-04/APPROVAL.json). They are ready for the next authorised assembly; the complete book remains unchanged. The 30 November description and proof below are retained history; do not use their old labels in the next assembly.
 
 Two-page native-font review proof, folios **142–143**, staged for the next requested
 refresh. John asked to restore the earlier material with two bounded exceptions.

@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-04",
+  "status": "Approved by John on 4 December 2026; full-book integration pending",
+  "logicalFolio": 159,
+  "physicalPageAfterApprovedTitleLeaf": 161,
+  "source": {
+    "path": "output/pdf/supports-widths-brightness-2026-12-04/baseline-159.pdf",
+    "sha256": "af1062db703e2344795778535f3398196c35d88373ae862960411da419f75097"
+  },
+  "leftApprovedPage": {
+    "path": "output/pdf/supports-widths-brightness-2026-12-04/Vegetable-Guru-Supports-Beans-and-Peas.pdf",
+    "sha256": "3eb6b6d542e1d9043e6b1ff4849314a3860205c26d586ab34694dbd767c781d5"
+  },
+  "files": [
+    {
+      "path": "output/pdf/supports-stakes-brightness-2026-12-04/Vegetable-Guru-Supports-Stakes-Cages-and-Wind.pdf",
+      "sha256": "21b3024b3c3e15bac8b8aafe93c46842cb8ef9f2ce315d22f165f71142d0daaf",
+      "bytes": 3466315
+    },
+    {
+      "path": "output/pdf/supports-stakes-brightness-2026-12-04/Supports-Updated-Facing-Spread.pdf",
+      "sha256": "ac8812463279ec25d34dd85d179a6a360e63d346e0467e18211c98841b32cb72",
+      "bytes": 5951895
+    }
+  ],
+  "images": [
+    {
+      "number": 3,
+      "asset": "docs/publication/supports-stakes-brightness-2026-12-04/assets/03-Form-Cage-Lightened.png",
+      "sha256": "e57da3653528287b89bc0f3b74cca69b813cc7697aa50793c08ed4c60f9e2971",
+      "boundsPtFromTop": [
+        48.045,
+        269.406,
+        133.625,
+        371.466
+      ],
+      "ppi": 966,
+      "pixels": [
+        1148,
+        1370
+      ]
+    },
+    {
+      "number": 4,
+      "asset": "docs/publication/supports-stakes-brightness-2026-12-04/assets/04-Tomato-Cage-Lightened.png",
+      "sha256": "d1085865b6ca7a676bdd1ce9944967180e059f1d8cb21c322880a35c816b8409",
+      "boundsPtFromTop": [
+        145.636,
+        266.405,
+        217.703,
+        374.467
+      ],
+      "ppi": 1023,
+      "pixels": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "number": 5,
+      "asset": "docs/publication/supports-stakes-brightness-2026-12-04/assets/05-Braced-Frame-Lightened.png",
+      "sha256": "8c616dc261f86704eb3d85e227adb4342c274604ec1e123b95732fa1b2e7fcfc",
+      "boundsPtFromTop": [
+        48.045,
+        405.98569,
+        217.703,
+        519.3634380938986
+      ],
+      "ppi": 652,
+      "pixels": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "lowerPhotoWidthMm": 59.85157222222223,
+  "lowerPhotoHeightMm": 39.997150022014225,
+  "windbreakAndCaptionShiftDownMm": 7.963968244236444,
+  "checks": [
+    "All original text-showing commands and extracted words retained",
+    "Original font encodings, type sizes and trim retained",
+    "Images 1 and 2 have exactly identical rendered pixels",
+    "No rendered pixels change outside the three requested photo areas, lower caption and moved windbreak box",
+    "Bottom photo left/right edges equal the pair above",
+    "Full frame retained, no cropping of braces or support feet",
+    "Changed photographs prepared in CMYK without downsampling",
+    "Facing spread pairs this page with the newly approved Beans and peas page"
+  ],
+  "outsideAllowedChangedPixelCount": 0,
+  "next": "Use the exact approved component at logical folio 159 / physical page 161 in the next authorised print assembly. Preserve the approved files; create a new revision for further edits.",
+  "visualReview": "Inspected actual page and updated facing spread. The lower photo matches the pair’s two outside edges; all braces and support feet remain visible. Lower caption and windbreak box have clear separation; footer remains unobstructed. Compared each brightness result against its original before placement.",
+  "imageEdits": [
+    {
+      "number": 3,
+      "tool": "Built-in image_gen editing",
+      "original": "docs/publication/supports-photo-trial/tomato-cages-02/artwork/07-form-the-cage.jpg",
+      "originalSha256": "a1b329f02bf226d4ee1ed3872e8c062f13b5ec18e5bc7dd7da58a840f6542117",
+      "editedAsset": "docs/publication/supports-stakes-brightness-2026-12-04/assets/03-Form-Cage-Lightened.png",
+      "editedSha256": "e57da3653528287b89bc0f3b74cca69b813cc7697aa50793c08ed4c60f9e2971",
+      "prompt": "Use case: lighting-weather. Edit this exact supplied gardening photograph for printing. Apply ONLY a gentle photographic brightness lift, about +0.3 stop in the dark midtones and shadows. Make the wire cage, soil and shaded foliage a little easier to see; protect the sky and skin highlights. Keep natural colours and believable dark soil. Preserve the original composition, crop, perspective and all details: the two hands and their anatomy, clothing, pliers, twisted wire, every cage wire and fixing, foliage and background. Do not redraw, add, remove or move objects, sharpen or stylise. No text or borders. This should look like the same photograph with a small exposure adjustment.",
+      "review": "Modest shadow/midtone lift. Scene, supports and planting detail visually checked; this is a generative edit rather than a pixel-identical numerical transform."
+    },
+    {
+      "number": 4,
+      "tool": "Built-in image_gen editing",
+      "original": "docs/publication/supports-photo-trial/tomato-cages-03/artwork/08-tomato-in-cage.jpg",
+      "originalSha256": "03dce4ccb4b226a62b59dd7257f047205332b2f41d531ce422d7a869b632fd51",
+      "editedAsset": "docs/publication/supports-stakes-brightness-2026-12-04/assets/04-Tomato-Cage-Lightened.png",
+      "editedSha256": "d1085865b6ca7a676bdd1ce9944967180e059f1d8cb21c322880a35c816b8409",
+      "prompt": "Use case: lighting-weather. Edit this exact supplied gardening photograph for printing. Apply ONLY a gentle photographic brightness lift, about +0.3 stop in dark midtones and shadows. Make the shaded tomato leaves, fruit and soil a little easier to see; protect bright leaves, wire and wood highlights. Preserve the same natural colours and contrast, and the original exact portrait composition, crop and perspective. Keep the single cordon tomato, all fruit and branches, leaf positions, wire cage with its joints and two ground pegs, fabric stem tie, soil, bed edge and background unchanged. No adding, removing, moving, redrawing or sharpening objects; no stylisation, text or borders. It should look like the same photograph with a modest exposure correction.",
+      "review": "Modest shadow/midtone lift. Scene, supports and planting detail visually checked; this is a generative edit rather than a pixel-identical numerical transform."
+    },
+    {
+      "number": 5,
+      "tool": "Built-in image_gen editing",
+      "original": "docs/publication/supports-photo-trial/allotment-beans-and-bracing-03/masters/09-braced-pea-frame.png",
+      "originalSha256": "f5573919c93a0498c94f9420c7a296e4b4b8234e4d87d1e80c8293a778b3f208",
+      "editedAsset": "docs/publication/supports-stakes-brightness-2026-12-04/assets/05-Braced-Frame-Lightened.png",
+      "editedSha256": "8c616dc261f86704eb3d85e227adb4342c274604ec1e123b95732fa1b2e7fcfc",
+      "prompt": "Use case: lighting-weather. Edit this exact gardening photograph for a printed book. Make ONLY a gentle exposure correction: lift dark midtones and shadows about +0.3 to +0.4 stop, especially soil, pea plants and the shaded wall. Protect bright sky and retain natural greens and dark soil. Preserve the exact 3:2 composition, camera perspective and every physical structure: all cane posts, rails, the two crossing long-side diagonal braces and single end diagonal, all their wire ties and their exact endpoints, the green net and knots, every plant, path, shed, wall, hose and background. Do not add, remove, move, straighten, crop, stylise or sharpen anything. Keep this the same photograph with modestly lighter exposure, not a different scene. No text or borders.",
+      "review": "Modest shadow/midtone lift. Scene, supports and planting detail visually checked; this is a generative edit rather than a pixel-identical numerical transform."
+    }
+  ],
+  "frozenFullInteriorHashVerified": true,
+  "buildScript": {
+    "path": "docs/publication/supports-stakes-brightness-2026-12-04/build.py",
+    "sha256": "9767e9ae689928900268ac8f9efc4e9625b9bf8854e432be762c828f08fb836e"
+  },
+  "approval": "APPROVAL.json"
+}

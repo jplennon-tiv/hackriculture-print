@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-04",
+  "status": "Approved interior treatments integrated in both 172-page final-review editions; supplier production preflight pending",
+  "scope": "Recursive image-placement audit of the approved full interior, current front/rear panels and sixteen additional approved one-page correction/proof components",
+  "method": "Recursive PDF content-stream traversal with composed cm and Form Matrix transforms, measured at actual placement; do not use untransformed nested PDFium image metadata.",
+  "targetPpi": 300,
+  "baseline": "output/pdf/interior-corrected-refresh-2026-11-30/Vegetable-Guru-Interior-Corrected-2026-11-30.pdf",
+  "checks": [
+    {
+      "folio": 1,
+      "title": "The  Vegetable  Guru  Your at-a-glance  growing companion  John Lennon  Traditional measurements edition  Text © John Lennon [year].  All rights reser",
+      "images": [
+        {
+          "pixels": [
+            1101,
+            1428
+          ],
+          "ppi": [
+            151.1,
+            151.1
+          ],
+          "bounds": [
+            -0.1,
+            0.0,
+            524.5,
+            680.3
+          ]
+        }
+      ]
+    },
+    {
+      "folio": 7,
+      "title": "Vegetable  Guides  7  Artichoke, Globe 8  Artichoke, Jerusalem 10  Asparagus 12  Aubergine 14  Bean, Broad 16  Bean, French 18  Bean, Runner 20  Beet,",
+      "images": [
+        {
+          "pixels": [
+            1105,
+            1423
+          ],
+          "ppi": [
+            146.9,
+            146.9
+          ],
+          "bounds": [
+            -8.5,
+            -8.5,
+            533.0,
+            688.8
+          ]
+        }
+      ]
+    },
+    {
+      "folio": 97,
+      "title": "Vegetable  Troubles  97  Bean and Pea 98–101  Beetroot 102–103  Brassica 104–108  Carrot and Parsnip 109–111  Celery 112  Cucurbit 113–117  Florence F",
+      "images": [
+        {
+          "pixels": [
+            1120,
+            1405
+          ],
+          "ppi": [
+            145.1,
+            145.1
+          ],
+          "bounds": [
+            -15.7,
+            -8.5,
+            540.1,
+            688.8
+          ]
+        }
+      ]
+    },
+    {
+      "folio": 139,
+      "title": "Growing  Techniques  Organic growing  The core ideas 140  Nutrient cycles 141  Rotation & planning 142–143  Testing and adjusting pH 144  Planning a n",
+      "images": [
+        {
+          "pixels": [
+            1099,
+            1431
+          ],
+          "ppi": [
+            146.1,
+            146.1
+          ],
+          "bounds": [
+            -8.5,
+            -12.3,
+            532.9,
+            692.6
+          ]
+        }
+      ]
+    }
+  ],
+  "approvedTitleComponent": {
+    "path": "output/pdf/title-upscayl-trial-2026-12-04/Vegetable-Guru-Title-Upscayl-2x-Trial.pdf",
+    "sha256": "f5f13470421575d03483aebc2c1711f05eff741e12c07292f132131a2fe327a6",
+    "bytes": 16471100,
+    "pixels": [
+      2202,
+      2856
+    ],
+    "effectivePpi": [
+      302.26,
+      302.26
+    ]
+  },
+  "remainingWork": [
+    "Integrate image replacements with all other approved corrections in the next authorised full Traditional/Metric assembly.",
+    "Apply current navigation labels and restore links, bookmarks and page labels during assembly.",
+    "Prepare binding-specific wraps; recheck final placement, bleed, colour and supplier preflight."
+  ],
+  "coverNote": {
+    "evidence": "docs/publication/remaining-upscayl-2026-12-04/REVIEW.json",
+    "finding": "Both front produce layers now exceed 300 ppi; rear photographs already pass. Ten deliberately soft cover shadow/overlay resources preserved unchanged."
+  },
+  "applicationOptions": {
+    "Topaz Gigapixel": "https://docs.topazlabs.com/topaz-gigapixel/enhancements/upscale",
+    "Upscayl Desktop": "https://github.com/upscayl/upscayl"
+  },
+  "limits": "Recheck effective resolution after final binding/crop/bleed placement and colour conversion. No full-book regeneration, upload, launch or order performed.",
+  "latestTrial": {
+    "record": "docs/publication/title-upscayl-trial-2026-12-04/REVIEW.json",
+    "approved": true,
+    "effectivePpi": 302.2599720968504,
+    "approval": "docs/publication/title-upscayl-trial-2026-12-04/APPROVAL.json"
+  },
+  "remainingUplifts": {
+    "record": "docs/publication/remaining-upscayl-2026-12-04/REVIEW.json",
+    "imageCount": 7,
+    "minimumPpi": 338.488,
+    "maximumPpi": 587.429,
+    "completed": true,
+    "acceptedImageCount": 7,
+    "rejectedHighFidelityImageCount": 2,
+    "correctionRecord": "docs/publication/opener-soft-focus-correction-2026-12-04/REVIEW.json",
+    "correctionApproval": "docs/publication/opener-soft-focus-correction-2026-12-04/APPROVAL.json"
+  },
+  "finalAssemblyAudit": "docs/publication/final-review-2026-12-04/RESOLUTION-PRESERVATION.json"
+}

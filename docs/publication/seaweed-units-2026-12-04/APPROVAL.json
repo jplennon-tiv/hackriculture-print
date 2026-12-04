@@ -1,0 +1,54 @@
+{
+  "status": "approved",
+  "date": "2026-12-04",
+  "author": "John Lennon",
+  "userStatement": "That's good now - approved.",
+  "scope": "Exact Traditional and Metric Organic growing · Nutrient cycles print pages with interpolated seaweed depth: 6 inches Traditional / 15 cm Metric. Original artwork, layout, other copy and rotation reference retained.",
+  "logicalFolio": 141,
+  "physicalPageAfterApprovedNewTitleLeaf": 143,
+  "files": [
+    {
+      "path": "output/pdf/seaweed-units-2026-12-04/Vegetable-Guru-Nutrient-Cycles-Traditional.pdf",
+      "sha256": "8848700e8059f63e358050d7296c506294e7af05d002c631990a76179cf1d435",
+      "bytes": 873491,
+      "units": "imperial",
+      "depth": "6 inches"
+    },
+    {
+      "path": "output/pdf/seaweed-units-2026-12-04/Vegetable-Guru-Nutrient-Cycles-Metric.pdf",
+      "sha256": "75db82a3cc28bde1e5fd0d93778f2724949c71352bd86f466a0ae38b5b69af6f",
+      "bytes": 873449,
+      "units": "metric",
+      "depth": "15 cm"
+    },
+    {
+      "path": "output/pdf/seaweed-units-2026-12-04/Vegetable-Guru-Nutrient-Cycles-Both-Editions.pdf",
+      "sha256": "da8589f033f0d7a0170b426cb23d4bcac40c85b9a5e3d5922060628f606f4247",
+      "bytes": 1746935,
+      "purpose": "Two-page review: Traditional followed by Metric"
+    }
+  ],
+  "sourceCopy": {
+    "path": "/Users/johnlennon/Documents/web_site/hackriculture-resources/summaries/nutrient-cycles/copy.json",
+    "sha256": "bfc60b53632cb2b1d7ef11d486439b8ed5698e2681b3e78b90a441cc0ece999d"
+  },
+  "sourceFiles": [
+    {
+      "path": "docs/publication/seaweed-units-2026-12-04/build.py",
+      "sha256": "b13e8169758c4c60d3fdb1884a3610b5df9ee8c1ead8b6ef4c364f9dcd5fb20f"
+    },
+    {
+      "path": "scripts/lib/nutrient-cycle-copy.mjs",
+      "sha256": "5d8b16a61797c04d3a26d9c6a4401e346bdfda84de8e6567258b859df6114884"
+    },
+    {
+      "path": "scripts/build-nutrient-cycles.mjs",
+      "sha256": "212bcb6f183a645e5b7051f353804af1b2a3e4cd93479ce4a1d8f2d49d9cd7fe"
+    }
+  ],
+  "limits": [
+    "Approved separate components for the next print assembly; full-book integration remains pending.",
+    "Do not share one unit edition’s corrected page with the other.",
+    "No Kindle update, supplier upload, order or publishing action authorised."
+  ]
+}

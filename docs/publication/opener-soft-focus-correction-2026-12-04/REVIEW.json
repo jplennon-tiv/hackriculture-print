@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-04",
+  "status": "Approved by John on 4 December; image-uplift review complete",
+  "userFeedback": "Vegetable Guides 7 and Vegetable Troubles 97 have gone wrong - in both cases soft focus backgrounds have been re-rendered with false detail, mainly in the form of extra lines that should not exist. See the top right corner of Vegetable Guides 7 for a good example. The other images are ok.",
+  "cause": "Upscayl High Fidelity reconstructed false edges and textures in defocused areas. Initial AI review failed to catch this. User rejection supersedes that assessment.",
+  "method": {
+    "process": "Conventional cubic interpolation from original image pixels, 3x in each dimension",
+    "implementation": "Sharp 0.35.4, resize kernel cubic; PNG output",
+    "aiReconstruction": false,
+    "sharpening": false,
+    "denoising": false,
+    "addedBlur": false,
+    "scope": "Both complete photographs are enlarged from the originals, not just the visible corners; no rejected AI texture retained.",
+    "limits": "This preserves original photographic information and depth of field; it does not recover extra detail. Output pixel density is about 435–441 ppi, but source-detail density remains about 145–147 ppi."
+  },
+  "components": [
+    {
+      "name": "Vegetable-Guides-7",
+      "path": "output/pdf/opener-soft-focus-correction-2026-12-04/components/Vegetable-Guru-Vegetable-Guides-7-Soft-Focus-Corrected.pdf",
+      "sha256": "7f4b0a08c073c1ad05c35fecd5a870332dc7c67296e9b0084a5fce6a642eae90",
+      "bytes": 29277291,
+      "folio": 7,
+      "images": [
+        {
+          "name": "Vegetable-Guides-7",
+          "folio": 7,
+          "kind": "interior",
+          "resource": "/FormXob.846b60d362f9c2fdcfb5a1576e250ecd",
+          "scale": 3,
+          "pixels": [
+            1105,
+            1423
+          ],
+          "ppiBefore": [
+            146.928,
+            146.928
+          ],
+          "matrix": [
+            541.491,
+            0,
+            0,
+            697.3228,
+            -8.54078901,
+            -8.50393701
+          ],
+          "source": "docs/publication/artwork-proposals/2026-11-24-section-opener-layered-masters-01/guides-007/Background.png",
+          "sourcePixelMatch": true,
+          "input": "output/pdf/remaining-upscayl-2026-12-04/input/Vegetable-Guides-7.png",
+          "inputSha256": "63f84a8848cb62f5e6f51c65b2e1e5caa8640f10ff995808e3836337c7d4608a",
+          "alpha": null,
+          "before": "output/pdf/remaining-upscayl-2026-12-04/before/Vegetable-Guides-7.pdf",
+          "beforeSha256": "4ee827b6a39e7fd77744dded4310c5b9810c1b4eaa1158ffa32fef2ff604531b",
+          "output": "output/pdf/opener-soft-focus-correction-2026-12-04/images/Vegetable-Guides-7-Original-Cubic-3x.png",
+          "rejectedOutput": "output/pdf/remaining-upscayl-2026-12-04/upscaled/Vegetable-Guides-7-High-Fidelity-3x.png",
+          "method": "Conventional cubic interpolation of original pixels; no AI, sharpen, denoise or added blur",
+          "sharpVersion": "0.35.4",
+          "outputSha256": "09c21db15cc0d34fd25376af6f5d0d97aecb7eb488984dae64fad607bb6b6b3e",
+          "upscaledSha256": "09c21db15cc0d34fd25376af6f5d0d97aecb7eb488984dae64fad607bb6b6b3e",
+          "pixelsAfter": [
+            3315,
+            4269
+          ],
+          "ppiAfter": [
+            440.783,
+            440.783
+          ],
+          "alphaPolicy": "None; original native PDF clipping retained"
+        }
+      ],
+      "checks": {
+        "nativeContentBytesIdentical": true,
+        "nativeTextIdentical": true,
+        "fontProgramsIdentical": true,
+        "layerNamesIdentical": true,
+        "pageBoxesIdentical": true,
+        "placementMatricesIdentical": true,
+        "untouchedImagesAndSoftMasksIdentical": true,
+        "newRgbPixelsExact": true,
+        "minimumArtworkPpi": 440.783
+      },
+      "before": "output/pdf/remaining-upscayl-2026-12-04/before/Vegetable-Guides-7.pdf",
+      "beforeSha256": "4ee827b6a39e7fd77744dded4310c5b9810c1b4eaa1158ffa32fef2ff604531b"
+    },
+    {
+      "name": "Vegetable-Troubles-97",
+      "path": "output/pdf/opener-soft-focus-correction-2026-12-04/components/Vegetable-Guru-Vegetable-Troubles-97-Soft-Focus-Corrected.pdf",
+      "sha256": "2efe9ae5295f4a8abe2390041db092edca59b891429cad8bcf960edb0b413100",
+      "bytes": 27346494,
+      "folio": 97,
+      "images": [
+        {
+          "name": "Vegetable-Troubles-97",
+          "folio": 97,
+          "kind": "interior",
+          "resource": "/FormXob.47cc1fe393bd8a54acaf0e1636ba570b",
+          "scale": 3,
+          "pixels": [
+            1120,
+            1405
+          ],
+          "ppiBefore": [
+            145.069,
+            145.069
+          ],
+          "matrix": [
+            555.873,
+            0,
+            0,
+            697.3228,
+            -15.73177901,
+            -8.50393701
+          ],
+          "source": "docs/publication/artwork-proposals/2026-11-24-section-opener-layered-masters-01/troubles-097/Background.png",
+          "sourcePixelMatch": true,
+          "input": "output/pdf/remaining-upscayl-2026-12-04/input/Vegetable-Troubles-97.png",
+          "inputSha256": "2978a5859186e3fca11e1ad0f81df2bfb4d71655a05f429c7ed106039f5e8733",
+          "alpha": null,
+          "before": "output/pdf/remaining-upscayl-2026-12-04/before/Vegetable-Troubles-97.pdf",
+          "beforeSha256": "da0c6260469c9952d9a88c0c867c293fe7941bd28416a0d854ea9301e015341e",
+          "output": "output/pdf/opener-soft-focus-correction-2026-12-04/images/Vegetable-Troubles-97-Original-Cubic-3x.png",
+          "rejectedOutput": "output/pdf/remaining-upscayl-2026-12-04/upscaled/Vegetable-Troubles-97-High-Fidelity-3x.png",
+          "method": "Conventional cubic interpolation of original pixels; no AI, sharpen, denoise or added blur",
+          "sharpVersion": "0.35.4",
+          "outputSha256": "e407ae59d362ff9a9924c53d296b69d7f1fcd5a49412888172f3f5a2a1670808",
+          "upscaledSha256": "e407ae59d362ff9a9924c53d296b69d7f1fcd5a49412888172f3f5a2a1670808",
+          "pixelsAfter": [
+            3360,
+            4215
+          ],
+          "ppiAfter": [
+            435.207,
+            435.207
+          ],
+          "alphaPolicy": "None; original native PDF clipping retained"
+        }
+      ],
+      "checks": {
+        "nativeContentBytesIdentical": true,
+        "nativeTextIdentical": true,
+        "fontProgramsIdentical": true,
+        "layerNamesIdentical": true,
+        "pageBoxesIdentical": true,
+        "placementMatricesIdentical": true,
+        "untouchedImagesAndSoftMasksIdentical": true,
+        "newRgbPixelsExact": true,
+        "minimumArtworkPpi": 435.207
+      },
+      "before": "output/pdf/remaining-upscayl-2026-12-04/before/Vegetable-Troubles-97.pdf",
+      "beforeSha256": "da0c6260469c9952d9a88c0c867c293fe7941bd28416a0d854ea9301e015341e"
+    }
+  ],
+  "comparison": {
+    "path": "output/pdf/opener-soft-focus-correction-2026-12-04/Vegetable-Guru-Soft-Focus-Corrections-Review.pdf",
+    "sha256": "8e2df579bcf491642c5950ea7cf9c8311152f2c4a5bb64940f4fe6a508fe56af",
+    "bytes": 5361702,
+    "pages": 4,
+    "guide": "1 Guides rejected/corrected full pages; 2 original/rejected/corrected Guides background; 3 Troubles rejected/corrected full pages; 4 original/rejected/corrected Troubles background. Full page pairs are actual book size on A3 landscape at 100%."
+  },
+  "visualReview": {
+    "coverage": [
+      "Both corrected complete pages and their blank-left facing spreads",
+      "Three-way enlarged comparison of Guides top-right blurred leeks and Troubles rear cabbage",
+      "All four review PDF pages rendered and checked"
+    ],
+    "assessment": "Corrected blurred areas closely match the original. False dark outlines and reconstructed background texture from the rejected upscales are absent. Original foreground detail, crop, colours and native overlays retained. No page-layout change.",
+    "approval": "Approved by John: These are much better - approved."
+  },
+  "acceptedOtherImages": "docs/publication/remaining-upscayl-2026-12-04/APPROVAL-PARTIAL.json",
+  "integration": "Use the accepted seven-image map from remaining-upscayl, which includes these corrected components. Do not install rejected Guides/Troubles upscales. These two conventional-enlargement components are approved and must be used in the next authorised assembly. Preserve native edition text, apply current approved navigation labels and restore link annotations at full-book assembly. Logical 7/97 become physical 9/99 after the approved title leaf. Original masters retained; no full rebuild or supplier action.",
+  "approval": "APPROVAL.json"
+}

@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-04",
+  "status": "High Fidelity approved by John on 4 December; remaining uplifts authorised",
+  "userRequest": "Try Upscayl on the photographic title page first, set it up and show a before/after comparison.",
+  "appSetup": {
+    "installedApp": "/Applications/Upscayl.app",
+    "version": "2.15.0",
+    "download": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.zip",
+    "downloadSha256": "817a9e45a356d20ed95640926f1a6cf52a8f32e552ccb4c218be45dce9bf8b0a",
+    "signatureCheck": "codesign deep/strict passed; Gatekeeper accepted Notarized Developer ID",
+    "desktopSetup": "Welcome completed; original photo loaded; High Fidelity selected, scale 2x, Double Upscayl off; trial upscaled output folder selected. Completed desktop run shows Original/Upscayled comparison slider.",
+    "optionalAnalytics": "Help Improve Upscayl unchecked during setup",
+    "desktopOutput": "output/pdf/title-upscayl-trial-2026-12-04/upscaled/Title-Photograph-Original_upscayl_2x_high-fidelity-4x.png",
+    "desktopAndEngineRgbPixelsIdentical": true
+  },
+  "comparison": {
+    "path": "output/pdf/title-upscayl-trial-2026-12-04/Vegetable-Guru-Title-Upscayl-Models-Comparison.pdf",
+    "sha256": "637cba9b24934826616c3b49aacfa7ca4de9cacfb68cf1bfc2e6a2f821e535fb",
+    "bytes": 45308133,
+    "pages": 4,
+    "pageGuide": {
+      "1": "High Fidelity: before/after pages at actual print size on A3 landscape",
+      "2": "High Fidelity: enlarged face, foliage and wheelbarrow pairs",
+      "3": "Standard: before/after pages at actual print size on A3 landscape",
+      "4": "Standard: enlarged detail pairs"
+    }
+  },
+  "trials": {
+    "High Fidelity": {
+      "date": "2026-12-04",
+      "status": "Approved by John",
+      "source": {
+        "path": "docs/publication/artwork-proposals/2026-11-25-interior-title-actor-redraw-08/Layered-Title-Page/Background.png",
+        "sha256": "83af7776bce9e355297d7f714863dcf74b1ae2241cda89da4811014e44b3f3e2",
+        "pixels": [
+          1101,
+          1428
+        ]
+      },
+      "approvedBefore": {
+        "path": "output/pdf/print-metadata-corrections-2026-12-04/Vegetable-Guru-Title-Copyright-2026-No-ISBN.pdf",
+        "sha256": "9755e96c1687ca50ab6257e56316a61003c4521e93e6622a914d7cedc23715f4"
+      },
+      "upscaledImage": {
+        "path": "output/pdf/title-upscayl-trial-2026-12-04/upscaled/Title-Photograph-Upscayl-High-Fidelity-2x.png",
+        "sha256": "813f7799cbf3def75324d7fba6c4f2b55eeea25d9ee0d69796129c290db3f1a6",
+        "pixels": [
+          2202,
+          2856
+        ]
+      },
+      "page": {
+        "path": "output/pdf/title-upscayl-trial-2026-12-04/Vegetable-Guru-Title-Upscayl-2x-Trial.pdf",
+        "sha256": "f5f13470421575d03483aebc2c1711f05eff741e12c07292f132131a2fe327a6",
+        "bytes": 16471100
+      },
+      "comparison": {
+        "path": "output/pdf/title-upscayl-trial-2026-12-04/Vegetable-Guru-Title-Upscayl-Before-After.pdf",
+        "sha256": "49bd8d680e2a6d5fbc2ec33221d64db0aec8740402ef8dfd48c7fe685fbcb5e9",
+        "pages": 2,
+        "paper": "A3 landscape; page 1 contains two actual-size book pages"
+      },
+      "upscayl": {
+        "version": "2.15.0",
+        "installedApp": "/Applications/Upscayl.app",
+        "model": "high-fidelity-4x",
+        "modelScale": 4,
+        "outputScale": 2,
+        "engineSha256": "32fc7ada575dea981d158be032b92df9c98300b1e7c29f78ce532bd9fd6cfd07",
+        "models": {
+          ".bin": "8a135402b4f39286121b76abb47601a6b7b7e8d4f3e999a5aaa45ed277824fb4",
+          ".param": "4576ed5c2fc5fa250d3c3d585ef02248f26abdfc1867088078f501fe71e5d61e"
+        },
+        "processing": "Local Apple GPU using the bundled Upscayl engine; model output resized to 2x by Upscayl itself, as in the desktop UI",
+        "extraFaceRecovery": false,
+        "doubleUpscayl": false,
+        "outputFormat": "PNG"
+      },
+      "replacement": {
+        "source": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/print-metadata-corrections-2026-12-04/Vegetable-Guru-Title-Copyright-2026-No-ISBN.pdf",
+        "background": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/title-upscayl-trial-2026-12-04/upscaled/Title-Photograph-Upscayl-High-Fidelity-2x.png",
+        "output": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/title-upscayl-trial-2026-12-04/Vegetable-Guru-Title-Upscayl-2x-Trial.pdf",
+        "pixels": [
+          2202,
+          2856
+        ],
+        "effective_ppi": 302.2599720968504,
+        "placement_matrix": [
+          524.5286,
+          0.0,
+          0.0,
+          680.315,
+          -0.059551,
+          0.0
+        ],
+        "minimum_pixels_at_300ppi": [
+          2186,
+          2835
+        ],
+        "content_and_fonts_unchanged": true,
+        "layer_names_unchanged": true
+      },
+      "checks": [
+        "Native text and all content operations byte-identical",
+        "Original embedded font programs and seven PDF layer names unchanged",
+        "2026 copyright retained and ISBN placeholder absent",
+        "Original aspect ratio, image placement and page boxes unchanged",
+        "2202 x 2856 pixels; effective resolution above 300 ppi",
+        "Approved source page SHA-256 unchanged"
+      ],
+      "detailRegions": [
+        [
+          "Face and cap",
+          [
+            790,
+            250,
+            1010,
+            470
+          ]
+        ],
+        [
+          "Leaves and flowers",
+          [
+            220,
+            920,
+            550,
+            1250
+          ]
+        ],
+        [
+          "Wheelbarrow and produce",
+          [
+            720,
+            750,
+            1080,
+            1110
+          ]
+        ]
+      ],
+      "scope": "This photographic title page only; all other book images and approved print masters unchanged."
+    },
+    "Standard": {
+      "date": "2026-12-04",
+      "status": "Retained alternate, not selected",
+      "source": {
+        "path": "docs/publication/artwork-proposals/2026-11-25-interior-title-actor-redraw-08/Layered-Title-Page/Background.png",
+        "sha256": "83af7776bce9e355297d7f714863dcf74b1ae2241cda89da4811014e44b3f3e2",
+        "pixels": [
+          1101,
+          1428
+        ]
+      },
+      "approvedBefore": {
+        "path": "output/pdf/print-metadata-corrections-2026-12-04/Vegetable-Guru-Title-Copyright-2026-No-ISBN.pdf",
+        "sha256": "9755e96c1687ca50ab6257e56316a61003c4521e93e6622a914d7cedc23715f4"
+      },
+      "upscaledImage": {
+        "path": "output/pdf/title-upscayl-trial-2026-12-04/upscaled/Title-Photograph-Upscayl-Standard-2x.png",
+        "sha256": "6568f06bf766de0047045de88c32738bc93158f454579e543a125666f0b5d8ab",
+        "pixels": [
+          2202,
+          2856
+        ]
+      },
+      "page": {
+        "path": "output/pdf/title-upscayl-trial-2026-12-04/Vegetable-Guru-Title-Upscayl-Standard-2x-Trial.pdf",
+        "sha256": "aa847e24fea0dd8032ff8f0aa4105d2c83d853bc8c0339be649ae750a458a3f4",
+        "bytes": 16216802
+      },
+      "comparison": {
+        "path": "output/pdf/title-upscayl-trial-2026-12-04/Vegetable-Guru-Title-Upscayl-Standard-Before-After.pdf",
+        "sha256": "047e6ec2ec3af89b1c54a1306fd0cb619fadd9ac7117262021b1d85106628a6b",
+        "pages": 2,
+        "paper": "A3 landscape; page 1 contains two actual-size book pages"
+      },
+      "upscayl": {
+        "version": "2.15.0",
+        "installedApp": "/Applications/Upscayl.app",
+        "model": "upscayl-standard-4x",
+        "modelScale": 4,
+        "outputScale": 2,
+        "engineSha256": "32fc7ada575dea981d158be032b92df9c98300b1e7c29f78ce532bd9fd6cfd07",
+        "models": {
+          ".bin": "713ee713b0353afaa27976f0563a64a5043bd70b9bd8936c2e26e25ebcdbcddf",
+          ".param": "35330ececcea33b6c397a72548e788d5d53becee4734c50b7fada36e89f10a86"
+        },
+        "processing": "Local Apple GPU using the bundled Upscayl engine; model output resized to 2x by Upscayl itself, as in the desktop UI",
+        "extraFaceRecovery": false,
+        "doubleUpscayl": false,
+        "outputFormat": "PNG"
+      },
+      "replacement": {
+        "source": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/print-metadata-corrections-2026-12-04/Vegetable-Guru-Title-Copyright-2026-No-ISBN.pdf",
+        "background": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/title-upscayl-trial-2026-12-04/upscaled/Title-Photograph-Upscayl-Standard-2x.png",
+        "output": "/Users/johnlennon/Documents/web_site/hackriculture-print/output/pdf/title-upscayl-trial-2026-12-04/Vegetable-Guru-Title-Upscayl-Standard-2x-Trial.pdf",
+        "pixels": [
+          2202,
+          2856
+        ],
+        "effective_ppi": 302.2599720968504,
+        "placement_matrix": [
+          524.5286,
+          0.0,
+          0.0,
+          680.315,
+          -0.059551,
+          0.0
+        ],
+        "minimum_pixels_at_300ppi": [
+          2186,
+          2835
+        ],
+        "content_and_fonts_unchanged": true,
+        "layer_names_unchanged": true
+      },
+      "checks": [
+        "Native text and all content operations byte-identical",
+        "Original embedded font programs and seven PDF layer names unchanged",
+        "2026 copyright retained and ISBN placeholder absent",
+        "Original aspect ratio, image placement and page boxes unchanged",
+        "2202 x 2856 pixels; effective resolution above 300 ppi",
+        "Approved source page SHA-256 unchanged"
+      ],
+      "detailRegions": [
+        [
+          "Face and cap",
+          [
+            790,
+            250,
+            1010,
+            470
+          ]
+        ],
+        [
+          "Leaves and flowers",
+          [
+            220,
+            920,
+            550,
+            1250
+          ]
+        ],
+        [
+          "Wheelbarrow and produce",
+          [
+            720,
+            750,
+            1080,
+            1110
+          ]
+        ]
+      ],
+      "scope": "This photographic title page only; all other book images and approved print masters unchanged."
+    }
+  },
+  "visualReview": {
+    "coverage": "Both complete title-page proofs, both enlarged detail sheets, and actual blank-verso/title-recto facing geometry. Combined four-page delivery matches the checked component PDFs in extracted text and rendered pixels.",
+    "assessment": "Both sharpen edge boundaries and increase delivered pixels to 2202 x 2856 (302.26 ppi). Both also smooth/reconstruct fine texture. High Fidelity is less aggressive; Standard makes the face and leaves look noticeably more simplified/painterly. Higher pixel count alone is not proof of better photographic detail.",
+    "recommendation": "John has approved the gentler High Fidelity result; use it for the next authorised assembly."
+  },
+  "preservation": "Only the isolated RGB photograph is processed. Native content streams, fonts, shading/oval overlays, seven layers, copyright 2026, no-ISBN treatment, image placement and page boxes remain intact. Approved source PDF and original photo retained. No other book page processed, no full rebuild or upload.",
+  "approval": "APPROVAL.json"
+}

@@ -153,5 +153,66 @@
   "accountModified": false,
   "orderPlaced": false,
   "supplierMessageSent": false,
-  "bookFilesChanged": false
+  "bookFilesChanged": false,
+  "laminationComparison2026_12_03": {
+    "checkedDate": "2026-12-03",
+    "source": "https://quote.bookvault.app/",
+    "method": "All four variants selected and read from the live public calculator; only binding and lamination changed.",
+    "specification": {
+      "trimMm": [
+        185,
+        240
+      ],
+      "colourPages": 170,
+      "monoPages": 0,
+      "interiorStock": "150gsm Coated",
+      "toner": false,
+      "bespokeFinishes": false,
+      "dustJacket": false
+    },
+    "quantityTiers": [
+      "1–99",
+      "100–249",
+      "250–499",
+      "500+"
+    ],
+    "paperback": {
+      "binding": "Perfect Bound",
+      "coverStock": "Cover Board",
+      "UK_GBP_matt": [
+        6.37,
+        6.18,
+        6.05,
+        5.73
+      ],
+      "UK_GBP_gloss": [
+        6.37,
+        6.18,
+        6.05,
+        5.73
+      ],
+      "US_USD_matt": 13.27,
+      "US_USD_gloss": 13.27
+    },
+    "hardback": {
+      "binding": "Case Bound - PPC",
+      "coverStock": "150gsm Coated - PPC",
+      "UK_GBP_matt": [
+        9.12,
+        8.85,
+        8.66,
+        8.21
+      ],
+      "UK_GBP_gloss": [
+        9.12,
+        8.85,
+        8.66,
+        8.21
+      ],
+      "US_USD_matt": 16.76,
+      "US_USD_gloss": 16.76
+    },
+    "finding": "No matt/gloss price difference for either binding at any displayed UK quantity tier; US prices also equal.",
+    "scope": "Per-copy printing estimate; postage and title setup fees excluded. No order or account change. Final finish not selected."
+  }
 }

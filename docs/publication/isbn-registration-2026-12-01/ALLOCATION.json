@@ -28,27 +28,96 @@
     {
       "isbn": "978-1-0656527-1-7",
       "isbn13": "9781065652717",
-      "status": "available"
+      "status": "reserved",
+      "reservation": {
+        "title": "The Vegetable Guru",
+        "subtitle": "Your at-a-glance growing companion",
+        "author": "John Lennon",
+        "format": "Hardback",
+        "edition": "Traditional measurements",
+        "trimMm": {
+          "width": 185,
+          "height": 240
+        },
+        "nielsenTitleRecordSubmitted": false,
+        "printedInReleasedBook": false
+      }
     },
     {
       "isbn": "978-1-0656527-2-4",
       "isbn13": "9781065652724",
-      "status": "available"
+      "status": "reserved",
+      "reservation": {
+        "title": "The Vegetable Guru",
+        "subtitle": "Your at-a-glance growing companion",
+        "author": "John Lennon",
+        "format": "Kindle eBook",
+        "edition": "Traditional measurements",
+        "nielsenTitleRecordSubmitted": false,
+        "printedInReleasedBook": false,
+        "digitalFormat": "Reflowable EPUB for Kindle",
+        "embeddedInKindleDraft": true,
+        "kdpDraftId": "A18JR5VH5IEV52",
+        "published": false,
+        "kdpSubmissionStatus": "In Review (John reports 3 December 2026)",
+        "publicationConfirmed": false
+      }
     },
     {
       "isbn": "978-1-0656527-3-1",
       "isbn13": "9781065652731",
-      "status": "available"
+      "status": "reserved",
+      "reservation": {
+        "title": "The Vegetable Guru",
+        "subtitle": "Your at-a-glance growing companion",
+        "author": "John Lennon",
+        "format": "Paperback",
+        "edition": "Metric measurements",
+        "trimMm": {
+          "width": 185,
+          "height": 240
+        },
+        "nielsenTitleRecordSubmitted": false,
+        "printedInReleasedBook": false
+      }
     },
     {
       "isbn": "978-1-0656527-4-8",
       "isbn13": "9781065652748",
-      "status": "available"
+      "status": "reserved",
+      "reservation": {
+        "title": "The Vegetable Guru",
+        "subtitle": "Your at-a-glance growing companion",
+        "author": "John Lennon",
+        "format": "Hardback",
+        "edition": "Metric measurements",
+        "trimMm": {
+          "width": 185,
+          "height": 240
+        },
+        "nielsenTitleRecordSubmitted": false,
+        "printedInReleasedBook": false
+      }
     },
     {
       "isbn": "978-1-0656527-5-5",
       "isbn13": "9781065652755",
-      "status": "available"
+      "status": "reserved",
+      "reservation": {
+        "title": "The Vegetable Guru",
+        "subtitle": "Your at-a-glance growing companion",
+        "author": "John Lennon",
+        "format": "Kindle eBook",
+        "edition": "Metric measurements",
+        "nielsenTitleRecordSubmitted": false,
+        "printedInReleasedBook": false,
+        "digitalFormat": "Reflowable EPUB for Kindle",
+        "embeddedInKindleDraft": true,
+        "kdpDraftId": "ACVG9MRIX1UED",
+        "published": false,
+        "kdpSubmissionStatus": "In Review (John reports 3 December 2026)",
+        "publicationConfirmed": false
+      }
     },
     {
       "isbn": "978-1-0656527-6-2",
@@ -78,10 +147,34 @@
   },
   "remainingWork": [
     "Await Nielsen Title Editor account credentials, then submit the book metadata. Registration application submitted on 2026-12-01; confirmation says 5–10 working days.",
-    "Choose publication date and final retail metadata.",
-    "Insert the reserved ISBN and matching barcode in separately prepared publication files.",
-    "Allocate a different ISBN to any separately published metric edition or other format."
+    "Confirm each actual live publication date and final submitted retail metadata; John reports both Kindle books are now In Review.",
+    "Insert the four print ISBNs and matching barcodes into separately prepared final print publication files; both Kindle ISBNs are installed.",
+    "Use the six reserved ISBNs only for their named measurement edition and format; four unassigned ISBNs remain."
   ],
-  "bookFilesChanged": false,
-  "canonicalGardeningRecordsChanged": false
+  "bookFilesChanged": true,
+  "canonicalGardeningRecordsChanged": false,
+  "allocationUpdated": "2026-12-03",
+  "allocationAuthority": "John approved separate ISBNs for paperback, hardback and ebook, then clarified that both Traditional and Metric measurement editions make six products.",
+  "bookFilesChangeScope": "Traditional and Metric Kindle EPUBs contain their reserved ISBNs; approved print masters unchanged.",
+  "loginStatusChecked": "2026-12-03: John has not received credentials; still within quoted 5–10 working days after 1 December application. No re-registration.",
+  "kindleSubmissionReport": "John reports on 3 December 2026 that he clicked Publish for both Kindle editions and both are now In Review. This is user-reported, not a fresh browser verification. Live publication dates and final submitted metadata remain unverified; no additional publication or account action is authorised by this report.",
+  "initialPaperbackLaunch": {
+    "decisionDate": "2026-12-04",
+    "approvedBy": "John Lennon",
+    "identifierChoice": "Bookvault dummy ISBN",
+    "salesChannel": "The Great British Bookshop only",
+    "widerRetailDistribution": false,
+    "priceGBP": 15.99,
+    "lamination": "Gloss",
+    "existingTraditionalProofTitle": {
+      "titleId": "3822688",
+      "dummySKU": "9669932000017",
+      "source": "Saved initial setup and second-proof order records; not freshly checked in portal"
+    },
+    "ownedPrintIsbns": "Keep all four print ISBN reservations; do not reassign",
+    "laterMigration": "Ask Bookvault support to replace the dummy with the appropriate owned ISBN; no change during live orders; distribution activity may prevent replacement",
+    "source": "https://help.bookvault.app/can-i-edit-my-isbn-once-i-have-added-a-title",
+    "remainingPreparation": "Confirm final paperback interior and cover, including deferred brightness decision; current channel decision does not approve a specific new file",
+    "accountActionThisUpdate": "None; decision recorded only"
+  }
 }

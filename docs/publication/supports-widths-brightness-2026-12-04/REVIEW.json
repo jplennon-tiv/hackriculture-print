@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-04",
+  "status": "Approved by John on 4 December 2026; full-book integration pending",
+  "logicalFolio": 158,
+  "physicalPageAfterNewTitleLeaf": 160,
+  "facingFolio": 159,
+  "applicability": "Same measurement-free page for Traditional and Metric print editions; no Kindle change",
+  "sources": [
+    {
+      "path": "output/pdf/supports-widths-brightness-2026-12-04/baseline-158.pdf",
+      "sha256": "3e9b12a31998588b22d340f2889264bb65dff132b3634ad839ecabee7415d25b",
+      "bytes": 2547625
+    },
+    {
+      "path": "output/pdf/supports-widths-brightness-2026-12-04/baseline-159.pdf",
+      "sha256": "af1062db703e2344795778535f3398196c35d88373ae862960411da419f75097",
+      "bytes": 1998444
+    },
+    {
+      "path": "docs/publication/supports-photo-trial/allotment-beans-and-bracing-03/Vegetable-Guru-Supports-Page-166.pdf",
+      "sha256": "3d493612c3f10d8f72fa625e1b3489c443623a2b3f0985f85f5d9e8957184300",
+      "bytes": 4011661
+    },
+    {
+      "path": "docs/publication/supports-photo-trial/remaining-canes-02/artwork/03-pea-net.jpg",
+      "sha256": "affd9eb36475be4a37fc96d59a9cca1d3f794fcb7a2dbbc0af5ef072199238a1",
+      "bytes": 865244
+    },
+    {
+      "path": "docs/publication/supports-widths-brightness-2026-12-04/assets/Pea-Net-Lightened.png",
+      "sha256": "eb53f6d8f89f92a4636c4e6a7bedb4a980031f9fbe3f92f95e8134e21e007bcb",
+      "bytes": 3131276
+    },
+    {
+      "path": "docs/publication/bookvault-print-ready/assets/ISOcoated_v2_300_eci.icc",
+      "sha256": "c6b4b62f0726243742eced8b9669476a6be89e581f50a7600ed8b6fcbb9cdab8",
+      "bytes": 1829093
+    }
+  ],
+  "files": [
+    {
+      "path": "output/pdf/supports-widths-brightness-2026-12-04/Vegetable-Guru-Supports-Beans-and-Peas.pdf",
+      "sha256": "3eb6b6d542e1d9043e6b1ff4849314a3860205c26d586ab34694dbd767c781d5",
+      "bytes": 4868560
+    },
+    {
+      "path": "output/pdf/supports-widths-brightness-2026-12-04/Supports-Facing-Spread.pdf",
+      "sha256": "f7e740edb34b68bb9c012615dd21eba5ac7c842b78a4b22e6df3e60aaf277ccb",
+      "bytes": 4484149
+    }
+  ],
+  "images": [
+    {
+      "name": "bean",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "widthMm": 63.03,
+      "ppi": 619,
+      "colourSpace": "/DeviceCMYK"
+    },
+    {
+      "name": "wigwam",
+      "pixels": [
+        1254,
+        1207
+      ],
+      "widthMm": 63.03,
+      "ppi": 505,
+      "colourSpace": "/DeviceCMYK"
+    },
+    {
+      "name": "broad",
+      "pixels": [
+        1861,
+        845
+      ],
+      "widthMm": 47.93,
+      "ppi": 986,
+      "colourSpace": "/DeviceCMYK"
+    },
+    {
+      "name": "peas",
+      "pixels": [
+        1535,
+        1025
+      ],
+      "widthMm": 47.93,
+      "ppi": 813,
+      "colourSpace": "/DeviceCMYK"
+    }
+  ],
+  "checks": [
+    "All text-showing PDF commands identical to the current approved page; extracted words unchanged",
+    "Original native embedded fonts, glyph encodings, folio and page geometry retained",
+    "Top pair both 63.03 mm; lower pair both 47.93 mm",
+    "All four source crops retained, no stretching; original approved aspect ratios carried forward",
+    "Original high-resolution photos used, minimum effective resolution over 490 ppi",
+    "Photographs prepared as CMYK with retained ISO Coated v2 300% profile; original sources intact",
+    "Actual page and physical facing spread rendered and visually inspected",
+    "Footer separation, titles, captions and paragraph boundaries checked"
+  ],
+  "brightness": {
+    "tool": "Built-in image_gen edit",
+    "input": "docs/publication/supports-photo-trial/remaining-canes-02/artwork/03-pea-net.jpg",
+    "output": "docs/publication/supports-widths-brightness-2026-12-04/assets/Pea-Net-Lightened.png",
+    "prompt": "Use case: lighting-weather. Edit target: the attached existing gardening photograph. Make ONLY a modest photographic exposure correction for a printed book: lift dark midtones and shadows a little (approximately +0.3 to +0.4 stop), particularly the pea foliage, soil and shaded wall; keep the sky and other bright highlights controlled. Preserve the original exact 3:2 composition and every physical detail: all four cane posts, rails, green net strands and knots, every pea plant, soil, path, shed, hose and background. Do not redraw, move, add, remove, sharpen, crop or stylise anything. Keep natural colours, retain dark soil and realistic contrast. The result should look like the very same file with a gentle brightness adjustment, not a new photograph. No text, border or watermark.",
+    "review": "Visually compared the edited photo to the original: frame, net, plants and background remain recognisable and in place; the dark foliage and soil are lighter. This is a generative edit, not a pixel-identical numerical exposure transform."
+  },
+  "layout": "Wigwam enlarged without cutting off its apex or feet; its taller frame moves its caption/paragraph and both lower sections down. Broad beans reduced to match the original pea-photo width. Top group raised 4 pt; small caption/body gap adjustments retain footer clearance. Type sizes unchanged.",
+  "limits": [
+    "Component proof only; no full-book rebuild, supplier upload or order",
+    "Full-book approved files remain frozen; install only after John approves this proof",
+    "Brightness remains subject to judgement against the physical print proof"
+  ],
+  "frozenFullInteriorHashVerified": true,
+  "buildScript": {
+    "path": "docs/publication/supports-widths-brightness-2026-12-04/build.py",
+    "sha256": "fada9d56ddd0bb7ae03a3f618ca93fbba6cd0382fee861aa85c8f4943acea9ca"
+  },
+  "approval": "APPROVAL.json"
+}

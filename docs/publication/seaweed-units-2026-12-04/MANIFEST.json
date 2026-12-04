@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-04",
+  "status": "Approved by John on 4 December 2026; separate edition components ready for next print assembly",
+  "folio": 141,
+  "physicalPageAfterApprovedNewTitleLeaf": 143,
+  "sourceCopy": {
+    "path": "/Users/johnlennon/Documents/web_site/hackriculture-resources/summaries/nutrient-cycles/copy.json",
+    "sha256": "bfc60b53632cb2b1d7ef11d486439b8ed5698e2681b3e78b90a441cc0ece999d"
+  },
+  "baseline": {
+    "path": "output/pdf/seaweed-units-2026-12-04/baseline-141.pdf",
+    "sha256": "df2c2e29bdec781d6247fea867f5778c4df8e17f6370ac15903fe44c17d98a0a",
+    "fullBookPath": "output/pdf/interior-corrected-refresh-2026-11-30/Vegetable-Guru-Interior-Corrected-2026-11-30.pdf",
+    "fullBookSha256": "6ce7fb8dc59e91136e27c67d45698c4cbe1f04c062793b1f58dc2a86ef97979b"
+  },
+  "editions": [
+    {
+      "units": "imperial",
+      "label": "Traditional",
+      "depth": "6 inches",
+      "pdf": "output/pdf/seaweed-units-2026-12-04/Vegetable-Guru-Nutrient-Cycles-Traditional.pdf",
+      "sha256": "8848700e8059f63e358050d7296c506294e7af05d002c631990a76179cf1d435",
+      "bytes": 873491,
+      "line": "potassium, trace nutrients and organic matter. Pile it up to 6 inches deep",
+      "lineWidthPt": 304.99690855220996,
+      "changedPixelBoundsAt144dpi": [
+        329,
+        1197,
+        982,
+        1215
+      ]
+    },
+    {
+      "units": "metric",
+      "label": "Metric",
+      "depth": "15 cm",
+      "pdf": "output/pdf/seaweed-units-2026-12-04/Vegetable-Guru-Nutrient-Cycles-Metric.pdf",
+      "sha256": "75db82a3cc28bde1e5fd0d93778f2724949c71352bd86f466a0ae38b5b69af6f",
+      "bytes": 873449,
+      "line": "potassium, trace nutrients and organic matter. Pile it up to 15 cm deep",
+      "lineWidthPt": 296.25468198921,
+      "changedPixelBoundsAt144dpi": [
+        329,
+        1197,
+        982,
+        1215
+      ]
+    }
+  ],
+  "review": {
+    "path": "output/pdf/seaweed-units-2026-12-04/Vegetable-Guru-Nutrient-Cycles-Both-Editions.pdf",
+    "sha256": "da8589f033f0d7a0170b426cb23d4bcac40c85b9a5e3d5922060628f606f4247"
+  },
+  "checks": [
+    "Both native text outputs match their source-resolved depth",
+    "No dual depth or unresolved token in either page",
+    "Only the target line changes; all other rendered pixels match the original",
+    "All image streams unchanged; original embedded font and its encoding retained",
+    "Original header, photos, colours, native type, folio and corrected rotation reference remain",
+    "Both pages retain original line breaks and fit the body column"
+  ],
+  "scope": "Staged native print components only; full book and submitted Kindle files unchanged",
+  "visualReview": "Both final pages rendered and inspected with PDFium and Poppler; both actual facing spreads inspected. The original font and line spacing remain, with no overflow.",
+  "tests": [
+    "node --test scripts/nutrient-cycle-copy.test.mjs: 2 tests passed",
+    "node --check scripts/build-nutrient-cycles.mjs: passed"
+  ],
+  "canonicalRecords": {
+    "revisionBefore": "d2f8e732a78d8ef9fd70e62d5598ebeba678bc7770c725e2ba29db2b9e017e1d",
+    "revisionAfter": "d2f8e732a78d8ef9fd70e62d5598ebeba678bc7770c725e2ba29db2b9e017e1d",
+    "unchanged": true,
+    "finding": "No canonical crop/Troubles record contains the seaweed mulch-depth fact; the relevant seaweed matches describe extract treatments, not this depth."
+  },
+  "assembly": "Separate Traditional and Metric replacements for logical folio 141 / physical page 143 after the approved two-page title leaf. Do not reuse the dual-unit source or share the Traditional corrected PDF with Metric.",
+  "approval": {
+    "path": "docs/publication/seaweed-units-2026-12-04/APPROVAL.json",
+    "date": "2026-12-04",
+    "userStatement": "That's good now - approved."
+  }
+}

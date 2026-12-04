@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-04",
+  "status": "approved",
+  "author": "John Lennon",
+  "userStatement": "That’s good - approved. That's it for the current round of corrections.",
+  "scope": "Exact replacement description under A permanent fruit cage: Build a box or cage using timber rails and brace the corners. All other paragraph wording, photographs and page layout retained.",
+  "logicalFolio": 156,
+  "physicalPageAfterTitleLeaf": 158,
+  "editions": "Both; unit-neutral",
+  "files": [
+    {
+      "path": "output/pdf/fruit-cage-copy-2026-12-04/Vegetable-Guru-Netting-Fruit-Cage.pdf",
+      "sha256": "747f5472ad6565cca8abe698621e50d45812c0e7b95cee073eb00a17dda209ca",
+      "bytes": 1979019
+    },
+    {
+      "path": "output/pdf/fruit-cage-copy-2026-12-04/Vegetable-Guru-Netting-Fruit-Cage-Facing-Spread.pdf",
+      "sha256": "c2c3374992533a3da970246c8dd6e39edb0c75974ee6893f9992c1f328e78d33",
+      "folios": [
+        156,
+        157
+      ]
+    }
+  ],
+  "copySource": {
+    "path": "/Users/johnlennon/Documents/web_site/hackriculture-resources/summaries/plant-protection-supports/netting-copy.json",
+    "sha256": "c7b26c3168fa1edb66261debb096fbb3fcae1d6048582f5c440e2faa1170ff04",
+    "field": "pages[0].cageText",
+    "oldSentence": "Set sturdy timber posts into the ground, join them with rails and brace the corners.",
+    "newSentence": "Build a box or cage using timber rails and brace the corners.",
+    "newParagraph": "If the crop stays in the same place for years, a permanent cage may be worth the work. Build a box or cage using timber rails and brace the corners. Fix galvanised wire mesh securely to the sides and a proper door, and cover the top too: birds will soon find an open roof. You can use lighter bird netting overhead. Allow room for mature bushes and a clear route for pruning and picking, with a door that closes without gaps."
+  },
+  "buildScript": {
+    "path": "docs/publication/fruit-cage-copy-2026-12-04/build.py",
+    "sha256": "cc54a0a2140810b17e4d474f1eaec6c22cbefd2dbd9c179534eefcfc3bba9911"
+  },
+  "limits": [
+    "Approved component for the next authorised print assembly; full-book integration pending.",
+    "No upload, publication or order."
+  ]
+}

@@ -206,15 +206,15 @@ def sequence_sources():
 FONT = '/System/Library/Fonts/Supplemental/Arial Bold.ttf'
 
 
-def compose_compost_bins(picture):
-    """Place the Kindle caption keys on the three doors of the approved photo."""
+def number_photo(picture, points):
+    """Place caption key numbers at relative positions on a copy of an approved photo."""
     canvas = picture.convert('RGB')
     draw = ImageDraw.Draw(canvas)
     font = ImageFont.truetype(FONT, round(canvas.width * 0.044))
     radius = round(canvas.width * 0.031)
     border = round(canvas.width * 0.0045)
-    for number, position in enumerate((0.378, 0.568, 0.756), 1):
-        x, y = round(canvas.width * position), round(canvas.height * 0.735)
+    for number, (left, top) in enumerate(points, 1):
+        x, y = round(canvas.width * left), round(canvas.height * top)
         draw.ellipse((x - radius, y - radius, x + radius, y + radius),
                      fill='#153f30', outline='white', width=border)
         label = str(number)
@@ -222,6 +222,11 @@ def compose_compost_bins(picture):
         draw.text((x - (left + right) / 2, y - (top + bottom) / 2),
                   label, fill='white', font=font)
     return canvas
+
+
+def compose_compost_bins(picture):
+    """Place the Kindle caption keys on the three doors of the approved photo."""
+    return number_photo(picture, ((left, 0.735) for left in (0.378, 0.568, 0.756)))
 
 
 def compose(tiles, arrows=False):

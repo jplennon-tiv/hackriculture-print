@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-04",
+  "status": "Approved by John on 4 December 2026; current correction round complete",
+  "logicalFolio": 156,
+  "physicalPageAfterNewLeaf": 158,
+  "editions": "Both; unit-neutral text and page",
+  "copy": {
+    "path": "/Users/johnlennon/Documents/web_site/hackriculture-resources/summaries/plant-protection-supports/netting-copy.json",
+    "sha256": "c7b26c3168fa1edb66261debb096fbb3fcae1d6048582f5c440e2faa1170ff04",
+    "field": "pages[0].cageText",
+    "oldSentence": "Set sturdy timber posts into the ground, join them with rails and brace the corners.",
+    "newSentence": "Build a box or cage using timber rails and brace the corners.",
+    "newParagraph": "If the crop stays in the same place for years, a permanent cage may be worth the work. Build a box or cage using timber rails and brace the corners. Fix galvanised wire mesh securely to the sides and a proper door, and cover the top too: birds will soon find an open roof. You can use lighter bird netting overhead. Allow room for mature bushes and a clear route for pruning and picking, with a door that closes without gaps."
+  },
+  "page": {
+    "path": "output/pdf/fruit-cage-copy-2026-12-04/Vegetable-Guru-Netting-Fruit-Cage.pdf",
+    "sha256": "747f5472ad6565cca8abe698621e50d45812c0e7b95cee073eb00a17dda209ca",
+    "bytes": 1979019
+  },
+  "facing": {
+    "path": "output/pdf/fruit-cage-copy-2026-12-04/Vegetable-Guru-Netting-Fruit-Cage-Facing-Spread.pdf",
+    "sha256": "c2c3374992533a3da970246c8dd6e39edb0c75974ee6893f9992c1f328e78d33",
+    "folios": [
+      156,
+      157
+    ]
+  },
+  "font": {
+    "path": "docs/publication/artwork-proposals/2026-11-25-interior-title-wheelbarrow-layered-07/Layered-Title-Page/Fonts-Source/Nunito.ttf",
+    "sha256": "bd7789112443a2ecb20d32fc8b6cd388d9c9d60c5b23155eed0a5a7fb4f01a48",
+    "sizePt": 9.45549,
+    "xScale": 1.00035,
+    "leadingPt": 12.7574,
+    "availableWidthPt": 212.36,
+    "maxLineWidthPt": 208.036834476471,
+    "lineCount": 9,
+    "lines": [
+      "If the crop stays in the same place for years, a",
+      "permanent cage may be worth the work. Build a",
+      "box or cage using timber rails and brace the",
+      "corners. Fix galvanised wire mesh securely to the",
+      "sides and a proper door, and cover the top too:",
+      "birds will soon find an open roof. You can use",
+      "lighter bird netting overhead. Allow room for",
+      "mature bushes and a clear route for pruning and",
+      "picking, with a door that closes without gaps."
+    ]
+  },
+  "sources": [
+    {
+      "path": "output/pdf/fruit-cage-copy-2026-12-04/baseline-156.pdf",
+      "sha256": "8e7483deef49522a37b573d4e77b377ef20b7375250f9a75dea3570cdd138731"
+    },
+    {
+      "path": "output/pdf/fruit-cage-copy-2026-12-04/baseline-157.pdf",
+      "sha256": "00e37e4d0de63dd370dc6a7b8c313a3018ddb0b6f893e88faef6c5eaa686ff5a"
+    }
+  ],
+  "fullBaseline": {
+    "path": "output/pdf/interior-corrected-refresh-2026-11-30/Vegetable-Guru-Interior-Corrected-2026-11-30.pdf",
+    "sha256": "6ce7fb8dc59e91136e27c67d45698c4cbe1f04c062793b1f58dc2a86ef97979b"
+  },
+  "checks": [
+    "Exact user-supplied paragraph, naturally reflowed",
+    "All other text unchanged, comparing normalised whitespace and ligatures",
+    "Original Nunito Sans size, text origin and CMYK colour retained",
+    "All image streams byte-identical",
+    "Page boxes unchanged",
+    "Every pixel outside the target paragraph identical at 144 dpi"
+  ],
+  "changedPixelBounds144dpi": [
+    527,
+    938,
+    950,
+    1186
+  ],
+  "visualReview": {
+    "status": "AI checks complete; approved by John",
+    "page": "Inspected at readable/enlarged size: exact replacement paragraph fits in nine lines, natural ragged edge, original font size and placement; clear of picture, caption and footer.",
+    "facingSpread": "Inspected actual folios 156 left / 157 right. Netting hierarchy, photos, mirrored margins and relationship of text to pictures preserved."
+  },
+  "sourceTransaction": "../hackriculture-data/backups/admin/2026-12-04-fruit-cage-copy-009f4bc25517",
+  "buildSha256": "cc54a0a2140810b17e4d474f1eaec6c22cbefd2dbd9c179534eefcfc3bba9911",
+  "sourceValidation": "JSON parsed before and after; exact comparison confirms only pages[0].cageText changes, solely the user-supplied sentence. Unit-neutral source and proof cover both editions.",
+  "approval": "APPROVAL.json"
+}

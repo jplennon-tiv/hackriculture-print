@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-04",
+  "status": "Approved by John on 4 December 2026; ready for the next interior assembly",
+  "userRequest": "The first thing I would like to do is to restore a plain text version of the title page before the main title page. The back of the new page should be blank so it is one page turn in front of the photographic title page. We added one to the kindle version which worked well - we could use that as a model.",
+  "component": {
+    "path": "output/pdf/plain-title-leaf-2026-12-04/Vegetable-Guru-Plain-Title-and-Blank-Reverse.pdf",
+    "sha256": "e84a7aef55cbcf52b58dd5ff095627ebd9675d955d44567290d3fab8be3eaa08",
+    "bytes": 27018
+  },
+  "proof": {
+    "path": "output/pdf/plain-title-leaf-2026-12-04/Vegetable-Guru-New-Opening-Three-Page-Review.pdf",
+    "sha256": "f9971e0867b140001a441e4bade230ee828a191f25de911c7d7f5582d5171a88",
+    "bytes": 1151366
+  },
+  "insertBefore": "Approved photographic title, existing logical page 1",
+  "baseline": "output/pdf/interior-corrected-refresh-2026-11-30/Vegetable-Guru-Interior-Corrected-2026-11-30.pdf",
+  "sequence": [
+    {
+      "physicalPage": 1,
+      "side": "recto",
+      "content": "plain text title",
+      "printedFolio": null
+    },
+    {
+      "physicalPage": 2,
+      "side": "verso",
+      "content": "blank reverse",
+      "printedFolio": null
+    },
+    {
+      "physicalPage": 3,
+      "side": "recto",
+      "content": "approved photographic title",
+      "existingLogicalPage": 1
+    }
+  ],
+  "pagination": {
+    "existingPages": 170,
+    "addedPreliminaryPages": 2,
+    "newPhysicalPages": 172,
+    "existingLogicalFoliosUnchanged": true,
+    "physicalPageOffsetForExistingBook": 2,
+    "parityUnchanged": true,
+    "supplierSpineAndPageCountMustBeRefreshed": true
+  },
+  "navigationAtAssembly": "Preserve printed folios/references; map logical N to physical N+2 and verify all PDF destinations/page labels.",
+  "visualReview": "Text page inspected in PDFium and Poppler; actual blank-left/photo-right spread inspected.",
+  "fullBookAssembled": false,
+  "sourceScriptSHA256": "40146c9f9b47b802e600c959f12d50c9e7472091bece13ae54e75b2aea76f42b",
+  "approval": {
+    "path": "docs/publication/plain-title-leaf-2026-12-04/APPROVAL.json",
+    "userStatement": "Perfect - approved.",
+    "date": "2026-12-04"
+  }
+}

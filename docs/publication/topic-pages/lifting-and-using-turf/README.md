@@ -1,5 +1,7 @@
 # Cultivation: lifting and using turf
 
+**Current 4 December title revision:** [Digging – lifting turf](../../turf-digging-title-2026-12-04/README.md) updates the current photographic component at logical folio 154 (physical 156 after the new leaf). John approved the revised title on 4 December; the approved November source and folios described below remain historical evidence.
+
 3 November 2026. **Approved and integrated at page 162**, immediately after the
 two Digging pages. John's [explicit approval](APPROVAL.json) freezes the accepted
 copy, two new illustrations, labelled soil-section diagram and exact one-page PDF.

@@ -1,5 +1,7 @@
 # Organic pest control — approved additional page
 
+**4 December measurement check:** the rabbit-fence schematic label is native text and switches with the edition: **6 in. outwards** / **15 cm outwards**. The body paragraph selects the matching unit-specific wording. Both approved PDF hashes and actual text were verified; no correction is required. [Check record](MEASUREMENT-CHECK-2026-12-04.json).
+
 29 November 2026, revision 4. **Approved by John.** One additional page under
 **GROWING TECHNIQUES - PLANT CARE**, after Watering and before Greenhouses.
 [Approval and exact sources](APPROVAL.json) · [Insertion and reference plan](INTEGRATION.json).

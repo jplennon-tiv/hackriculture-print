@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-04",
+  "status": "Approved by John on 4 December 2026; staged for next authorised assembly",
+  "title": "Cultivation · Digging – lifting turf",
+  "logicalFolio": 154,
+  "physicalPageAfterNewLeaf": 156,
+  "editions": "Both: unit-neutral page",
+  "page": {
+    "path": "output/pdf/turf-digging-title-2026-12-04/Vegetable-Guru-Digging-Lifting-Turf.pdf",
+    "sha256": "71ebd2ea0cdf90a11857a5cab4d1873cffbce5958d2ad54078476edcba23ada4",
+    "bytes": 1485362
+  },
+  "facing": {
+    "path": "output/pdf/turf-digging-title-2026-12-04/Vegetable-Guru-Digging-Lifting-Turf-Facing-Spread.pdf",
+    "sha256": "5539296437183591c085adc2aff3b3b0ac4dccb1e6f77f84c8221a56ee21e1b1",
+    "folios": [
+      154,
+      155
+    ]
+  },
+  "copy": {
+    "path": "/Users/johnlennon/Documents/web_site/hackriculture-resources/summaries/lifting-and-using-turf/copy.json",
+    "sha256": "c0e41c1a5e8b112cd9ccda2869ab18be270e7150cbda6d149696c596bbb10763"
+  },
+  "font": {
+    "path": "docs/publication/artwork-proposals/2026-11-25-interior-title-wheelbarrow-layered-07/Layered-Title-Page/Fonts-Source/Lilita.ttf",
+    "sha256": "0a7ebafdcf666fbc2d23fdf44a722b3731d4d192f0b7450dbbcf9db652a7e8a1",
+    "name": "Lilita One",
+    "sizePt": 22.5131,
+    "subtitleWidthPt": 193.79302932892503,
+    "originXPt": 175.2891,
+    "baselineYPt": 602.2691
+  },
+  "sources": [
+    {
+      "path": "output/pdf/turf-digging-title-2026-12-04/baseline-154.pdf",
+      "sha256": "571f615c84d9d62ee11865fb1d26c9734210c7dc932b267a50c192a5da86b858"
+    },
+    {
+      "path": "output/pdf/turf-digging-title-2026-12-04/baseline-155.pdf",
+      "sha256": "0a8db5af39cef22f7a553d8958641396d3ca7743d714e61bb25986a0c751c561"
+    }
+  ],
+  "fullBaseline": {
+    "path": "output/pdf/interior-corrected-refresh-2026-11-30/Vegetable-Guru-Interior-Corrected-2026-11-30.pdf",
+    "sha256": "6ce7fb8dc59e91136e27c67d45698c4cbe1f04c062793b1f58dc2a86ef97979b"
+  },
+  "checks": [
+    "All extracted text unchanged except requested subtitle",
+    "All image streams byte-identical",
+    "All original page boxes retained",
+    "Every rendered pixel outside subtitle unchanged at 144 dpi",
+    "Native embedded Lilita One, original size/position/CMYK colour",
+    "New subtitle fits the original one-line heading area"
+  ],
+  "changedPixelBounds144dpi": [
+    351,
+    124,
+    756,
+    164
+  ],
+  "visualReview": {
+    "page": "Inspected at normal and enlarged size: heading fits one line, original hierarchy retained, clear gap to lead, no overflow.",
+    "facingSpread": "Inspected actual 154 left / 155 right: unchanged margins, shared baseline, readable heading and body, photographs unchanged.",
+    "status": "AI checks complete; approved by John"
+  },
+  "bookCopyValidation": "scripts/check-book-content.mjs passed: 8 JSON files, 85 contents references in each edition, 307 index entries.",
+  "sourceTransaction": "../hackriculture-data/backups/admin/2026-12-04-turf-digging-title-f5808cee4647",
+  "contentsTransaction": {
+    "changed": 1,
+    "revision": "f1fbbbe16cf4bcd30bd4c071b32a3d35a84c15f932c1ec445bd8e145f1f49a17",
+    "backup": "backups/admin/2026-12-04T11-17-14.925Z-51446026-c3e5-4366-8ae6-86efb731ddb0",
+    "previousRevision": "53884e47eb326e70e3d99f32a456f26bb76d003561154e69bf3bf6fc538a564a",
+    "source": "cultivation:turf",
+    "oldLabel": "Lifting and using turf",
+    "newLabel": "Digging – lifting turf"
+  },
+  "buildSha256": "4ee4e0e833ce9938b30973b47d8b25b2efa39276c0003488674b6e069135ee8b",
+  "approval": "APPROVAL.json"
+}

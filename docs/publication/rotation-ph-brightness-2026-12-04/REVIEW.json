@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-04",
+  "status": "Approved by John on 4 December 2026; full-book integration pending",
+  "scope": "Three mild brightness edits; picture dimensions, crops and positions unchanged. Saved author-approved Rotation wording carried forward. No full-book or Kindle rebuild.",
+  "logicalFolios": [
+    142,
+    143,
+    144
+  ],
+  "physicalPagesAfterTitleLeaf": [
+    144,
+    145,
+    146
+  ],
+  "checks": [
+    {
+      "folio": 143,
+      "textCommandsUnchanged": true,
+      "noChangedPixelsOutsideTargetPhotos": true
+    },
+    {
+      "folio": 144,
+      "textCommandsUnchanged": true,
+      "noChangedPixelsOutsideTargetPhotos": true
+    }
+  ],
+  "rotationLayoutChecks": [
+    {
+      "folio": 142,
+      "content_bottom_mm": 217.55,
+      "violations": [],
+      "images": [
+        {
+          "key": "peas",
+          "file": "/Users/johnlennon/Documents/web_site/hackriculture-print/generated_images/exec-f9517289-97e8-4382-9874-4c9fd7adef00.png",
+          "sha256": "b01ac3a176b942611bf9dbfe00df9f7981b53c596c385d0e593c39245fd385a8",
+          "crop": [
+            0,
+            385,
+            1024
+          ],
+          "x": 67,
+          "y": 57.73458333333333,
+          "side_mm": 24
+        },
+        {
+          "key": "cabbage",
+          "file": "/Users/johnlennon/Documents/web_site/hackriculture-print/generated_images/exec-0a84ba14-c49c-4943-80b4-766ca8dc1abc.png",
+          "sha256": "85951c84f77483cdccf6f0d4538fe9049a9e45c7169a0a30b2b4d3403606202f",
+          "crop": [
+            0,
+            245,
+            1024
+          ],
+          "x": 102,
+          "y": 57.73458333333333,
+          "side_mm": 24
+        },
+        {
+          "key": "carrots",
+          "file": "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/overnight-2026-11-19/techniques/page-150-crop-review/Carrots-Square.png",
+          "sha256": "79fcfc2743dbd43bade81031694bc5499cc676dc42e320610c66606852d13e4e",
+          "crop": [
+            0,
+            0,
+            1254
+          ],
+          "x": 137,
+          "y": 57.73458333333333,
+          "side_mm": 24
+        }
+      ]
+    },
+    {
+      "folio": 143,
+      "content_bottom_mm": 218.23,
+      "violations": [],
+      "images": [
+        {
+          "key": "beans",
+          "file": "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/overnight-2026-11-19/techniques/page-151-same-bed-review/supplied-photo-revision/Broad-Beans-Supplied.png",
+          "sha256": "c06344c711a75ce97b5f582a0c94b8c2038d868ab92ec82018926287292714d5",
+          "crop": [
+            245,
+            0,
+            1672
+          ],
+          "x": 24,
+          "y": 43,
+          "side_mm": 19.05
+        },
+        {
+          "key": "kale",
+          "file": "/Users/johnlennon/Documents/web_site/hackriculture-print/docs/publication/overnight-2026-11-19/techniques/page-151-same-bed-review/camera-grounded-winter-review/Cavolo-Nero-Early-December.png",
+          "sha256": "0f35d7cc13c77859d90c5fa40199cc89c9df839b6b19429d847938aee6c54252",
+          "crop": [
+            0,
+            0,
+            1254
+          ],
+          "x": 54,
+          "y": 43,
+          "side_mm": 19.05
+        }
+      ]
+    }
+  ],
+  "savedWordingIncluded": [
+    "Perennial Crops",
+    "Main vegetable families",
+    "The table shows one practical way to fit the six rotating groups into the four traditional blocks."
+  ],
+  "phImageBoundsPtFromTop": [
+    [
+      340.8180945192455,
+      233.38549175082267,
+      462.43159961201593,
+      315.1829785525939
+    ],
+    [
+      340.8180945192455,
+      444.25791185447144,
+      462.43159961201593,
+      525.3049629975109
+    ]
+  ],
+  "files": [
+    {
+      "path": "output/pdf/rotation-ph-brightness-2026-12-04/Vegetable-Guru-Rotation-Planning-142.pdf",
+      "sha256": "8b28df9bba3e393252b5aaa3e16cad19217bc540de8786f79a0ff6bc5f96ec65",
+      "bytes": 15185284
+    },
+    {
+      "path": "output/pdf/rotation-ph-brightness-2026-12-04/Vegetable-Guru-Rotation-Planning-143.pdf",
+      "sha256": "113e7dacff1d1acdfe4d1fc55d0a0a4731859e44c86a8e273ab660d55cf15bca",
+      "bytes": 23678646
+    },
+    {
+      "path": "output/pdf/rotation-ph-brightness-2026-12-04/Vegetable-Guru-Testing-and-Adjusting-pH.pdf",
+      "sha256": "6d37b7359dbee6854870e19ad4acf95ea0bd9f62e3192ebf4e518352dd37ceed",
+      "bytes": 1891625
+    },
+    {
+      "path": "output/pdf/rotation-ph-brightness-2026-12-04/Vegetable-Guru-Remaining-Photo-Brightness-Review.pdf",
+      "sha256": "62c86102bae75c8bdc5ab387f10bd45d239a5cd8d40bf17dd7eb30005b72b7c5",
+      "bytes": 20741275
+    }
+  ],
+  "copySource": {
+    "path": "docs/publication/interior-revisions-2026-11-30/rotation-planning/copy.json",
+    "sha256": "b4bde0411e5315fbed899ec08dc44e6a500dedc0c1858c7d38af49e27ba7a902"
+  },
+  "imageEdits": [
+    {
+      "image": "kale",
+      "tool": "Built-in image_gen editing",
+      "original": {
+        "path": "docs/publication/overnight-2026-11-19/techniques/page-151-same-bed-review/camera-grounded-winter-review/Cavolo-Nero-Early-December.png",
+        "sha256": "0f35d7cc13c77859d90c5fa40199cc89c9df839b6b19429d847938aee6c54252",
+        "bytes": 3523973
+      },
+      "edited": {
+        "path": "docs/publication/rotation-ph-brightness-2026-12-04/assets/Kale-Lightened.png",
+        "sha256": "1e4e730206fb4a1fe964616cdf2ee4f136b3fc18eab6ff3c1e17e1bcce86b642",
+        "bytes": 3435655
+      },
+      "prompt": "Use case: lighting-weather. Edit this exact square gardening photograph for a small printed-book thumbnail. Apply ONLY a modest photographic exposure lift to the dark midtones and shadows, around +0.3 stop. Make the dark cavolo nero leaves and soil slightly easier to read. Preserve the cool overcast early-winter character, natural blue-grey leaf colour and believable dark soil; protect the sky and pale paving highlights. Keep the exact 1:1 crop, perspective, every kale plant and leaf, bare bed, paths, wall, buildings, trees and background in the same positions. No object additions/removals, no redraw, rearrangement, cropping, sharpening or stylisation. It should look like the same photograph with a gentle brightness adjustment. No text or borders.",
+      "review": "Modest shadow/midtone lift visually compared with the original. Scene, framing and teaching details retained; this is a generative edit rather than a pixel-identical numerical exposure correction."
+    },
+    {
+      "image": "soilTest",
+      "tool": "Built-in image_gen editing",
+      "original": {
+        "path": "docs/publication/overnight-2026-11-19/techniques/page-152-trowel-review/Soil-Testing-Trowel-and-Card.png",
+        "sha256": "9e1673eae9de5392d3523763199173a7fc999d81fe09ba6288008c679f0e072c",
+        "bytes": 981457
+      },
+      "edited": {
+        "path": "docs/publication/rotation-ph-brightness-2026-12-04/assets/Soil-Test-Lightened.png",
+        "sha256": "750a9e12396a30ba8ca6cf44ee4ebc462efbfb4bcad748495633dac478717743",
+        "bytes": 2851210
+      },
+      "prompt": "Use case: lighting-weather. Edit this exact soil-testing photograph for printing. Apply ONLY a small photographic brightness adjustment to shadows and dark midtones, about +0.3 stop. Lift the dark soil, bowl and trowel handle slightly while retaining natural contrast. Protect bright steel reflections, white vial cap and pale card. Preserve the original composition and crop, the exact adult trowel shape and orientation, its steel blade and black grip, the green bowl and soil, vial contents and sediment, weathered bench and the flat colour-comparison card. Keep the card's five swatch hues faithful. No new objects, added numbers, text, rearranging, object redraw, cropping or sharpening. Keep every physical detail and its position as in this source. Same photograph with a gentle exposure correction; no border.",
+      "review": "Modest shadow/midtone lift visually compared with the original. Scene, framing and teaching details retained; this is a generative edit rather than a pixel-identical numerical exposure correction."
+    },
+    {
+      "image": "lime",
+      "tool": "Built-in image_gen editing",
+      "original": {
+        "path": "docs/publication/overnight-2026-11-19/techniques/artwork/152-applying-lime.jpg",
+        "sha256": "dfcadd92a31d628c5b2d30f7d1e4e4ef77fb275d79e95a87ae9163c01f2d2636",
+        "bytes": 293018
+      },
+      "edited": {
+        "path": "docs/publication/rotation-ph-brightness-2026-12-04/assets/Applying-Lime-Lightened.png",
+        "sha256": "ac00d94f5a50c6111a891e98cf2640d795d7e7671c913e198d5736997aaf4502",
+        "bytes": 3346024
+      },
+      "prompt": "Use case: lighting-weather. Edit this exact gardening photograph for printing. Apply ONLY a gentle exposure lift in dark midtones and shadows, approximately +0.3 stop, so the dark soil, gloves and sleeve are a little clearer. Protect pale lime grains, the measuring scoop, white wall and paper bag from over-brightening; preserve natural colours and contrast. Retain the exact landscape crop and viewpoint, both gloved hands and their anatomy/positions, the measured scoop with the same light falling stream of lime, every visible grain pattern, the bag, trouser leg, bed edging, soil and wall. Do not add, remove, redraw, move, crop or sharpen anything. Same photograph with a modest brightness correction. No text or border.",
+      "review": "Modest shadow/midtone lift visually compared with the original. Scene, framing and teaching details retained; this is a generative edit rather than a pixel-identical numerical exposure correction."
+    }
+  ],
+  "buildInputs": [
+    {
+      "path": "output/pdf/rotation-ph-brightness-2026-12-04/baseline-142.pdf",
+      "sha256": "f3f8cb4bd6edbca91eb18ec081f32732de65d797c675ae110eaff1b350904428",
+      "bytes": 15190365
+    },
+    {
+      "path": "output/pdf/rotation-ph-brightness-2026-12-04/baseline-143.pdf",
+      "sha256": "4c9f2d3cfa01b0a185c099ed25e12d97c76b426cf4d80f4566cc24a3392be7eb",
+      "bytes": 23060117
+    },
+    {
+      "path": "output/pdf/rotation-ph-brightness-2026-12-04/baseline-144.pdf",
+      "sha256": "c348920a820701c2a01cc2cd0a693964c5b91c282c118700cbc9f10585fe1268",
+      "bytes": 1005826
+    },
+    {
+      "path": "output/pdf/rotation-ph-brightness-2026-12-04/baseline-145.pdf",
+      "sha256": "4a61d99ca24a4246315331346f6a1da208cd51ee1186679ff01bcc63fa4d68de",
+      "bytes": 1176926
+    },
+    {
+      "path": "docs/publication/rotation-ph-brightness-2026-12-04/assets/Kale-Lightened.png",
+      "sha256": "1e4e730206fb4a1fe964616cdf2ee4f136b3fc18eab6ff3c1e17e1bcce86b642",
+      "bytes": 3435655
+    },
+    {
+      "path": "docs/publication/rotation-ph-brightness-2026-12-04/assets/Soil-Test-Lightened.png",
+      "sha256": "750a9e12396a30ba8ca6cf44ee4ebc462efbfb4bcad748495633dac478717743",
+      "bytes": 2851210
+    },
+    {
+      "path": "docs/publication/rotation-ph-brightness-2026-12-04/assets/Applying-Lime-Lightened.png",
+      "sha256": "ac00d94f5a50c6111a891e98cf2640d795d7e7671c913e198d5736997aaf4502",
+      "bytes": 3346024
+    },
+    {
+      "path": "docs/publication/interior-revisions-2026-11-30/rotation-planning/copy.json",
+      "sha256": "b4bde0411e5315fbed899ec08dc44e6a500dedc0c1858c7d38af49e27ba7a902",
+      "bytes": 10518
+    },
+    {
+      "path": "docs/publication/interior-revisions-2026-11-30/rotation-planning/build.py",
+      "sha256": "6d7d3270c547f05d29179a54ba8999757a5f672a2b970604649c055a41b80781",
+      "bytes": 10386
+    },
+    {
+      "path": "docs/publication/group-rotation-revision-2026-11-29/explanation/build.py",
+      "sha256": "0fe5c403e79b76c7d2ec8e91fcc30876d906bcf973a499d549a13119b71f1b19",
+      "bytes": 23748
+    },
+    {
+      "path": "docs/publication/interior-revisions-2026-11-30/colour-review/STAGED-PALETTES.json",
+      "sha256": "00ca8afdc7930131393fbf0aa9f8c78f5dfcf3d1267be4c58f9f64ecdf696fbc",
+      "bytes": 2651
+    }
+  ],
+  "frozenFullInteriorHashVerified": true,
+  "visualReview": "Inspected the two affected pages, the refreshed Rotation facing spread and pH with actual facing folio 145. The kale remains cool winter blue-green with clearer soil/leaves; the test kit, flat colour card, trowel, gloved hands and lime application remain readable. Photo bounds and all pH text are unchanged. Refreshed Rotation text matches only the previously authorised title/category/sentence changes; no layout violations or optional Appendix line introduced.",
+  "next": "Use the exact approved components at logical folios 142–144 / physical pages 144–146 in the next authorised print assembly. Retain the saved Rotation wording and apply each brightness correction once. Create a new revision for later edits; preserve approved files.",
+  "buildScript": {
+    "path": "docs/publication/rotation-ph-brightness-2026-12-04/build.py",
+    "sha256": "d9fe24dfb5474c22994e2a182920e2ca6417acb17338d3e3233cf599d57bd7c7"
+  },
+  "approval": "APPROVAL.json"
+}

@@ -3,7 +3,7 @@
   "service": "Nielsen BookData Title Editor",
   "serviceUrl": "https://www.nielsentitleeditor.com/titleeditor/",
   "publisher": "Hackriculture",
-  "status": "application-submitted; awaiting account approval and credentials",
+  "status": "application-submitted; expedite request sent by John; awaiting Nielsen reply and credentials",
   "evidence": "Browser displayed the successful registration acknowledgement after Send in details. It says the Publisher Help Desk will confirm registration and issue credentials within 5–10 working days.",
   "termsAcceptance": {
     "explicitUserApproval": true,
@@ -32,5 +32,14 @@
   "accountApproved": false,
   "bookTitleMetadataSubmitted": false,
   "distributionActivated": false,
-  "nextStep": "Wait for the Title Editor account email, then submit the final book metadata. Do not send a duplicate registration application."
+  "nextStep": "Await Nielsen’s reply to John’s 3 December expedite request and the Title Editor credentials. Then submit both Kindle title records with the final KDP metadata. Do not repeat the account registration or send a duplicate follow-up.",
+  "followUp": {
+    "date": "2026-12-03",
+    "recipient": "pubhelp.book@nielseniq.com",
+    "subject": "Request to expedite Title Editor access — Hackriculture",
+    "sentBy": "John Lennon",
+    "evidence": "John confirmed in the conversation that he sent the drafted email; mailbox not inspected",
+    "purpose": "Expedite account access because both Kindle editions are in Amazon review; ask about alternative title-record submission while access is pending",
+    "status": "awaiting_reply"
+  }
 }

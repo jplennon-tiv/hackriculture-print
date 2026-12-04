@@ -1,8 +1,126 @@
 # The Vegetable Guru reflowable Kindle draft
 
-The current **66.2 MB reflowable EPUB** contains all 44 Vegetable Guides, 218 Troubles entries in 14 groups, 22 Growing Techniques chapters and 312 index entries. [Current EPUB](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/The-Vegetable-Guru-Kindle-Draft-Contents-and-Troubles.epub) · [Editable XHTML and contents](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/epub-source/OEBPS/nav.xhtml)
+**Submission update, 3 December:** John reports on 3 December 2026 that he clicked Publish for both Kindle editions and both are now In Review. This is user-reported, not a fresh browser verification. Live publication dates and final submitted metadata remain unverified; no additional publication or account action is authorised by this report. See [current check record](FINAL-CHECK-2026-12-03.json) for the ISBN metadata issue and remaining checks.
 
-## Text title, Contents and Troubles group openings
+The current **67.3 MB Traditional measurements review EPUB** contains all 44 Vegetable Guides, 218 Troubles entries in 14 groups, 22 Growing Techniques chapters and 312 index entries. [Current EPUB](../../../output/kindle/full-draft-2026-12-03-compact-layout-v6/The-Vegetable-Guru-Traditional-Kindle-Compact-Layout.epub) · [Unpacked contents](../../../output/kindle/full-draft-2026-12-03-compact-layout-v6/epub-source/OEBPS/nav.xhtml)
+
+The 3 December layout revision has compact single-column contents, smaller guide and troubles opening illustrations, and John-approved three-column calendars. It preserves the ISBN, publisher and approved cover. It has passed exact-file Kindle Previewer conversion (zero errors/quality issues), been checked in Amazon’s Phone and Kindle E-Reader calendar previews, and been saved in the existing unpublished KDP draft. Conversion and scoped visual evidence are recorded in [FINAL-CHECK-2026-12-03.json](FINAL-CHECK-2026-12-03.json); John has now approved the uploaded Traditional v6. Remaining release checks and publication decisions are separate from that approval.
+
+Start with [maintenance and rebuild](MAINTENANCE.md) for final checks, source ownership, a new revision, and backup and restoration. This page records the dated EPUB revisions and their evidence.
+
+## Metric edition and declarations — 3 December
+
+The **67.2 MB Metric edition** is now built and uploaded separately: [Metric EPUB](../../../output/kindle/full-draft-2026-12-03-metric-v2/The-Vegetable-Guru-Metric-Kindle.epub), ISBN **978-1-0656527-5-5**, SHA-256 `8a96ed9fa37427286ad34b83c7c2f5281d1cae5e1b76c9647bbb7d66735324b9`. It carries the approved Traditional v6 layout, with 243 text/alternative-text measurement nodes converted from canonical pairs or the existing yield converter. The cover badge, photographic title edition label and rabbit-fence diagram are Metric variants rendered from native sources; the other 541 images, CSS, all 88 calendars and 1,524 links are preserved. Kindle Previewer passed the exact EPUB with Enhanced Typesetting and zero errors/quality issues. [Metric build receipt](../../../output/kindle/full-draft-2026-12-03-metric-v2/BUILD-CHECKS.json) · [Review evidence](../../../output/kindle/full-draft-2026-12-03-metric-v2/REVIEW-CHECKS.json) · [Metric KDP draft](https://kdp.amazon.com/en_US/title-setup/kindle/ACVG9MRIX1UED/content). Amazon conversion completed; scoped Phone preview checked; no open quality issues; final Save Successful observed; unpublished.
+
+Both drafts use John’s 3 December screenshot declaration: Texts **Some sections, with extensive editing**; Images **Many AI-generated images, with extensive editing**; tool **ChatGPT / OpenAI** for each; Translations **None**. DRM is off. Both editions are In Review according to John; neither is confirmed live. John approved **£6.99 / 35% royalties for both editions on 3 December**, and both KDP pricing pages confirmed Save Successful. Each displays **£0 delivery / £2.45 UK royalty**. Select remains unchecked and undecided.
+
+## Compact contents, illustrations and calendars — 3 December
+
+John requested closer spacing in every contents list, smaller crop illustrations below guide introductions, more readable calendars, and smaller illustrations opening each Troubles group. Kindle conversion retained excessive gaps in the two-column lists, so the final revision uses compact single-column lists: 160 linked entries across the main and three section contents. All 44 guide heroes now use 26% width (capped at 6.5em); all 14 Troubles group illustrations use 40% (capped at 11em). Diagnostic artwork and all original image files are preserved.
+
+After the seven-column calendar trial became too small on Amazon's narrow Phone preview, John approved three columns. Each of the 88 six-month calendars now uses Month, the sow/plant task(s), and Harvest. For crops with several establishment tasks, the middle cell lists the tasks active that month with their original usual/less-usual symbols; an unlisted task is outside its indicated months. The cell's accessible label also retains every task's status. All **1,416 task-month states** are checked against the predecessor.
+
+[Rebuild script](compact_layout_revision.py) · [Semantic calendar audit](audit_compact_calendars.py) · [Build receipt](../../../output/kindle/full-draft-2026-12-03-compact-layout-v6/BUILD-CHECKS.json). Rebuild into a fresh destination; the script starts from the verified ISBN-and-cover predecessor and incorporates all four changes. Native and Amazon evidence, limitations and exact uploaded hash are in the final-check record. Earlier trials remain checkpoints and are not current candidates. Print masters remain unchanged.
+
+## ISBN, publisher, cover and reference corrections — 3 December
+
+The new review candidate starts from the verified Original Trade-Offs Table EPUB. Only five of its 639 package members changed: the text title/copyright page, Introduction, greenhouse seasons chapter, package metadata and embedded cover. The other 634 members match byte for byte. ISBN **978-1-0656527-2-4** and **Hackriculture** are now visible and included in metadata; the package has a new UUID and modification date. The Introduction no longer refers to facing pages. The autumn greenhouse paragraph links directly to Lettuce and Oriental Leaves instead of printed page numbers.
+
+The listing JPEG and embedded cover are identical, 1974 × 2560 pixels, RGB, rendered from the approved 22 November native front PDF. Its checksum was verified against the cover approval. This replaces the older 1100 × 1430 raster working image while retaining the approved artwork and proportions. [Listing cover](../../../output/kindle/full-draft-2026-12-03-isbn-and-cover/The-Vegetable-Guru-Traditional-Kindle-Cover.jpg) · [Build receipt](../../../output/kindle/full-draft-2026-12-03-isbn-and-cover/BUILD-CHECKS.json)
+
+Package checks pass for 89 reading documents, 1,524 internal links and 544 images. Six preserved print PDF checksums still match. Kindle Previewer 3.77.1 converted the exact EPUB with Enhanced Typesetting, zero errors and zero quality issues; the embedded EPUB inside its KPF matches the review file byte for byte. [Conversion report](../../../output/kindle/full-draft-2026-12-03-isbn-and-cover/kindle-previewer/Summary_Log.csv) · [Current final-check status](FINAL-CHECK-2026-12-03.json)
+
+Rebuild into a **fresh** destination with `isbn_and_cover_revision.py`; its default destination is immutable once created. All prior EPUBs and print masters are preserved. This is a review candidate, not a release approval.
+
+## Original Cultivation trade-offs table restored
+
+The original three-column **What are the trade-offs?** table and its stylesheet match the EPUB that preceded the panel trial byte for byte. **Organic growing · Rotation & planning** carries forward. The six approved print PDF checksums match. [Build checks](../../../output/kindle/full-draft-2026-12-03-trade-offs-table/BUILD-CHECKS.json)
+
+Chromium and WebKit showed the restored table and verified the rotation link from Contents. Kindle Previewer converted the exact EPUB with Enhanced Typesetting and reported zero errors or quality issues. [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-03-trade-offs-table/kindle-previewer/Summary_Log.csv)
+
+Rebuild from the verified Trade-Offs panel trial and Nutrients and Rotation EPUBs with `python3 docs/publication/kindle-full-draft-2026-12-01/trade_offs_table_revision.py` from the repository root using the existing Python dependencies.
+
+## Cultivation trade-offs panel trial and rotation heading
+
+[Trade-Offs panel trial EPUB](../../../output/kindle/full-draft-2026-12-03-trade-offs/The-Vegetable-Guru-Kindle-Draft-Trade-Offs.epub)
+
+**What are the trade-offs?** uses the grey, rounded Common problems panel style. Each of the six topics has separate Digging and No-dig entries with **Pro:** and **Con:** lead-ins. All 24 advice lines match the source table. **Organic growing · Rotation & planning** follows the same heading pattern as the neighbouring Organic growing chapters. Package checks verified 1,522 internal links, 544 images and six approved print PDFs. [Trade-offs panel preview](../../../output/kindle/full-draft-2026-12-03-trade-offs/Trade-Offs-Panel-Preview.png) · [Build checks](../../../output/kindle/full-draft-2026-12-03-trade-offs/BUILD-CHECKS.json)
+
+Chromium and WebKit kept each topic with both sets of advice at four reading sizes. The panel heading stayed with its first topic. Kindle Previewer converted the exact EPUB with Enhanced Typesetting and reported zero errors or quality issues. [Browser checks](../../../output/kindle/full-draft-2026-12-03-trade-offs/BROWSER-CHECKS.json) · [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-03-trade-offs/kindle-previewer/Summary_Log.csv)
+
+Rebuild from the verified Nutrients and Rotation EPUB with `python3 docs/publication/kindle-full-draft-2026-12-01/trade_offs_revision.py` from the repository root using the existing Python dependencies.
+
+## Nutrient cycles and Rotation & planning
+
+[Nutrients and Rotation EPUB](../../../output/kindle/full-draft-2026-12-03-nutrients-and-rotation/The-Vegetable-Guru-Kindle-Draft-Nutrients-and-Rotation.epub)
+
+The nutrient panel uses **Micronutrients (various)**, **What they do** and **Capture, store and use them**. The inline shortcut row in **Rotation & planning** is removed. The chapter still contains all three topics and opens from Contents and Growing Techniques. Package checks verified 1,522 internal links, 544 images and all six approved print PDF checksums. [Build checks](../../../output/kindle/full-draft-2026-12-03-nutrients-and-rotation/BUILD-CHECKS.json)
+
+Chromium and WebKit verified the nutrient panel and rotation navigation at three reading sizes. Kindle Previewer converted the exact EPUB with Enhanced Typesetting and reported zero errors or quality issues. [Browser checks](../../../output/kindle/full-draft-2026-12-03-nutrients-and-rotation/BROWSER-CHECKS.json) · [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-03-nutrients-and-rotation/kindle-previewer/Summary_Log.csv)
+
+Rebuild from the verified Guide Lead-ins EPUB with `python3 docs/publication/kindle-full-draft-2026-12-01/nutrients_and_rotation_revision.py` from the repository root using the existing Python dependencies.
+
+## Bold lead-ins across the Vegetable Guides
+
+[Guide Lead-ins EPUB](../../../output/kindle/full-draft-2026-12-03-guide-lead-ins/The-Vegetable-Guru-Kindle-Draft-Guide-Lead-Ins.epub)
+
+The full-guide audit covered both print folios for each of the 44 guides, including the approved Outdoor Tomato replacement page. The Kindle draft retains all 97 planting lead-ins and restores 227 bold step numbers, three Mushroom lead-ins and the Chicory figure lead-in **Forcing winter chicons**. The Mushroom lead-ins are **Prepare the straw**, **Add the oyster spawn** and **Button and chestnut mushrooms.** Aubergine's two plain step numbers match the print master. The wording and all six approved print PDF checksums match. [Build checks by guide](../../../output/kindle/full-draft-2026-12-03-guide-lead-ins/BUILD-CHECKS.json) · [Mushroom preview](../../../output/kindle/full-draft-2026-12-03-guide-lead-ins/Mushroom-Guide-Lead-Ins-Preview.png)
+
+Chromium and WebKit rendered the restored emphasis at four reading sizes. The earlier checks for planting illustrations and their labels still pass. Kindle Previewer converted the exact EPUB with Enhanced Typesetting and reported zero errors or quality issues. [Browser checks](../../../output/kindle/full-draft-2026-12-03-guide-lead-ins/BROWSER-CHECKS.json) · [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-03-guide-lead-ins/kindle-previewer/Summary_Log.csv)
+
+Rebuild from the verified Planting Lead-ins EPUB with `python3 docs/publication/kindle-full-draft-2026-12-01/guide_lead_ins_revision.py` from the repository root using the existing Python dependencies.
+
+## Bold lead-ins in Sowing & planting
+
+[Planting Lead-ins EPUB](../../../output/kindle/full-draft-2026-12-03-planting-lead-ins/The-Vegetable-Guru-Kindle-Draft-Planting-Lead-Ins.epub)
+
+The Kindle draft restores 97 bold lead-ins from the approved print master across all 44 guides, including the numbered Chicory steps and Starting a mushroom kit. Runner Bean now starts its three paragraphs with **Set the poles**, **Sow** and **Plant out**. The build checks record the print folio and exact lead-ins for each guide. The wording matches the preceding EPUB, and the six approved print PDF checksums match. [Runner Bean preview](../../../output/kindle/full-draft-2026-12-03-planting-lead-ins/Runner-Bean-Planting-Lead-Ins-Preview.png) · [Build checks by guide](../../../output/kindle/full-draft-2026-12-03-planting-lead-ins/BUILD-CHECKS.json)
+
+Chromium and WebKit rendered all 97 lead-ins in bold at four reading sizes, with the planting artwork and its labels still together. Kindle Previewer converted the full EPUB with Enhanced Typesetting and reported zero errors or quality issues. [Browser checks](../../../output/kindle/full-draft-2026-12-03-planting-lead-ins/BROWSER-CHECKS.json) · [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-03-planting-lead-ins/kindle-previewer/Summary_Log.csv)
+
+Rebuild from the verified Title and Planting EPUB with `python3 docs/publication/kindle-full-draft-2026-12-01/planting_lead_ins_revision.py` from the repository root using the existing Python dependencies.
+
+## Title pages and Sowing & planting audit
+
+[Title and Planting EPUB](../../../output/kindle/full-draft-2026-12-03-title-and-planting/The-Vegetable-Guru-Kindle-Draft-Title-and-Planting.epub)
+
+The cover is followed by the text title page, then the photographic title page. The Introduction ends with the italicised *John Lennon — Cornwall, England, November 2026.*
+
+The illustrations and captions in all 44 planting sections were compared with print folios 9–95, including Starting a mushroom kit. Runner Bean has three complete, selectable captions aligned directly under the original drawings. Sweet Corn's artwork no longer includes clipped heading fragments. Celeriac and Onions and Shallots have their alternative text in the correct illustration order. The planting advice, the guides' existing destinations and six approved print PDFs were verified. [Runner Bean preview](../../../output/kindle/full-draft-2026-12-03-title-and-planting/Runner-Bean-Planting-Preview.png) · [Build checks](../../../output/kindle/full-draft-2026-12-03-title-and-planting/BUILD-CHECKS.json)
+
+Chromium and WebKit kept each planting figure with its label at four reading sizes, including the narrow view with large type. All three Runner Bean captions stayed with their drawings and its section heading. [Browser checks](../../../output/kindle/full-draft-2026-12-03-title-and-planting/BROWSER-CHECKS.json)
+
+Kindle Previewer converted the full EPUB with Enhanced Typesetting and reported zero errors or quality issues. [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-03-title-and-planting/kindle-previewer/Summary_Log.csv)
+
+Rebuild from the verified Growing Techniques Audit EPUB with `python3 docs/publication/kindle-full-draft-2026-12-01/title_and_planting_revision.py` from the repository root using the existing Python dependencies.
+
+## Growing Techniques navigation and figure audit
+
+[Growing Techniques Audit EPUB](../../../output/kindle/full-draft-2026-12-02-techniques-audit/The-Vegetable-Guru-Kindle-Draft-Techniques-Audit.epub)
+
+The audit covered the 25 print folios, 24 Kindle topic openings and 47 figures in Growing Techniques. **Supports · Stakes, cages and wind** now begins a fresh page with its two navigation links and introductory paragraph. Its existing Contents destination stays at `#f159`, and the earlier Netting continuation follows the same page-opening rule. [Supports preview](../../../output/kindle/full-draft-2026-12-02-techniques-audit/Supports-Continuation-Preview.png)
+
+The **Digging and No-dig** labels and their explanations now sit directly under their own photographs as selectable captions. **Smothering** marks the two pictured stages, 1 and 3, with stage 2 retained in the instructions. The compost cycle labels appear in the diagram and its alternative text. Eight other figure groups use a bounded image size to keep headings and captions with the artwork when the text is large. [Digging comparison](../../../output/kindle/full-draft-2026-12-02-techniques-audit/Digging-Comparison-Preview.png) · [Smothering](../../../output/kindle/full-draft-2026-12-02-techniques-audit/Smothering-Preview.png)
+
+Chromium and WebKit passed 192 navigation-opening checks and 376 figure checks across four sizes. All destination IDs, link order and Techniques tables match the preceding EPUB. Package verification covered 1,525 links, 544 images and six approved print PDF checksums. Kindle Previewer converted the exact EPUB with Enhanced Typesetting and zero reported errors or quality issues. [Build checks](../../../output/kindle/full-draft-2026-12-02-techniques-audit/BUILD-CHECKS.json) · [Browser checks](../../../output/kindle/full-draft-2026-12-02-techniques-audit/BROWSER-CHECKS.json) · [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-02-techniques-audit/kindle-previewer/Summary_Log.csv)
+
+Rebuild from the verified Families, Turf and Netting EPUB using the same Python dependencies as the preceding revision. Run `python3 docs/publication/kindle-full-draft-2026-12-01/techniques_audit_revision.py` from the repository root.
+
+## Earlier guide families, buried turf and temporary netting
+
+[Families, Turf and Netting EPUB](../../../output/kindle/full-draft-2026-12-02-family-turf-netting/The-Vegetable-Guru-Kindle-Draft-Families-Turf-and-Netting.epub)
+
+All 44 guide openings restore the book's seven growing-group names with the requested **Family:** prefix. The line sits at the top right, alongside the navigation when there is space. [Broad Bean example](../../../output/kindle/full-draft-2026-12-02-family-turf-netting/Broad-Bean-Family-Preview.png)
+
+The Kindle copy of the buried-turf photograph marks topsoil, turf grass-side down and loosened subsoil with 1–2–3. The original labels now form the live key directly under the image. The source photograph and print pages are preserved. **Netting · Temporary netting frames** starts on a new page with its navigation and opening paragraph. [Numbered turf figure](../../../output/kindle/full-draft-2026-12-02-family-turf-netting/Buried-Turf-Preview.png) · [Netting opening](../../../output/kindle/full-draft-2026-12-02-family-turf-netting/Temporary-Netting-Preview.png)
+
+Chromium and WebKit passed the heading, figure and page-flow checks at three settings. Package verification covered 1,525 internal links, 544 image assets and all six approved print PDF checksums. Kindle Previewer converted the exact EPUB with Enhanced Typesetting and zero reported errors or quality issues. [Build and sources](../../../output/kindle/full-draft-2026-12-02-family-turf-netting/BUILD-CHECKS.json) · [Browser checks](../../../output/kindle/full-draft-2026-12-02-family-turf-netting/BROWSER-CHECKS.json) · [Kindle Previewer report](../../../output/kindle/full-draft-2026-12-02-family-turf-netting/kindle-previewer/Summary_Log.csv)
+
+Rebuild using the verified Contents and Troubles EPUB, the earlier navigation-group source and the approved turf photograph. Run `python3 docs/publication/kindle-full-draft-2026-12-01/detail_fixes_revision.py` from the repository root with the same Python dependencies as the preceding revision.
+
+## Earlier text title, Contents and Troubles group openings
+
+[Contents and Troubles EPUB](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/The-Vegetable-Guru-Kindle-Draft-Contents-and-Troubles.epub)
 
 The selectable title page uses the Lilita font from the approved photographic title, with the SIL licence packaged alongside it. The publication line reads **Published in 2026**, with **ISBN [to be supplied]** below the existing copyright copy. The page fits at all four tested settings. [Text-title preview](../../../output/kindle/full-draft-2026-12-02-contents-and-troubles/Text-Title-Preview.png)
 
@@ -134,9 +252,9 @@ Kindle Previewer converted the final EPUB with Enhanced Typesetting and 5,356 lo
 
 The compost-caption source EPUB measured 63.6 MB locally. Amazon’s chargeable download size remains unknown, and £6.99 remains a proposal. The file remains a local draft. Release proofreading, physical-device proofing, final cover and publication metadata remain open. [Pricing research](../pricing-2026-12-01/README.md) · [Kindle Create and Print Replica assessment](../kindle-sample-2026-12-01/README.md)
 
-## Rebuild locally
+## Earlier base extractor
 
-Run the build and verifier with Python 3.11 or later, PyMuPDF, Pillow, lxml, Node.js and macOS Arial available. The build writes the revision to its own output folder.
+These commands generate and verify the **2 December Compost Caption** source EPUB. Follow the [maintenance guide](MAINTENANCE.md#rebuild-and-recovery-routes) for the current EPUB and for adapting the extractor to new copy or data. Use Python 3.11 or later, PyMuPDF, Pillow, lxml, Node.js and macOS Arial.
 
 ```sh
 python3 docs/publication/kindle-full-draft-2026-12-01/build.py
